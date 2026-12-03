@@ -2,6 +2,18 @@
 
 **Data valuation, pricing, and market mechanisms in one Python toolkit**
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logos/china-unicom-dark.svg">
+    <img src="docs/assets/logos/china-unicom.svg" height="72" alt="中国联通">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logos/pku-seal-dark.svg">
+    <img src="docs/assets/logos/pku-seal.svg" height="72" alt="北京大学校徽">
+  </picture>
+</p>
+
+
 DataValor 可以登记数据资产，检查来源、权利和质量，计算任务效用与数据贡献，生成报价，并运行拍卖、采购、匹配和收益分配机制。所有步骤使用统一的数据产品、运行上下文和版本化 artifact，因此一次实验中的数据、估值、报价、配置与支付可以连续追踪。
 
 仓库同时提供 Python API 和可视化工作台：研究者可以比较估值、定价和机制设计方法；数据提供方与采购方可以批量选择资产和参与者，配置方法，运行市场过程并查看完整结果。
