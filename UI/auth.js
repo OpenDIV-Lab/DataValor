@@ -86,7 +86,7 @@ function accountRow(account) {
       method: "PATCH",
       body: JSON.stringify({ active: !account.active }),
     });
-    await loadAccounts();
+    await Promise.all([loadAccounts(), loadAudit()]);
   });
   const reset = document.createElement("button");
   reset.type = "button";
@@ -105,6 +105,41 @@ async function loadAccounts() {
   document.querySelector("#accountCount").textContent = `${data.accounts.length} 个账号 · ${active} 个启用`;
 }
 
+const auditActionLabels = {
+  "auth.login": "账号登录",
+  "auth.logout": "退出登录",
+  "account.created": "创建账号",
+  "account.status_changed": "变更账号状态",
+  "account.password_reset": "重置账号密码",
+};
+
+function auditRow(event) {
+  const row = document.createElement("tr");
+  const occurredAt = document.createElement("td");
+  occurredAt.textContent = new Date(event.occurred_at).toLocaleString("zh-CN", { hour12: false });
+  const action = document.createElement("td");
+  action.textContent = auditActionLabels[event.action] || event.action;
+  const statusCell = document.createElement("td");
+  const status = document.createElement("span");
+  status.className = `audit-status ${event.status}`;
+  status.textContent = { success: "成功", failed: "失败", blocked: "已阻止" }[event.status] || event.status;
+  statusCell.append(status);
+  const actor = document.createElement("td");
+  actor.textContent = event.actor_username || "未认证账号";
+  const target = document.createElement("td");
+  target.textContent = event.details?.username || event.target_id || "—";
+  const source = document.createElement("td");
+  source.textContent = event.source || "—";
+  row.append(occurredAt, action, statusCell, actor, target, source);
+  return row;
+}
+
+async function loadAudit() {
+  const data = await authRequest("/api/admin/audit?limit=100");
+  document.querySelector("#auditRows").replaceChildren(...data.events.map(auditRow));
+  document.querySelector("#auditCount").textContent = `最近 ${data.events.length} 条事件`;
+}
+
 function bindPasswordDialog() {
   const dialog = document.querySelector("#passwordDialog");
   document.querySelector("#cancelPasswordReset").addEventListener("click", () => dialog.close());
@@ -120,6 +155,7 @@ function bindPasswordDialog() {
       });
       dialog.close();
       feedback(document.querySelector("#accountFeedback"), "密码已重置，原有登录会话已经失效。", true);
+      await loadAudit();
     } catch (error) {
       feedback(message, error.message);
     }
@@ -134,7 +170,7 @@ async function bindAdmin() {
       return;
     }
     document.querySelector("#adminIdentity").textContent = `${me.account.username} · 管理员`;
-    await loadAccounts();
+    await Promise.all([loadAccounts(), loadAudit()]);
   } catch {
     window.location.replace("/login");
     return;
@@ -143,6 +179,9 @@ async function bindAdmin() {
   bindPasswordDialog();
   document.querySelector("#refreshAccounts").addEventListener("click", () => {
     loadAccounts().catch((error) => feedback(document.querySelector("#accountFeedback"), error.message));
+  });
+  document.querySelector("#refreshAudit").addEventListener("click", () => {
+    loadAudit().catch((error) => feedback(document.querySelector("#accountFeedback"), error.message));
   });
   document.querySelector("#adminLogout").addEventListener("click", logout);
   document.querySelector("#accountForm").addEventListener("submit", async (event) => {
@@ -161,7 +200,7 @@ async function bindAdmin() {
       });
       form.reset();
       feedback(message, "账号已创建，可立即登录独立工作区。", true);
-      await loadAccounts();
+      await Promise.all([loadAccounts(), loadAudit()]);
     } catch (error) {
       feedback(message, error.message);
     }

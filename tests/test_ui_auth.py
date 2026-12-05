@@ -166,6 +166,37 @@ def test_signed_session_rejects_tampering_expiry_and_unknown_account(tmp_path):
     assert signer.verify("not-a-token", store, now=2001) is None
 
 
+def test_audit_store_persists_safe_events_newest_first(tmp_path):
+    from UI.server.auth import AuditStore
+
+    store = AuditStore(tmp_path / "auth")
+    first = store.record(
+        "auth.login",
+        status="failed",
+        actor_username="researcher",
+        source="198.51.100.7",
+        details={"reason": "invalid_credentials"},
+    )
+    second = store.record(
+        "account.created",
+        actor_id="acct-admin",
+        actor_username="admin",
+        target_type="account",
+        target_id="acct-user",
+        details={"role": "user"},
+    )
+
+    assert first["event_id"].startswith("audit-")
+    assert [item["event_id"] for item in store.list_events(limit=1)] == [second["event_id"]]
+    assert [item["action"] for item in AuditStore(tmp_path / "auth").list_events()] == [
+        "account.created",
+        "auth.login",
+    ]
+    assert (tmp_path / "auth" / "audit.jsonl").stat().st_mode & 0o077 == 0
+    with pytest.raises(ValueError, match="sensitive audit detail"):
+        store.record("unsafe", details={"password": "must-not-be-written"})
+
+
 def test_authenticated_app_keeps_tour_public_and_protects_workbench_and_api(tmp_path):
     from fastapi.testclient import TestClient
 
@@ -251,6 +282,46 @@ def test_admin_creates_accounts_and_users_cannot_manage_accounts(tmp_path):
     ).status_code == 403
 
 
+def test_admin_audit_api_records_authentication_and_account_changes(tmp_path):
+    from fastapi.testclient import TestClient
+
+    app = authenticated_app(tmp_path)
+    admin = TestClient(app)
+    assert login(admin, "admin", "wrong-password").status_code == 401
+    assert login(admin, "admin", "administrator-password").status_code == 200
+    created = admin.post(
+        "/api/admin/accounts",
+        json={"username": "audited-user", "password": "audited-password", "role": "user"},
+    ).json()["data"]["account"]
+    assert admin.patch(
+        f"/api/admin/accounts/{created['account_id']}", json={"active": False}
+    ).status_code == 200
+    assert admin.post(
+        f"/api/admin/accounts/{created['account_id']}/password",
+        json={"password": "replacement-password"},
+    ).status_code == 200
+
+    response = admin.get("/api/admin/audit", params={"limit": 20})
+    assert response.status_code == 200
+    events = response.json()["data"]["events"]
+    assert {item["action"] for item in events} >= {
+        "auth.login",
+        "account.created",
+        "account.status_changed",
+        "account.password_reset",
+    }
+    assert events == sorted(events, key=lambda item: item["occurred_at"], reverse=True)
+    serialized = json.dumps(events)
+    assert "audited-password" not in serialized
+    assert "replacement-password" not in serialized
+
+    user = TestClient(app)
+    assert login(user, "audited-user", "replacement-password").status_code == 401
+    admin.patch(f"/api/admin/accounts/{created['account_id']}", json={"active": True})
+    assert login(user, "audited-user", "replacement-password").status_code == 200
+    assert user.get("/api/admin/audit").status_code == 403
+
+
 def test_account_workspaces_are_isolated_for_reads_and_writes(tmp_path):
     from fastapi.testclient import TestClient
 
@@ -329,9 +400,21 @@ def test_login_and_admin_pages_expose_complete_account_workflows():
         "resetPasswordForm",
         "resetPassword",
         "cancelPasswordReset",
+        "auditRows",
+        "auditCount",
+        "refreshAudit",
     } <= admin_elements.keys()
     assert admin_elements["resetPassword"][1]["type"] == "password"
     assert admin_elements["resetPassword"][1]["autocomplete"] == "new-password"
+
+
+def test_admin_script_loads_audit_events_without_html_injection():
+    script = (Path(__file__).parents[1] / "UI" / "auth.js").read_text(encoding="utf-8")
+
+    assert 'authRequest("/api/admin/audit?limit=100")' in script
+    assert "function auditRow(event)" in script
+    assert 'document.querySelector("#auditRows").replaceChildren' in script
+    assert 'document.querySelector("#auditRows").innerHTML' not in script
 
 
 def test_workbench_exposes_current_account_admin_navigation_and_logout():

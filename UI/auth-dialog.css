@@ -34,3 +34,19 @@
   border-radius: 8px;
 }
 .password-dialog footer .auth-primary { border: 0; }
+
+.audit-panel { margin-top: 22px; }
+.audit-panel > header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.audit-panel > header h2 { margin-bottom: 4px; }
+.audit-panel > header p { margin: 0; color: var(--muted); }
+.audit-panel > header button { width: auto; min-width: 88px; }
+.audit-table-wrap { margin-top: 18px; }
+.audit-table-wrap td { vertical-align: top; }
+.audit-table-wrap td:first-child { min-width: 154px; white-space: nowrap; }
+.audit-table-wrap td:nth-child(2) { min-width: 155px; font-weight: 750; }
+.audit-table-wrap td:nth-child(4),
+.audit-table-wrap td:nth-child(5) { min-width: 138px; }
+.audit-status { display: inline-flex; padding: 3px 9px; border-radius: 999px; background: #dff7ec; color: #12613e; font-weight: 800; }
+.audit-status.failed { background: #fee9e7; color: #9c302b; }
+.audit-status.blocked { background: #fff1d6; color: #865612; }
+.audit-note { margin: 14px 0 0; color: var(--muted); font-size: 13px; }

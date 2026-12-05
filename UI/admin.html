@@ -54,6 +54,20 @@
         </div>
       </section>
     </section>
+
+    <section class="admin-panel audit-panel">
+      <header>
+        <div><h2>平台审计记录</h2><p id="auditCount">正在读取…</p></div>
+        <button id="refreshAudit" type="button">刷新</button>
+      </header>
+      <div class="account-table-wrap audit-table-wrap">
+        <table>
+          <thead><tr><th>时间</th><th>事件</th><th>结果</th><th>操作者</th><th>目标</th><th>来源</th></tr></thead>
+          <tbody id="auditRows"></tbody>
+        </table>
+      </div>
+      <p class="audit-note">记录登录、账号创建、状态变更和密码重置；不保存密码、Cookie、会话令牌或数据内容。</p>
+    </section>
   </main>
 
   <dialog id="passwordDialog" class="password-dialog">

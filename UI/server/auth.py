@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from threading import RLock
-from typing import Any, Callable, Iterator
+from typing import Any, Callable, Iterator, Mapping
 
 from starlette.responses import JSONResponse, RedirectResponse
 
@@ -77,6 +77,114 @@ class Account:
     active: bool
     session_version: int
     created_at: str
+
+
+_SENSITIVE_AUDIT_KEYS = ("password", "secret", "token", "cookie", "authorization")
+
+
+class AuditStore:
+    """Append-only, process-safe security and administration event log."""
+
+    def __init__(self, root: str | Path):
+        self.root = Path(root)
+        self.root.mkdir(parents=True, exist_ok=True)
+        self.root.chmod(0o700)
+        self.path = self.root / "audit.jsonl"
+        self.lock_path = self.root / "audit.lock"
+        self._lock = RLock()
+        with self._locked():
+            if not self.path.exists():
+                self.path.touch(mode=0o600)
+            self.path.chmod(0o600)
+
+    @contextmanager
+    def _locked(self) -> Iterator[None]:
+        with self._lock:
+            with self.lock_path.open("a+b") as lock_file:
+                self.lock_path.chmod(0o600)
+                fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
+                try:
+                    yield
+                finally:
+                    fcntl.flock(lock_file.fileno(), fcntl.LOCK_UN)
+
+    @classmethod
+    def _safe_details(cls, details: Mapping[str, Any] | None) -> dict[str, Any]:
+        payload = dict(details or {})
+
+        def inspect(value: Any) -> None:
+            if isinstance(value, Mapping):
+                for key, nested in value.items():
+                    normalized = str(key).lower()
+                    if any(fragment in normalized for fragment in _SENSITIVE_AUDIT_KEYS):
+                        raise ValueError(f"sensitive audit detail is not allowed: {key}")
+                    inspect(nested)
+            elif isinstance(value, (list, tuple)):
+                for nested in value:
+                    inspect(nested)
+
+        inspect(payload)
+        try:
+            return json.loads(json.dumps(payload, ensure_ascii=False))
+        except (TypeError, ValueError) as exc:
+            raise ValueError("audit details must be JSON serializable") from exc
+
+    def record(
+        self,
+        action: str,
+        *,
+        status: str = "success",
+        actor_id: str | None = None,
+        actor_username: str | None = None,
+        target_type: str | None = None,
+        target_id: str | None = None,
+        source: str | None = None,
+        details: Mapping[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        action = action.strip()
+        if not action or len(action) > 128:
+            raise ValueError("audit action must contain 1-128 characters")
+        if status not in {"success", "failed", "blocked"}:
+            raise ValueError("audit status must be success, failed, or blocked")
+
+        def bounded(value: str | None) -> str | None:
+            return value[:256] if value else None
+
+        event = {
+            "event_id": f"audit-{uuid.uuid4().hex}",
+            "occurred_at": datetime.now(timezone.utc).isoformat(),
+            "action": action,
+            "status": status,
+            "actor_id": bounded(actor_id),
+            "actor_username": bounded(actor_username),
+            "target_type": bounded(target_type),
+            "target_id": bounded(target_id),
+            "source": bounded(source),
+            "details": self._safe_details(details),
+        }
+        line = json.dumps(event, ensure_ascii=False, separators=(",", ":"))
+        with self._locked():
+            with self.path.open("a", encoding="utf-8") as handle:
+                handle.write(line + "\n")
+                handle.flush()
+                self.path.chmod(0o600)
+        return event
+
+    def list_events(self, *, limit: int = 100) -> list[dict[str, Any]]:
+        limit = max(1, min(int(limit), 500))
+        with self._locked():
+            lines = self.path.read_text(encoding="utf-8").splitlines()
+        events: list[dict[str, Any]] = []
+        for line in reversed(lines):
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(event, dict):
+                events.append(event)
+            if len(events) >= limit:
+                break
+        return events
 
 
 class AccountStore:

@@ -64,6 +64,7 @@ test("account creation resets the submitted form after the API await", async () 
       return response({ account: { username: "researcher-01" } });
     }
     if (path === "/api/admin/accounts") return response({ accounts: [] });
+    if (path === "/api/admin/audit?limit=100") return response({ events: [] });
     throw new Error(`unexpected request: ${path}`);
   };
   const source = await readFile(new URL("../UI/auth.js", import.meta.url), "utf8");

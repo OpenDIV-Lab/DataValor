@@ -28,6 +28,7 @@ from .auth import (
     Account,
     AccountStore,
     AccountWorkspace,
+    AuditStore,
     AuthenticationMiddleware,
     LoginThrottle,
     SessionSigner,
@@ -219,6 +220,7 @@ def create_app(
     workspace_path = Path(workspace_root or ui_root / "workspace")
     workspace: Workspace | AccountWorkspace
     account_store: AccountStore | None = None
+    audit_store: AuditStore | None = None
     session_signer: SessionSigner | None = None
     if auth_enabled:
         private_root = Path(auth_root or (Path.home() / ".datavalor" / "auth"))
@@ -233,6 +235,7 @@ def create_app(
                 continue
             raise ValueError(f"{label} must be outside the UI static directory")
         account_store = AccountStore(private_root)
+        audit_store = AuditStore(private_root)
         if not account_store.list_accounts():
             if not admin_username or not admin_password:
                 raise RuntimeError(
@@ -248,6 +251,7 @@ def create_app(
     app = FastAPI(title="DataValor Local Workbench", version="0.1.0")
     app.state.auth_enabled = auth_enabled
     app.state.account_store = account_store
+    app.state.audit_store = audit_store
     app.state.workspace = workspace
     login_throttle = LoginThrottle()
     app.state.login_throttle = login_throttle
@@ -274,6 +278,30 @@ def create_app(
             raise HTTPException(403, "administrator access required")
         return account
 
+    def audit(
+        action: str,
+        *,
+        status: str = "success",
+        actor: Account | None = None,
+        actor_username: str | None = None,
+        target_type: str | None = None,
+        target_id: str | None = None,
+        source: str | None = None,
+        details: dict[str, Any] | None = None,
+    ) -> None:
+        if audit_store is None:
+            return
+        audit_store.record(
+            action,
+            status=status,
+            actor_id=actor.account_id if actor else None,
+            actor_username=actor.username if actor else actor_username,
+            target_type=target_type,
+            target_id=target_id,
+            source=source,
+            details=details,
+        )
+
     @app.get("/login", include_in_schema=False)
     def login_page():
         return FileResponse(ui_root / "login.html")
@@ -290,12 +318,27 @@ def create_app(
         source = request.client.host if request.client else "unknown"
         username = payload.username.strip().lower()
         if not login_throttle.allowed(source, username):
+            audit(
+                "auth.login",
+                status="blocked",
+                actor_username=username,
+                source=source,
+                details={"reason": "rate_limited"},
+            )
             raise HTTPException(429, "too many login attempts; try again later")
         account = account_store.authenticate(payload.username, payload.password)
         if account is None:
             login_throttle.record_failure(source, username)
+            audit(
+                "auth.login",
+                status="failed",
+                actor_username=username,
+                source=source,
+                details={"reason": "invalid_credentials"},
+            )
             raise HTTPException(401, "invalid username or password")
         login_throttle.record_success(username)
+        audit("auth.login", actor=account, source=source)
         response.set_cookie(
             "datavalor_session",
             session_signer.issue(account),
@@ -309,6 +352,7 @@ def create_app(
 
     @app.post("/api/auth/logout")
     def logout(response: Response):
+        audit("auth.logout", actor=current_account())
         response.delete_cookie("datavalor_session", path="/", samesite="lax")
         return envelope({"logged_out": True})
 
@@ -322,37 +366,69 @@ def create_app(
         assert account_store is not None
         return envelope({"accounts": [account_payload(item) for item in account_store.list_accounts()]})
 
-    @app.post("/api/admin/accounts", status_code=201)
-    def create_account(payload: AccountCreatePayload):
+    @app.get("/api/admin/audit")
+    def list_audit_events(limit: int = 100):
         administrator()
+        assert audit_store is not None
+        if not 1 <= limit <= 500:
+            raise HTTPException(422, "audit limit must be between 1 and 500")
+        return envelope({"events": audit_store.list_events(limit=limit)})
+
+    @app.post("/api/admin/accounts", status_code=201)
+    def create_account(payload: AccountCreatePayload, request: Request):
+        actor = administrator()
         assert account_store is not None
         try:
             account = account_store.create_account(payload.username, payload.password, payload.role)
         except ValueError as exc:
             status = 409 if "already exists" in str(exc) else 422
             raise HTTPException(status, str(exc)) from exc
+        audit(
+            "account.created",
+            actor=actor,
+            target_type="account",
+            target_id=account.account_id,
+            source=request.client.host if request.client else None,
+            details={"username": account.username, "role": account.role},
+        )
         return envelope({"account": account_payload(account)})
 
     @app.patch("/api/admin/accounts/{account_id}")
-    def update_account(account_id: str, payload: AccountActivePayload):
-        administrator()
+    def update_account(account_id: str, payload: AccountActivePayload, request: Request):
+        actor = administrator()
         assert account_store is not None
         try:
             account = account_store.set_active(account_id, payload.active)
         except ValueError as exc:
             status = 404 if "not found" in str(exc) else 422
             raise HTTPException(status, str(exc)) from exc
+        audit(
+            "account.status_changed",
+            actor=actor,
+            target_type="account",
+            target_id=account.account_id,
+            source=request.client.host if request.client else None,
+            details={"username": account.username, "active": account.active},
+        )
         return envelope({"account": account_payload(account)})
 
     @app.post("/api/admin/accounts/{account_id}/password")
-    def reset_account_password(account_id: str, payload: PasswordResetPayload):
-        administrator()
+    def reset_account_password(account_id: str, payload: PasswordResetPayload, request: Request):
+        actor = administrator()
         assert account_store is not None
         try:
             account = account_store.reset_password(account_id, payload.password)
         except ValueError as exc:
             status = 404 if "not found" in str(exc) else 422
             raise HTTPException(status, str(exc)) from exc
+        audit(
+            "account.password_reset",
+            actor=actor,
+            target_type="account",
+            target_id=account.account_id,
+            source=request.client.host if request.client else None,
+            details={"username": account.username},
+        )
         return envelope({"account": account_payload(account)})
 
     @app.get("/api/health")
