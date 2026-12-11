@@ -22,7 +22,13 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest>=7", "ruff>=0.4", "python-pptx>=1.0", "Pillow>=10"]
+dev = [
+  "pytest>=7",
+  "pytest-timeout>=2.4,<3",
+  "ruff>=0.4",
+  "python-pptx>=1.0",
+  "Pillow>=10",
+]
 presentation = ["python-pptx>=1.0", "Pillow>=10"]
 ui = ["fastapi>=0.110", "uvicorn>=0.29"]
 quality = ["cleanlab>=2.0", "great-expectations>=0.18", "evidently>=0.4"]
@@ -49,6 +55,8 @@ where = ["src"]
 testpaths = ["tests"]
 markers = ["pydvl: optional integration test requiring pyDVL 0.10.x"]
 pythonpath = ["src", "."]
+timeout = 30
+timeout_method = "signal"
 
 [tool.ruff]
 line-length = 100

@@ -1,26 +1,23 @@
 from __future__ import annotations
 
+import asyncio
 import json
-import multiprocessing
+import os
+import subprocess
+import sys
+import time
 from html.parser import HTMLParser
 from pathlib import Path
 
 import pytest
 
 
-def _create_accounts_concurrently(auth_root: str, prefix: str, barrier, results) -> None:
+@pytest.fixture(autouse=True)
+def fast_password_hashing(monkeypatch):
+    """Keep password-flow tests representative without paying production PBKDF2 cost."""
     from UI.server import auth
 
-    auth.PBKDF2_ITERATIONS = 1_000
-    store = auth.AccountStore(auth_root)
-    barrier.wait()
-    try:
-        for index in range(5):
-            store.create_account(f"{prefix}-{index}", "concurrent-password")
-    except Exception as exc:  # pragma: no cover - returned to the parent for assertion
-        results.put(repr(exc))
-    else:
-        results.put(None)
+    monkeypatch.setattr(auth, "PBKDF2_ITERATIONS", 1_000)
 
 
 def authenticated_app(tmp_path):
@@ -38,6 +35,61 @@ def authenticated_app(tmp_path):
 
 def login(client, username: str, password: str):
     return client.post("/api/auth/login", json={"username": username, "password": password})
+
+
+class InlineASGIClient:
+    """Synchronous facade over HTTPX's in-process ASGI transport.
+
+    Starlette's ``TestClient`` uses an AnyIO blocking portal and worker threads.
+    Some Python distributions can leave that bridge waiting indefinitely. The
+    tests only need in-process HTTP semantics, so each request is driven on its
+    own event loop while preserving the client's cookie jar.
+    """
+
+    def __init__(self, app):
+        import httpx
+
+        self.app = app
+        self.cookies = httpx.Cookies()
+
+    def request(self, method: str, path: str, **kwargs):
+        import httpx
+
+        async def send():
+            transport = httpx.ASGITransport(app=self.app)
+            async with httpx.AsyncClient(
+                transport=transport,
+                base_url="http://testserver",
+                cookies=self.cookies,
+                follow_redirects=False,
+                timeout=10,
+            ) as client:
+                response = await client.request(method, path, **kwargs)
+                self.cookies = client.cookies
+                return response
+
+        return asyncio.run(send())
+
+    def get(self, path: str, **kwargs):
+        return self.request("GET", path, **kwargs)
+
+    def post(self, path: str, **kwargs):
+        return self.request("POST", path, **kwargs)
+
+    def patch(self, path: str, **kwargs):
+        return self.request("PATCH", path, **kwargs)
+
+
+@pytest.fixture
+def asgi_client(monkeypatch):
+    """Run sync ASGI callables inline so tests never depend on worker threads."""
+    import anyio.to_thread
+
+    async def run_sync_inline(func, *args, **_kwargs):
+        return func(*args)
+
+    monkeypatch.setattr(anyio.to_thread, "run_sync", run_sync_inline)
+    return InlineASGIClient
 
 
 class ElementCatalog(HTMLParser):
@@ -132,23 +184,49 @@ def test_account_store_serializes_writes_across_processes(tmp_path):
     auth.PBKDF2_ITERATIONS = 1_000
     root = tmp_path / "auth"
     auth.AccountStore(root).bootstrap_admin("admin", "administrator-password")
-    context = multiprocessing.get_context("fork")
-    barrier = context.Barrier(2)
-    results = context.Queue()
+    start = tmp_path / "start-concurrent-writes"
+    worker = (
+        "import sys,time; from pathlib import Path; from UI.server import auth; "
+        "auth.PBKDF2_ITERATIONS=1000; root,prefix,start=sys.argv[1:4]; "
+        "deadline=time.monotonic()+10; "
+        "exec(\"while not Path(start).exists():\\n"
+        " if time.monotonic() >= deadline: raise TimeoutError('start signal')\\n"
+        " time.sleep(0.001)\\n\"); "
+        "store=auth.AccountStore(root); "
+        "[store.create_account(f'{prefix}-{index}', 'concurrent-password') "
+        "for index in range(5)]"
+    )
+    environment = os.environ.copy()
+    environment["PYTHONPATH"] = str(Path(__file__).parents[1] / "src")
     processes = [
-        context.Process(
-            target=_create_accounts_concurrently,
-            args=(str(root), prefix, barrier, results),
+        subprocess.Popen(
+            [sys.executable, "-c", worker, str(root), prefix, str(start)],
+            cwd=Path(__file__).parents[1],
+            env=environment,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
         )
         for prefix in ("team-a", "team-b")
     ]
-    for process in processes:
-        process.start()
-    for process in processes:
-        process.join(timeout=10)
+    start.touch()
+    deadline = time.monotonic() + 10
+    try:
+        results = [
+            process.communicate(timeout=max(0.1, deadline - time.monotonic()))
+            for process in processes
+        ]
+    except subprocess.TimeoutExpired:
+        for process in processes:
+            if process.poll() is None:
+                process.kill()
+            process.communicate()
+        pytest.fail("concurrent account writers did not exit within 10 seconds")
 
-    assert [process.exitcode for process in processes] == [0, 0]
-    assert [results.get(timeout=1), results.get(timeout=1)] == [None, None]
+    assert [(process.returncode, stderr) for process, (_, stderr) in zip(processes, results)] == [
+        (0, ""),
+        (0, ""),
+    ]
     assert len(auth.AccountStore(root).list_accounts()) == 11
 
 
@@ -197,10 +275,10 @@ def test_audit_store_persists_safe_events_newest_first(tmp_path):
         store.record("unsafe", details={"password": "must-not-be-written"})
 
 
-def test_authenticated_app_keeps_tour_public_and_protects_workbench_and_api(tmp_path):
-    from fastapi.testclient import TestClient
-
-    client = TestClient(authenticated_app(tmp_path))
+def test_authenticated_app_keeps_tour_public_and_protects_workbench_and_api(
+    tmp_path, asgi_client
+):
+    client = asgi_client(authenticated_app(tmp_path))
 
     assert client.get("/api/health").status_code == 200
     assert client.get("/tour/").status_code == 200
@@ -213,10 +291,8 @@ def test_authenticated_app_keeps_tour_public_and_protects_workbench_and_api(tmp_
     assert client.get("/workspace/products/secret.json").status_code == 404
 
 
-def test_encoded_dot_segments_cannot_escape_public_tour(tmp_path):
-    from fastapi.testclient import TestClient
-
-    client = TestClient(authenticated_app(tmp_path))
+def test_encoded_dot_segments_cannot_escape_public_tour(tmp_path, asgi_client):
+    client = asgi_client(authenticated_app(tmp_path))
 
     escaped = client.get("/tour/%2e%2e/server/auth.py", follow_redirects=False)
     assert escaped.status_code == 404
@@ -226,10 +302,8 @@ def test_encoded_dot_segments_cannot_escape_public_tour(tmp_path):
     assert escaped_workspace.status_code == 404
 
 
-def test_login_me_logout_and_generic_login_failure(tmp_path):
-    from fastapi.testclient import TestClient
-
-    client = TestClient(authenticated_app(tmp_path))
+def test_login_me_logout_and_generic_login_failure(tmp_path, asgi_client):
+    client = asgi_client(authenticated_app(tmp_path))
 
     wrong = login(client, "admin", "not-the-password")
     assert wrong.status_code == 401
@@ -245,10 +319,8 @@ def test_login_me_logout_and_generic_login_failure(tmp_path):
     assert client.get("/api/auth/me").status_code == 401
 
 
-def test_login_failures_are_rate_limited(tmp_path):
-    from fastapi.testclient import TestClient
-
-    client = TestClient(authenticated_app(tmp_path))
+def test_login_failures_are_rate_limited(tmp_path, asgi_client):
+    client = asgi_client(authenticated_app(tmp_path))
 
     for _ in range(8):
         assert login(client, "admin", "not-the-password").status_code == 401
@@ -257,11 +329,9 @@ def test_login_failures_are_rate_limited(tmp_path):
     assert limited.json()["detail"] == "too many login attempts; try again later"
 
 
-def test_admin_creates_accounts_and_users_cannot_manage_accounts(tmp_path):
-    from fastapi.testclient import TestClient
-
+def test_admin_creates_accounts_and_users_cannot_manage_accounts(tmp_path, asgi_client):
     app = authenticated_app(tmp_path)
-    admin = TestClient(app)
+    admin = asgi_client(app)
     assert login(admin, "admin", "administrator-password").status_code == 200
     created = admin.post(
         "/api/admin/accounts",
@@ -273,7 +343,7 @@ def test_admin_creates_accounts_and_users_cannot_manage_accounts(tmp_path):
     assert "password" not in account and "password_hash" not in account
     assert len(admin.get("/api/admin/accounts").json()["data"]["accounts"]) == 2
 
-    analyst = TestClient(app)
+    analyst = asgi_client(app)
     assert login(analyst, "analyst", "analyst-password").status_code == 200
     assert analyst.get("/api/admin/accounts").status_code == 403
     assert analyst.post(
@@ -282,11 +352,9 @@ def test_admin_creates_accounts_and_users_cannot_manage_accounts(tmp_path):
     ).status_code == 403
 
 
-def test_admin_audit_api_records_authentication_and_account_changes(tmp_path):
-    from fastapi.testclient import TestClient
-
+def test_admin_audit_api_records_authentication_and_account_changes(tmp_path, asgi_client):
     app = authenticated_app(tmp_path)
-    admin = TestClient(app)
+    admin = asgi_client(app)
     assert login(admin, "admin", "wrong-password").status_code == 401
     assert login(admin, "admin", "administrator-password").status_code == 200
     created = admin.post(
@@ -315,24 +383,22 @@ def test_admin_audit_api_records_authentication_and_account_changes(tmp_path):
     assert "audited-password" not in serialized
     assert "replacement-password" not in serialized
 
-    user = TestClient(app)
+    user = asgi_client(app)
     assert login(user, "audited-user", "replacement-password").status_code == 401
     admin.patch(f"/api/admin/accounts/{created['account_id']}", json={"active": True})
     assert login(user, "audited-user", "replacement-password").status_code == 200
     assert user.get("/api/admin/audit").status_code == 403
 
 
-def test_account_workspaces_are_isolated_for_reads_and_writes(tmp_path):
-    from fastapi.testclient import TestClient
-
+def test_account_workspaces_are_isolated_for_reads_and_writes(tmp_path, asgi_client):
     app = authenticated_app(tmp_path)
-    admin = TestClient(app)
+    admin = asgi_client(app)
     login(admin, "admin", "administrator-password")
     admin.post(
         "/api/admin/accounts",
         json={"username": "analyst", "password": "analyst-password", "role": "user"},
     )
-    analyst = TestClient(app)
+    analyst = asgi_client(app)
     login(analyst, "analyst", "analyst-password")
 
     product = {
@@ -360,17 +426,15 @@ def test_account_workspaces_are_isolated_for_reads_and_writes(tmp_path):
     assert len(workspace_dirs) == 2
 
 
-def test_deactivated_account_loses_access_with_existing_cookie(tmp_path):
-    from fastapi.testclient import TestClient
-
+def test_deactivated_account_loses_access_with_existing_cookie(tmp_path, asgi_client):
     app = authenticated_app(tmp_path)
-    admin = TestClient(app)
+    admin = asgi_client(app)
     login(admin, "admin", "administrator-password")
     account = admin.post(
         "/api/admin/accounts",
         json={"username": "analyst", "password": "analyst-password"},
     ).json()["data"]["account"]
-    analyst = TestClient(app)
+    analyst = asgi_client(app)
     login(analyst, "analyst", "analyst-password")
     assert analyst.get("/api/products").status_code == 200
 
