@@ -121,6 +121,20 @@ from .task_protocol import (
     compare_contribution_reports,
     value_contributions_under_protocol,
 )
+from .uncertainty import (
+    FailureCondition,
+    RankingStability,
+    ReliabilityLevel,
+    SensitivitySummary,
+    TargetUncertainty,
+    TransferStability,
+    UncertaintyThresholds,
+    ValuationUncertaintyAnalyzer,
+    ValuationUncertaintyEvidence,
+    ValuationUncertaintyReport,
+    analyze_valuation_uncertainty,
+    attach_valuation_uncertainty,
+)
 from .utilities import TabularTaskUtility
 from .valuators import WeightedUserTaskValuator
 from .value_functions import LearnedLinearValuator, SymbolicValuator
@@ -215,6 +229,18 @@ __all__ = [
     "stratified_shapley_values",
     "allocate_value_by_contribution",
     "TabularTaskUtility",
+    "FailureCondition",
+    "RankingStability",
+    "ReliabilityLevel",
+    "SensitivitySummary",
+    "TargetUncertainty",
+    "TransferStability",
+    "UncertaintyThresholds",
+    "ValuationUncertaintyAnalyzer",
+    "ValuationUncertaintyEvidence",
+    "ValuationUncertaintyReport",
+    "analyze_valuation_uncertainty",
+    "attach_valuation_uncertainty",
     "LearnedLinearValuator",
     "SymbolicValuator",
     "GroupShapleyValuator",
