@@ -1,47 +1,55 @@
-# DataMechBench
+# DataMechBench｜数据怎么买，买完有没有用？
 
-[复现六个采购机制、数量基线与卖家退出实验](docs/transfer_workflow.md) · [查看逐项证据](outputs/transfer_checks_v1)
+DataMechBench 是 DataValor 里用来**比较数据估值、采购和交易规则**的评测工具。比如，预算只够买三份数据，优先买便宜的、记录多的，还是能补齐现有数据缺口的？你可以让不同规则面对相同的卖家和预算，再看各自选了谁、花了多少钱、买到的数据让模型多答对了几道题。
 
-买家选择哪些数据，如何向卖家分配预算，成本变化后能收到哪些数据？在同一笔采购中，DataMechBench 记录选择、逐人收款和最终预测效果。13 个分类来源的模拟采购可以直接回放。固定已选卖家与总支付后，18 项准确率差异只需查询 918 个非空交付结果中的 608 个。详见[查询计划与复现实验](docs/transfer_workflow.md)。
+## 先看一个例子：同一批数据，拆成两份卖会怎样？
 
-**r32 研究复现** · [一页实验地图](outreach/ownership31/guide.pdf) · [仓库版运行说明](docs/replay_r32.md)
+在这笔模拟采购里，8 位卖家提供数据，平台选出得分最高的 3 份，每份付 1 个单位。现在，卖家 4 把原有记录分成两份，用两个编号分别出售，部分记录在两份里都出现。平台训练模型时，重复记录只用一次。
 
-下载后直接打开 [交互演示](outreach/r29/index.html)，切换卖家、重叠比例和评分方法，查看同一笔交易中的得分、收款、交付效果与客户损失。各面板的输入条件和解释范围见[市场实验说明](docs/market_audits.md)。
+| 看什么 | 合成一份卖 | 拆成两份卖 |
+|---|---:|---:|
+| 平台总支出 | 3 | 3 |
+| 卖家 4 的收入 | 1 | 2 |
+| 模型在同一批 62 个测试样本中答对的数量 | 50 | 46 |
 
-DataMechBench 是 DataValor 中面向**数据估值与定价机制设计**的 Python benchmark。
+**平台花了同样的钱，卖家收入翻倍，模型却少答对了 4 个样本。** 原因可以从入选名单里看出来。拆分后，这位卖家占了三个名额中的两个，另一位卖家落选了。采购方据此可以追问，挑选下一份数据时，是否应该考虑它和已选数据有多少重复？
 
-它的核心 novelty 很直接：**把数据市场方法作为完整机制评估，而不是只比较一个分数。**
-每次比较同时保留机制输出、评估者掌握的信息、经济约束和实现来源：
+[下载离线演示](outreach/r29/index.html)后用浏览器打开，无需安装 Python。在 GitHub 文件页可点击 **Download raw file** 下载。先看默认结果，再把 **Shared rows**（重叠比例）从 50% 改到 100%，观察 **Seller payment**（卖家收入）和 **Test hits**（测试答对数）。再切换 **Scoring**（评分方法），看看结论是否还成立。这个例子来自公开分类数据，报价和交易过程由实验设定。
 
-\[
-M=(\text{score},\text{allocation},\text{payment},
-\text{evaluator-held types},\text{constraints},\text{provenance}).
-\]
+## 你可以用它回答什么问题？
 
-只有当某个指标所需的输出能力和评估证据同时存在时，方法才进入该指标的比较。
-缺失支付、缺失真值、不适用指标和不可审计性质都是正式状态，不能用零值补齐。
-这一“完整机制 + 合取资格”合同是项目的中心贡献；规模审计、变形检查和来源记录
-用于验证合同，不再被包装成额外 novelty。
+| 你的问题 | 可以比较的做法 | 读结果时看什么 |
+|---|---|---|
+| 谁的数据贡献大？ | 按记录数量打分、移除某份数据后看效果变化 | 贡献排名是否符合实际效果，重复提交会不会改变排名 |
+| 预算有限，买哪几份？ | 低价优先、每元能买到的记录数优先、优先覆盖更多需求 | 是否超预算，实际交付了哪些数据，预测效果怎样 |
+| 买卖双方怎样成交？ | 用不同规则匹配买家和卖家、确定成交价 | 哪些人能成交，买家获得的价值能否覆盖支出，卖家收入能否覆盖成本 |
 
-- 公开任务合同：[`catalog/benchmark_definition.yaml`](catalog/benchmark_definition.yaml)
-- 范畴与组成：[`docs/benchmark_scope.md`](docs/benchmark_scope.md)
-- 核心技术主线：[`docs/core_contribution.md`](docs/core_contribution.md)
-- 评估协议：[`docs/evaluation_protocol.md`](docs/evaluation_protocol.md)
+这里的**完整机制**指从评分、选择到付款的一整套规则。每项比较都要有相应的证据。例如，只给出贡献分数的方法可以参加估值比较。要判断是否超支，还需要知道每位卖家收了多少钱。缺少付款记录会标为无法判断，按零元计算会让这种方法看起来格外便宜。
 
-研究对象、评估主体、指标单位和使用流程统一见
-[`benchmark_research_guide.md`](docs/benchmark_research_guide.md)。
-## 本轮可运行交付
+## 想自己跑一次？
 
-安装后的最小端到端示例无需下载数据：
+下面是另一个独立的采购练习。它使用随软件提供的公开数据和预设报价，比较 9 种采购方法。安装完成后可离线运行。在 **DataValor 仓库根目录**（能看到 `benchmark/` 的那一层）使用 Python 3.10 或更高版本，在 Linux 或 macOS 终端执行：
 
 ```bash
-datamechbench quickstart --output /tmp/my-benchmark
-datamechbench quickstart --verify --output /tmp/my-benchmark
+python -m pip install -e . -e ./benchmark
+out=$(mktemp -d)
+echo "$out"
+datamechbench quickstart --output "$out"
+datamechbench quickstart --verify --output "$out"
 ```
 
-本仓库提供 0.5.0rc1 实现、[比较合同](catalog/resource_extension_contract.json)及 r32 研究回放数据。历史实验的全量原始输入和独立归档包另行管理。
+- **先看是否跑通。** 最后一条命令输出 `"valid": true` 表示保存的结果通过校验。上面打印的目录里，`quickstart_summary.json` 记录场景数、运行次数和失败次数。
+- **再看方法有什么不同。** 打开 `raw_results.jsonl`，每行是一次运行。找出 `case_id` 相同的几行，按 `method_id` 区分方法。看 `outcome.allocations` 里的入选卖家、`outcome.payments` 里的付款金额，再用 `metrics.budget_violation` 检查是否超支。遇到同一种方法有多次运行时，记得一起看。
+- **想贡献一个想法？** 可以在 [Issues](https://github.com/OpenDIV-Lab/DataValor/issues) 用中文写下一个采购问题、公开数据链接或希望增加的指标。想直接提交修改，可从[场景模板](case_submission_template/)和[贡献指南](CONTRIBUTING.md)开始。
 
-## 三个任务，而不是一个混合总榜
+## 深入了解实验与评测规则
+
+- **追踪拆分案例**：[市场实验说明](docs/market_audits.md) · [一页实验地图](outreach/ownership31/guide.pdf) · [r32 复现说明](docs/replay_r32.md)
+- **研究卖家退出的影响**：[采购实验与复现步骤](docs/transfer_workflow.md) · [逐项证据](outputs/transfer_checks_v1/)。实验用 13 个分类数据来源模拟采购，考察卖家成本变化后哪些数据仍能交付。
+- **了解评测设计**：[研究指南](docs/benchmark_research_guide.md) · [评测范围](docs/benchmark_scope.md) · [核心贡献](docs/core_contribution.md) · [评估协议](docs/evaluation_protocol.md)
+- **查阅机器可读的定义**：[任务与指标](catalog/benchmark_definition.yaml) · [比较条件](catalog/resource_extension_contract.json)
+
+## 三个任务各自比较什么？
 
 | 任务 | 决策问题 | Reference / Extended | 代表性结构轴 |
 |---|---|---:|---|
