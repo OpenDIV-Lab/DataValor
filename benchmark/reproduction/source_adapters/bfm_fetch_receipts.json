@@ -1,0 +1,140 @@
+[
+  {
+    "name": "bfm_metadata",
+    "url": "https://api.github.com/repos/xue74193-dot/BFM-SWM",
+    "bytes": 5142,
+    "sha256": "cb56acbbdd733c4c8fe3465937589bf9b0c062e71bf708871f0fe3cf2f124702"
+  },
+  {
+    "name": "bfm_tree",
+    "url": "https://api.github.com/repos/xue74193-dot/BFM-SWM/git/trees/82f97be91f4404a9f943c5ebf3d60a272a76a13d?recursive=1",
+    "bytes": 8928,
+    "sha256": "2ae9d01b36b07ad03e7db5e4e4fbe49a078ae572210e36f50cda41cc66ec5fd4"
+  },
+  {
+    "path": "bfm/Crowdsourcing/BFM-VM.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Crowdsourcing/BFM-VM.h",
+    "bytes": 4642,
+    "sha256": "4b377288e5c817349602c6426644a3b9c5a07403284de3350daae5ee326bc61c"
+  },
+  {
+    "path": "bfm/Crowdsourcing/CMakeLists.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Crowdsourcing/CMakeLists.txt",
+    "bytes": 193,
+    "sha256": "7c0a327fcec864f379d73ecafc69bf9fb5893ecb69aa6f8264b5fffc466bd413"
+  },
+  {
+    "path": "bfm/Crowdsourcing/SIP.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Crowdsourcing/SIP.h",
+    "bytes": 10334,
+    "sha256": "4a9454e1a5a42541e9fcd745b9c3aa613330cab33590064e74c19bf94342f438"
+  },
+  {
+    "path": "bfm/Crowdsourcing/TripleEagleNm.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Crowdsourcing/TripleEagleNm.h",
+    "bytes": 7048,
+    "sha256": "6a7d07f28517660bffa8cbb22f72adbed6612c3576c80317dcb12804f93ef151"
+  },
+  {
+    "path": "bfm/Crowdsourcing/main.cpp",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Crowdsourcing/main.cpp",
+    "bytes": 2320,
+    "sha256": "10bed1752e1e18bfa1813355a7815f3ad64549ea1d9094b90d892fc8b7c11ea6"
+  },
+  {
+    "path": "bfm/Crowdsourcing/read_data.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Crowdsourcing/read_data.h",
+    "bytes": 12657,
+    "sha256": "051b07ccbb905a65d28fb2736d9f6b2bd9afcdbfbc744bbf10ec4a709abf8f8f"
+  },
+  {
+    "path": "bfm/Influence Maximization/BFM-SWM.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/BFM-SWM.h",
+    "bytes": 4883,
+    "sha256": "ba25228f97d47b58b82acd1abf37041cbad42275a76495a17c78d16acd442ed3"
+  },
+  {
+    "path": "bfm/Influence Maximization/CMakeLists.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/CMakeLists.txt",
+    "bytes": 550,
+    "sha256": "89f0b79c11957718d116213f806acbb62cc4736d4f2e3ebc524545dc007a045f"
+  },
+  {
+    "path": "bfm/Influence Maximization/Deng-CostScaled.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Deng-CostScaled.h",
+    "bytes": 4328,
+    "sha256": "9b23b52923a3ee68e413083e32a4aef27b49fb1bfd829243492d896e843fc31a"
+  },
+  {
+    "path": "bfm/Influence Maximization/Deng-Distorted.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Deng-Distorted.h",
+    "bytes": 3977,
+    "sha256": "e95a68301f85fc9c188efd88c07439d1b4476ba307a46c7d9c10e87ddd9caca2"
+  },
+  {
+    "path": "bfm/Influence Maximization/Deng-ROI.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Deng-ROI.h",
+    "bytes": 5919,
+    "sha256": "9066f8d95f1af93e7c0469a2ffdb783753fbe7f99370d55121b6a86f6b639cb9"
+  },
+  {
+    "path": "bfm/Influence Maximization/Graph/email_all/renum_edge.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Graph/email_all/renum_edge.txt",
+    "bytes": 4581515,
+    "sha256": "31831893b28b7a64b7fc0a4621016932dfea0bf6a78fe73d95e83cec8a037aa5"
+  },
+  {
+    "path": "bfm/Influence Maximization/Graph/email_all/renum_node.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Graph/email_all/renum_node.txt",
+    "bytes": 5196363,
+    "sha256": "2df2129ffc032bf70aae478f1a9d8aae3223303ea68c17439cdb15d09d0050db"
+  },
+  {
+    "path": "bfm/Influence Maximization/Graph/email_all/renum_node_cost.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Graph/email_all/renum_node_cost.txt",
+    "bytes": 7439157,
+    "sha256": "a7811a447c09f48514ef5572a7759b7da732918e9cc6cd04a9863897b1096636"
+  },
+  {
+    "path": "bfm/Influence Maximization/Graph/epinions/renum_edge.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Graph/epinions/renum_edge.txt",
+    "bytes": 9436565,
+    "sha256": "b8c26241d93a0f07bc7ebea0cde8e5bf9804056d8030b3a53b02d79f33f94ebe"
+  },
+  {
+    "path": "bfm/Influence Maximization/Graph/epinions/renum_node.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Graph/epinions/renum_node.txt",
+    "bytes": 2539186,
+    "sha256": "b9d53ee75823bfdfd1aa18926b97e6dbba721ff0c3228cf7f4be89ac84a028ec"
+  },
+  {
+    "path": "bfm/Influence Maximization/Graph/slashdot/renum_edge.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Graph/slashdot/renum_edge.txt",
+    "bytes": 9841546,
+    "sha256": "c4654c774c175277420073cb9d8ee11a53854baf737daaadb886b64229d756b3"
+  },
+  {
+    "path": "bfm/Influence Maximization/Graph/slashdot/renum_node.txt",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/Graph/slashdot/renum_node.txt",
+    "bytes": 1390449,
+    "sha256": "3afeb6b763f82c15e966abb8ed30c944628387a9812a844d149d97729132f07b"
+  },
+  {
+    "path": "bfm/Influence Maximization/main.cpp",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/main.cpp",
+    "bytes": 3557,
+    "sha256": "40de5752157668490d7d997bc7fa8036078ddea0c36dbb04d5ec32a92aa6e29e"
+  },
+  {
+    "path": "bfm/Influence Maximization/utilityfunction.h",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/Influence%20Maximization/utilityfunction.h",
+    "bytes": 9758,
+    "sha256": "620ecb20f4e7f6a06bfcaa1ca99942692405a2254b3f7799b54f39a5cc7b6187"
+  },
+  {
+    "path": "bfm/README.md",
+    "url": "https://raw.githubusercontent.com/xue74193-dot/BFM-SWM/82f97be91f4404a9f943c5ebf3d60a272a76a13d/README.md",
+    "bytes": 687,
+    "sha256": "a8f904251ea40297cd01fbe6d4ce5e6718b6bcd748a9293d28723fb3f21dc4e7"
+  }
+]

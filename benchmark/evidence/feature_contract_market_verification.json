@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "errors": [],
+  "outcome_count": 86016,
+  "case_count": 3072,
+  "oracle_cases_reenumerated": 3072,
+  "status_counts": {
+    "completed": 86016
+  },
+  "scope": "Recomputes every recorded allocation/payment/feature/task metric and all exact finite reference values. Original model fits and preprocessing are a separate reconstruction check."
+}

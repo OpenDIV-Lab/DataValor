@@ -1,0 +1,12 @@
+{
+  "development": "February gaps for 678 units inspected before selection",
+  "test": "2024-11",
+  "exclude": "all paired unit IDs",
+  "minimum": 10,
+  "contrast": "cgl_deterministic - jt_greedy_tm",
+  "budget": 15,
+  "assignment_seeds": [2141,2142,2143],
+  "primary": "mean attainable feature coverage gap across new units averaging assignments",
+  "secondary": "split by top to bottom quantile ratio at 50, report both groups",
+  "uncertainty": "resample whole source clusters with replacement, 10000 replicates, percentile 95%, descriptive"
+}

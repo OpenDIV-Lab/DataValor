@@ -1,0 +1,7 @@
+{
+  "valid": true,
+  "errors": [],
+  "outcome_count": 144,
+  "outcome_metrics_replayed": 288,
+  "scope": "Recompute public-data evaluation from saved score vectors; no privacy attack or deployed-release certification."
+}

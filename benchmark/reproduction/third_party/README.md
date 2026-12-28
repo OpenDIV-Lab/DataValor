@@ -1,0 +1,3 @@
+# Original third-party notices
+
+DAVED MIT and DAM Apache-2.0 license texts and pinned source provenance are packaged unchanged under `datamechbench/_vendor` in the wheel. The apricot-select 0.6.1 PyPI source distribution and locally built wheel omit their upstream license text. `apricot_LICENSE.txt` preserves the original MIT notice fetched from the upstream GitHub license endpoint on 2026-12-23 (notice SHA-256 fd83979e854355b4acab141a0285166ea1a4b7373a15cf4ebfbd98a5da7ec15d). This is a sidecar; the dependency wheel is not modified. Dependency package metadata and licenses remain in each wheel; external datasets retain source-specific terms and are fetch-only when reuse is unclear. The project license does not relicense them.

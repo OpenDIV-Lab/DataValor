@@ -1,0 +1,64 @@
+schema_version: "1.0"
+suite_id: datamechbench-reference-v0.3
+description: >-
+  Frozen reference mechanisms and structural axes used by the benchmark's
+  primary valuation, procurement, and trading evaluations.
+flagships:
+  valuation:
+    setting_id: V-REPLICATION-ROBUSTNESS
+    structural_axis: replication_factor
+    method_ids:
+      - shapley_exact
+      - tmc_shapley
+      - banzhaf_exact
+      - knn_shapley
+      - volume_shapley
+      - robust_volume_shapley
+  procurement:
+    setting_id: P-MARKET-CONCENTRATION
+    structural_axis: largest_singleton_share
+    method_ids:
+      - generalized_proportional_share
+      - cgl_deterministic
+      - cgl_randomized
+      - jt_greedy_tm
+      - jt_random_eom
+      - jt_deterministic_eom
+  trading:
+    setting_id: T-MARKET-THICKNESS
+    structural_axis: efficient_trade_count
+    method_ids:
+      - mcafee
+      - trade_reduction
+      - sbba
+      - lottery_muda
+      - vickrey_muda
+parity_evidence:
+  shapley_exact: {status: verified, record: benchmark/evidence/external_svarm_exact_shapley_v1.json}
+  tmc_shapley: {status: not_yet_independently_verified}
+  banzhaf_exact: {status: not_yet_independently_verified}
+  knn_shapley: {status: verified, record: benchmark/evidence/external_opendataval_knn_shapley_v1.json}
+  volume_shapley: {status: not_yet_independently_verified}
+  robust_volume_shapley: {status: not_yet_independently_verified}
+  generalized_proportional_share: {status: not_yet_independently_verified}
+  cgl_deterministic: {status: not_yet_independently_verified}
+  cgl_randomized: {status: not_yet_independently_verified}
+  jt_greedy_tm: {status: not_yet_independently_verified}
+  jt_random_eom: {status: not_yet_independently_verified}
+  jt_deterministic_eom: {status: not_yet_independently_verified}
+  mcafee: {status: verified, record: benchmark/evidence/external_erelsgl_mcafee_v1.json}
+  trade_reduction: {status: verified, record: benchmark/evidence/external_erelsgl_trade_reduction_v1.json}
+  sbba: {status: verified, record: benchmark/evidence/external_erelsgl_sbba_v1.json}
+  lottery_muda: {status: not_yet_independently_verified}
+  vickrey_muda: {status: not_yet_independently_verified}
+evidence:
+  external_validation_records:
+    - benchmark/evidence/external_svarm_exact_shapley_v1.json
+    - benchmark/evidence/external_opendataval_knn_shapley_v1.json
+    - benchmark/evidence/external_erelsgl_mcafee_v1.json
+    - benchmark/evidence/external_erelsgl_trade_reduction_v1.json
+    - benchmark/evidence/external_erelsgl_sbba_v1.json
+  heldout_manifests:
+    - benchmark/evidence/heldout_confirmatory_v1.json
+    - benchmark/evidence/heldout_replication_v2.json
+

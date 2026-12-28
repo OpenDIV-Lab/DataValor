@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "files_replayed": [
+    "findings.json",
+    "task_structure.csv",
+    "normalization_by_family.csv"
+  ],
+  "source_manifest_sha256": "bf6f44d1e07e8e9a6ce980823cb9b136b59e1e79fdf3ff50531640fbce03ebc2",
+  "scope": "Rebuild assumption and normalization diagnostics from unchanged frozen games and outcomes."
+}

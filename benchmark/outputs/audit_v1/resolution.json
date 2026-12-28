@@ -1,0 +1,137 @@
+{
+  "feb": {
+    "means": {
+      "generalized_proportional_share": 0.8821034508574745,
+      "cgl_deterministic": 0.9085151047174026,
+      "cgl_randomized": 0.8765993920302392,
+      "jt_greedy_tm": 0.855322250238797,
+      "jt_deterministic_eom": 0.9085151047174026,
+      "jt_random_eom": 0.4619415464310004
+    },
+    "pairs": {
+      "generalized_proportional_share-cgl_deterministic": -0.026411653859926942,
+      "generalized_proportional_share-cgl_randomized": 0.005504058827235925,
+      "generalized_proportional_share-jt_greedy_tm": 0.026781200618677725,
+      "generalized_proportional_share-jt_deterministic_eom": -0.026411653859926942,
+      "generalized_proportional_share-jt_random_eom": 0.4201619044264752,
+      "cgl_deterministic-cgl_randomized": 0.03191571268716287,
+      "cgl_deterministic-jt_greedy_tm": 0.05319285447860467,
+      "cgl_deterministic-jt_deterministic_eom": 0.0,
+      "cgl_deterministic-jt_random_eom": 0.44657355828640216,
+      "cgl_randomized-jt_greedy_tm": 0.0212771417914418,
+      "cgl_randomized-jt_deterministic_eom": -0.03191571268716287,
+      "cgl_randomized-jt_random_eom": 0.4146578455992393,
+      "jt_greedy_tm-jt_deterministic_eom": -0.05319285447860467,
+      "jt_greedy_tm-jt_random_eom": 0.3933807038077975,
+      "jt_deterministic_eom-jt_random_eom": 0.44657355828640216
+    },
+    "units": 678
+  },
+  "oct": {
+    "means": {
+      "generalized_proportional_share": 0.880360690074655,
+      "cgl_deterministic": 0.9082653893115331,
+      "cgl_randomized": 0.8761224590341031,
+      "jt_greedy_tm": 0.8546938388491505,
+      "jt_deterministic_eom": 0.9082653893115331,
+      "jt_random_eom": 0.4621368702787126
+    },
+    "pairs": {
+      "generalized_proportional_share-cgl_deterministic": -0.027904699236878217,
+      "generalized_proportional_share-cgl_randomized": 0.004238231040551543,
+      "generalized_proportional_share-jt_greedy_tm": 0.025666851225504494,
+      "generalized_proportional_share-jt_deterministic_eom": -0.027904699236878217,
+      "generalized_proportional_share-jt_random_eom": 0.4182238197959426,
+      "cgl_deterministic-cgl_randomized": 0.03214293027742976,
+      "cgl_deterministic-jt_greedy_tm": 0.05357155046238271,
+      "cgl_deterministic-jt_deterministic_eom": 0.0,
+      "cgl_deterministic-jt_random_eom": 0.4461285190328208,
+      "cgl_randomized-jt_greedy_tm": 0.02142862018495295,
+      "cgl_randomized-jt_deterministic_eom": -0.03214293027742976,
+      "cgl_randomized-jt_random_eom": 0.41398558875539104,
+      "jt_greedy_tm-jt_deterministic_eom": -0.05357155046238271,
+      "jt_greedy_tm-jt_random_eom": 0.3925569685704381,
+      "jt_deterministic_eom-jt_random_eom": 0.4461285190328208
+    },
+    "units": 678
+  },
+  "listing": {
+    "means": {
+      "generalized_proportional_share": 0.9452609411723152,
+      "cgl_deterministic": 0.8867513965228916,
+      "cgl_randomized": 0.9087852014918102,
+      "jt_greedy_tm": 0.9234744048044228,
+      "jt_deterministic_eom": 0.8867513965228916,
+      "jt_random_eom": 0.4628124922420408
+    },
+    "pairs": {
+      "generalized_proportional_share-cgl_deterministic": 0.058509544649423595,
+      "generalized_proportional_share-cgl_randomized": 0.03647573968050499,
+      "generalized_proportional_share-jt_greedy_tm": 0.021786536367892406,
+      "generalized_proportional_share-jt_deterministic_eom": 0.058509544649423595,
+      "generalized_proportional_share-jt_random_eom": 0.4824484489302744,
+      "cgl_deterministic-cgl_randomized": -0.022033804968918602,
+      "cgl_deterministic-jt_greedy_tm": -0.03672300828153119,
+      "cgl_deterministic-jt_deterministic_eom": 0.0,
+      "cgl_deterministic-jt_random_eom": 0.4239389042808508,
+      "cgl_randomized-jt_greedy_tm": -0.014689203312612586,
+      "cgl_randomized-jt_deterministic_eom": 0.022033804968918602,
+      "cgl_randomized-jt_random_eom": 0.4459727092497694,
+      "jt_greedy_tm-jt_deterministic_eom": 0.03672300828153119,
+      "jt_greedy_tm-jt_random_eom": 0.460661912562382,
+      "jt_deterministic_eom-jt_random_eom": 0.4239389042808508
+    },
+    "units": 5,
+    "resolved": 7,
+    "median_spread": 101588.09870085823
+  },
+  "compressed": {
+    "means": {
+      "generalized_proportional_share": 0.8964182317969079,
+      "cgl_deterministic": 0.9324264311234314,
+      "cgl_randomized": 0.795236160199108,
+      "jt_greedy_tm": 0.7037759795828926,
+      "jt_deterministic_eom": 0.9324264311234314,
+      "jt_random_eom": 0.4690218382361998
+    },
+    "pairs": {
+      "generalized_proportional_share-cgl_deterministic": -0.03600819932652344,
+      "generalized_proportional_share-cgl_randomized": 0.1011820715977999,
+      "generalized_proportional_share-jt_greedy_tm": 0.19264225221401532,
+      "generalized_proportional_share-jt_deterministic_eom": -0.03600819932652344,
+      "generalized_proportional_share-jt_random_eom": 0.42739639356070813,
+      "cgl_deterministic-cgl_randomized": 0.13719027092432334,
+      "cgl_deterministic-jt_greedy_tm": 0.22865045154053876,
+      "cgl_deterministic-jt_deterministic_eom": 0.0,
+      "cgl_deterministic-jt_random_eom": 0.46340459288723157,
+      "cgl_randomized-jt_greedy_tm": 0.09146018061621541,
+      "cgl_randomized-jt_deterministic_eom": -0.13719027092432334,
+      "cgl_randomized-jt_random_eom": 0.3262143219629082,
+      "jt_greedy_tm-jt_deterministic_eom": -0.22865045154053876,
+      "jt_greedy_tm-jt_random_eom": 0.2347541413466928,
+      "jt_deterministic_eom-jt_random_eom": 0.46340459288723157
+    },
+    "units": 5,
+    "resolved": 12,
+    "median_spread": 2.3992593096936545
+  },
+  "0.01": {
+    "feb": 13,
+    "oct": 13,
+    "repeat": 13
+  },
+  "0.05": {
+    "feb": 7,
+    "oct": 7,
+    "repeat": 7
+  },
+  "0.1": {
+    "feb": 5,
+    "oct": 5,
+    "repeat": 5
+  },
+  "transfer": {
+    "compressed": 7,
+    "listing": 5
+  }
+}

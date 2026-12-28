@@ -1,0 +1,32 @@
+{
+  "proportional-overall": {
+    "accuracy": 79.93212519661087,
+    "coverage": 0.627185930097407,
+    "refusal": 23.49269943019943
+  },
+  "proportional-tight": {
+    "accuracy": 68.58585310570987,
+    "coverage": 0.5159388541788883,
+    "refusal": 15.120192307692308
+  },
+  "cheapest-overall": {
+    "accuracy": 80.10122152233697,
+    "coverage": 0.6292613334231019,
+    "refusal": 15.031606125356126
+  },
+  "cheapest-tight": {
+    "accuracy": 68.66482019379154,
+    "coverage": 0.5169751280554484,
+    "refusal": 11.284722222222221
+  },
+  "coverage-overall": {
+    "accuracy": 80.1520615082898,
+    "coverage": 0.6298792500803019,
+    "refusal": 15.237268518518519
+  },
+  "coverage-tight": {
+    "accuracy": 68.69529487921415,
+    "coverage": 0.5175002619453138,
+    "refusal": 11.589209401709402
+  }
+}

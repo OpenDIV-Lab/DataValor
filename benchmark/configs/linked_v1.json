@@ -1,0 +1,27 @@
+{
+ "study":"linked_v1",
+ "design":"Additional fixed-panel experiment. The 12 regression sources are distinct from the 13-source classification study. Sources, not trials, are analysis units. No original core test is amended.",
+ "data":"Unmodified CSV files from statsmodels 0.14.4 datasets. Raw rows excluded from distribution. Keep complete numeric observations. Last two tasks use only past outcomes for one-step prediction.",
+ "tasks":{
+ "ccard":["AVGEXP","AGE INCOME OWNRENT","shuffle"],
+ "cancer":["cancer","population","shuffle"],
+ "engel":["foodexp","income","shuffle"],
+ "strikes":["duration","iprod","shuffle"],
+ "randhie":["mdvis","lncoins idp lpi fmde physlm disea hlthg hlthf hlthp","shuffle"],
+ "statecrime":["violent","hs_grad poverty single urban","shuffle"],
+ "star98":["PR50M","MATHTOT LOWINC AVYRSEXP AVSALK PERSPENK PTRATIO","shuffle"],
+ "grunfeld":["invest","value capital","year"],
+ "macrodata":["unemp","realgdp realcons realinv realgovt tbilrate","ordered"],
+ "danish_data":["lrm","lry lpy ibo ide","ordered"],
+ "nile":["volume","","lag"],
+ "sunspots":["SUNACTIVITY","","lag"]
+ },
+ "cap":600,"seeds":[7411,8521,9631],"models":["ridge","forest"],
+ "split":"60/20/20 by rows or whole years for grunfeld. Keep initial quarter of training pool as common buyer data, standardize on this quarter. Divide rest into six bundles by quantiles of first feature of training data with unequal counts 10,12,15,18,20,25 percent. For ordered sources shuffle training rows before defining common subset. Score 1/(1+MSE/training variance), using common subset for variance.",
+ "purchase":"Three units buy three sellers at unit ask each. Rank by leave-one-out, exact Shapley, exact Banzhaf, row count or singleton gain, or maximize three-seller validation utility. Break ties by index. Training plus validation labels available to the valuation service. No access to test.",
+ "trade":"A separate homogeneous license market offers the chosen trained model, one license per reseller. Six buyers multiply the nonnegative improvement over common data by the specified rates. Bid on validation. Evaluate settlement on test. Reseller asks equal simulated costs. All strategies see the same seed per task, price level and repetition.",
+ "rates":[20,35,50,70,90,120],"asks":[0.5,1,2,4,8,16],"price_scales":[0.5,1,2],"bid_factors":[1,0.5],
+ "traders":["mcafee","trade_reduction","sbba","lottery_muda","vickrey_muda"],"lotteries":8,
+ "contrasts":["Shapley minus row count in test score points","McAfee realized surplus with half versus full validation bids after Shapley selection"],
+ "inference":"Two-sided exact sign tests for the two contrasts with Holm correction after equal averaging within sources. Bootstrap intervals for mean effects resample sources 10000 times at seed 99317. All other analyses descriptive."
+}

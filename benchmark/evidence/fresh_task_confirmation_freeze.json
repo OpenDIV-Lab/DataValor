@@ -1,0 +1,7 @@
+{
+  "protocol_path": "benchmark/configs/fresh_task_confirmation.yaml",
+  "protocol_sha256": "e4cb732acc727e8c2a7aacdb2181cf62a5eafdad96f565a4207f1ae387d63ac6",
+  "frozen_at_utc": "2026-12-23T12:59:05.962590+00:00",
+  "models_started": false,
+  "registration_scope": "Local timestamp and immutable protocol hash, not an external registration."
+}

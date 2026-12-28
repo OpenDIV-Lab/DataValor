@@ -1,0 +1,28 @@
+schema_version: '1.0'
+analysis_id: objective_stability_v1
+analysis_type: exploratory_post_review_analysis_of_frozen_subset_tables
+split_seeds: [941, 1201, 2027]
+representations: [ordinal, onehot]
+partitions: [iid, feature_cluster]
+dataset_families:
+  - openml-31-credit-g
+  - openml-1461-bank-marketing
+  - openml-1590-adult
+  - openml-44-spambase
+tie_tolerance: 1.0e-12
+expected_cases: 4608
+expected_iid_game_pairs: 24
+interpretation: >-
+  Same affordable subsets, costs and recorded test utilities define feature-best
+  and task-best choices. Feature ties retain deterministic and most/least task-favorable
+  views. The task maximum is a retrospective maximum on each finite recorded test set.
+  IID comparisons fix owner rows, costs and task tables across design representations;
+  clustered partitions additionally vary owner composition and price alignment.
+  The six variants and all original price, width and budget settings are retained.
+uncertainty: >-
+  Equal family/platform/price-mode hierarchical means. Split ranges vary the three
+  fixed data partitions within the same four families. Exact empirical family
+  resampling uses all 4^4 ordered draws; 95% percentile intervals and leave-one-family-out
+  ranges describe sensitivity to this panel's family composition. Seeds and cost
+  cases are nested; this analysis estimates finite-panel stability, with no new
+  confirmatory hypothesis or population-calibrated interval.

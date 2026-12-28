@@ -1,0 +1,17 @@
+{
+  "budgets": [15, 35, 65],
+  "sellers": 8,
+  "cases_per_budget": 1248,
+  "shock_count": 2,
+  "shock_multiplier": "1.10",
+  "max_rank_margin": "0.10",
+  "seeds": [13, 37, 71],
+  "methods": {
+    "generalized_proportional_share": null,
+    "cgl_deterministic": null,
+    "cgl_randomized": "3/5",
+    "jt_greedy_tm": null,
+    "jt_deterministic_eom": null,
+    "jt_random_eom": "1/2"
+  }
+}

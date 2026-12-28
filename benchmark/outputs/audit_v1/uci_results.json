@@ -1,0 +1,113 @@
+{
+  "tests": {
+    "primary": {
+      "positive": 15,
+      "n": 18,
+      "p": 0.007537841796875,
+      "holm": 0.007537841796875
+    },
+    "secondary": {
+      "positive": 15,
+      "n": 15,
+      "p": 6.103515625e-05,
+      "holm": 0.0001220703125
+    }
+  },
+  "total": {
+    "gains": 50,
+    "late": 4,
+    "harm": 23
+  },
+  "sources": {
+    "52": {
+      "gains": 2,
+      "late": 0,
+      "harm": 1
+    },
+    "151": {
+      "gains": 0,
+      "late": 0,
+      "harm": 0
+    },
+    "42": {
+      "gains": 2,
+      "late": 0,
+      "harm": 2
+    },
+    "236": {
+      "gains": 2,
+      "late": 1,
+      "harm": 1
+    },
+    "267": {
+      "gains": 2,
+      "late": 0,
+      "harm": 1
+    },
+    "148": {
+      "gains": 2,
+      "late": 0,
+      "harm": 1
+    },
+    "110": {
+      "gains": 4,
+      "late": 1,
+      "harm": 3
+    },
+    "146": {
+      "gains": 4,
+      "late": 0,
+      "harm": 3
+    },
+    "147": {
+      "gains": 2,
+      "late": 0,
+      "harm": 2
+    },
+    "78": {
+      "gains": 5,
+      "late": 0,
+      "harm": 0
+    },
+    "73": {
+      "gains": 3,
+      "late": 0,
+      "harm": 2
+    },
+    "30": {
+      "gains": 5,
+      "late": 0,
+      "harm": 4
+    },
+    "19": {
+      "gains": 0,
+      "late": 0,
+      "harm": 0
+    },
+    "26": {
+      "gains": 7,
+      "late": 1,
+      "harm": 2
+    },
+    "101": {
+      "gains": 2,
+      "late": 0,
+      "harm": 0
+    },
+    "43": {
+      "gains": 4,
+      "late": 0,
+      "harm": 0
+    },
+    "59": {
+      "gains": 0,
+      "late": 0,
+      "harm": 0
+    },
+    "186": {
+      "gains": 4,
+      "late": 1,
+      "harm": 1
+    }
+  }
+}

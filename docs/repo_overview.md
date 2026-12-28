@@ -2,7 +2,7 @@
 
 DataValor 用于数据治理、画像、评估、估值、定价和市场实验。源码位于 `src/datavalor/`，模块之间使用同一套数据产品、运行上下文和 artifact 引用。各模块既可单独使用，也可按工作流组合。
 
-DataMechBench 已迁移到独立的 [`benchmark` 分支](https://github.com/OpenDIV-Lab/DataValor/tree/benchmark/benchmark)。它评估数据估值、预算采购和双边交易机制的经济结果与理论性质，不是 `datavalor.toolkit.benchmark` 的同义目录。可复用算法放在 `src/datavalor`；DataMechBench 自有的 setting、机制适配器、指标、runner 和 leaderboard 保存在该分支的顶层 `benchmark/` 目录。`main` 只维护 DataValor Python 库及其文档和测试。
+[DataMechBench](../benchmark/README.md) 位于仓库根目录的 `benchmark/`，用于评估数据估值、预算采购和双边交易机制。可复用算法放在 `src/datavalor`，评测专用的场景、指标、适配器和结果保存在 `benchmark/`。
 
 ## 公共基础
 
@@ -57,7 +57,7 @@ DataMechBench 已迁移到独立的 [`benchmark` 分支](https://github.com/Open
 
 `src/datavalor/toolkit/benchmark/` 提供数据源、扰动、实验矩阵和 benchmark 指标；`src/datavalor/toolkit/analysis/` 提供 bootstrap 区间、策略比较、regret 和 Pareto frontier；`src/datavalor/toolkit/webui/` 提供与具体 Web 框架无关的 view/app 接口。`src/datavalor/*/backends/` 中的 DataHub、OpenMetadata、Cleanlab、Evidently、Great Expectations、TorchMetrics 等连接器采用可选依赖和 adapter 方式，未安装第三方包时核心模块仍可导入。
 
-机制设计方法的系统比较由 `benchmark` 分支中的顶层 `benchmark/` 承载。它使用独立的 `datamechbench` 包和 catalog，不向基础库反向注入榜单、论文 gate 或 held-out 数据。
+机制设计方法的系统比较由顶层 `benchmark/` 承载。它使用独立的 `datamechbench` 包和 catalog，不向基础库反向注入榜单、论文 gate 或 held-out 数据。
 
 ## 运行入口和资料位置
 

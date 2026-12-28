@@ -1,0 +1,29 @@
+{
+  "checked": 1728,
+  "counts": {
+    "banzhaf": {
+      "3nn": 29,
+      "1nn": 19,
+      "ridge": 37,
+      "low_id": 29,
+      "high_id": 29,
+      "strict": 27,
+      "strict_n": 408,
+      "pooled_gain": 29,
+      "pooled_loss": 8,
+      "pooled_changed": 107
+    },
+    "shapley": {
+      "3nn": 52,
+      "1nn": 29,
+      "ridge": 48,
+      "low_id": 52,
+      "high_id": 52,
+      "strict": 52,
+      "strict_n": 432,
+      "pooled_gain": 112,
+      "pooled_loss": 11,
+      "pooled_changed": 169
+    }
+  }
+}

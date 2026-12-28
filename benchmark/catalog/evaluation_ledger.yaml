@@ -1,0 +1,17 @@
+schema_version: "1.0"
+ledger_id: datamechbench-evaluation-ledger-v1
+suites:
+  reference:
+    config: benchmark/configs/reference_core.yaml
+    evaluation_role: smoke_verification
+    selection_data: none
+    heldout_accessed_during_selection: false
+    candidate_trials_per_method_setting: 0
+    external_data: []
+  extended:
+    config: benchmark/configs/extended_evidence.yaml
+    evaluation_role: paper_comparison
+    selection_data: development_only
+    heldout_accessed_during_selection: false
+    candidate_trials_per_method_setting: 0
+    external_data: []

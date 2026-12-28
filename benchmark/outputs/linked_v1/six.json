@@ -1,0 +1,1154 @@
+{
+  "8-equal-uniform-generalized_proportional_share": {
+    "gap": -0.15442485754985755,
+    "switch": 1.3888888888888888,
+    "conditional": -11.118589743589745,
+    "sources": {
+      "breast_cancer": -0.06944444444444438,
+      "wine": -0.787037037037037,
+      "iris": -0.4999999999999999,
+      "digits": -0.5121527777777778,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": -0.03472222222222228,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.21701388888888878,
+      "openml-151-electricity": 0.052083333333333336,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.060763888888888826
+    },
+    "interval": [
+      -0.30524505876068375,
+      -0.027377136752136745
+    ]
+  },
+  "8-equal-neighbor-generalized_proportional_share": {
+    "gap": -0.15442485754985752,
+    "switch": 1.3888888888888888,
+    "conditional": -11.118589743589741,
+    "sources": {
+      "breast_cancer": -0.06944444444444438,
+      "wine": -0.787037037037037,
+      "iris": -0.4999999999999999,
+      "digits": -0.5121527777777778,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": -0.03472222222222228,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.21701388888888876,
+      "openml-151-electricity": 0.052083333333333336,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.060763888888888826
+    },
+    "interval": [
+      -0.30524505876068375,
+      -0.027377136752136745
+    ]
+  },
+  "8-ranked-uniform-generalized_proportional_share": {
+    "gap": -0.08431267806267805,
+    "switch": 0.9615384615384616,
+    "conditional": -8.768518518518517,
+    "sources": {
+      "breast_cancer": -0.06944444444444438,
+      "wine": -0.23148148148148148,
+      "iris": -0.4999999999999999,
+      "digits": -0.26041666666666663,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": -0.03472222222222228,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.052083333333333336,
+      "openml-151-electricity": 0.052083333333333336,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.1737023682336182,
+      -0.013799857549857549
+    ]
+  },
+  "8-ranked-neighbor-generalized_proportional_share": {
+    "gap": -0.08431267806267805,
+    "switch": 0.9615384615384616,
+    "conditional": -8.768518518518517,
+    "sources": {
+      "breast_cancer": -0.06944444444444438,
+      "wine": -0.23148148148148148,
+      "iris": -0.4999999999999999,
+      "digits": -0.26041666666666663,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": -0.03472222222222228,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.052083333333333336,
+      "openml-151-electricity": 0.052083333333333336,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.1737023682336182,
+      -0.013799857549857549
+    ]
+  },
+  "8-equal-uniform-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-equal-neighbor-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-ranked-uniform-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-ranked-neighbor-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-equal-uniform-cgl_randomized": {
+    "gap": -0.043536324786324763,
+    "switch": 0.34615384615384615,
+    "conditional": -12.577160493827153,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.4305555555555554,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.03125,
+      "openml-151-electricity": -0.09895833333333326,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.005208333333333259,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.11458333333333327,
+      -0.0008012820512820399
+    ]
+  },
+  "8-equal-neighbor-cgl_randomized": {
+    "gap": -0.043536324786324763,
+    "switch": 0.34615384615384615,
+    "conditional": -12.577160493827153,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.4305555555555554,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.03125,
+      "openml-151-electricity": -0.09895833333333323,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.005208333333333259,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.11458333333333327,
+      -0.0008012820512820399
+    ]
+  },
+  "8-ranked-uniform-cgl_randomized": {
+    "gap": -0.04225427350427348,
+    "switch": 0.34615384615384615,
+    "conditional": -12.206790123456784,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.09722222222222215,
+      "iris": -0.3166666666666666,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.03125,
+      "openml-151-electricity": -0.09895833333333326,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.005208333333333259,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.0957799145299145,
+      -0.005208333333333328
+    ]
+  },
+  "8-ranked-neighbor-cgl_randomized": {
+    "gap": -0.04225427350427348,
+    "switch": 0.34615384615384615,
+    "conditional": -12.206790123456784,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.09722222222222215,
+      "iris": -0.3166666666666666,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.03125,
+      "openml-151-electricity": -0.09895833333333323,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.005208333333333259,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.0957799145299145,
+      -0.005208333333333328
+    ]
+  },
+  "8-equal-uniform-jt_greedy_tm": {
+    "gap": -0.07256054131054128,
+    "switch": 0.576923076923077,
+    "conditional": -12.577160493827154,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.7175925925925923,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.052083333333333336,
+      "openml-151-electricity": -0.16493055555555544,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.008680555555555431,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.19097222222222215,
+      -0.0013354700854700664
+    ]
+  },
+  "8-equal-neighbor-jt_greedy_tm": {
+    "gap": -0.07256054131054127,
+    "switch": 0.576923076923077,
+    "conditional": -12.57716049382715,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.7175925925925923,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.052083333333333336,
+      "openml-151-electricity": -0.1649305555555554,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.008680555555555431,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.19097222222222213,
+      -0.0013354700854700664
+    ]
+  },
+  "8-ranked-uniform-jt_greedy_tm": {
+    "gap": -0.07042378917378914,
+    "switch": 0.576923076923077,
+    "conditional": -12.206790123456782,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.16203703703703692,
+      "iris": -0.5277777777777777,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.052083333333333336,
+      "openml-151-electricity": -0.16493055555555544,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.008680555555555431,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.1596331908831908,
+      -0.008680555555555546
+    ]
+  },
+  "8-ranked-neighbor-jt_greedy_tm": {
+    "gap": -0.07042378917378914,
+    "switch": 0.576923076923077,
+    "conditional": -12.206790123456782,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.16203703703703692,
+      "iris": -0.5277777777777777,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.052083333333333336,
+      "openml-151-electricity": -0.1649305555555554,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": -0.008680555555555431,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      -0.1596331908831908,
+      -0.008680555555555546
+    ]
+  },
+  "8-equal-uniform-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-equal-neighbor-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-ranked-uniform-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-ranked-neighbor-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-equal-uniform-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-equal-neighbor-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-ranked-uniform-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "8-ranked-neighbor-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-equal-uniform-generalized_proportional_share": {
+    "gap": -0.10294619539411212,
+    "switch": 2.2991452991452994,
+    "conditional": -4.47758545022718,
+    "sources": {
+      "breast_cancer": -0.22048611111111116,
+      "wine": -0.5733024691358024,
+      "iris": -0.40432098765432106,
+      "digits": -0.26070601851851855,
+      "openml-44-spambase": 0.20587384259259262,
+      "openml-31-credit-g": 0.14322916666666652,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.11501736111111119,
+      "openml-151-electricity": -0.02676504629629652,
+      "openml-1590-adult": -0.0003858024691358347,
+      "openml-1480-ilpd": -0.03284143518518525,
+      "openml-38-sick": 0.00790895061728395,
+      "openml-46-splice": -0.06148726851851866
+    },
+    "interval": [
+      -0.21918875756766384,
+      0.0030996817129628853
+    ]
+  },
+  "16-equal-neighbor-generalized_proportional_share": {
+    "gap": -0.09905478395061736,
+    "switch": 2.3023504273504276,
+    "conditional": -4.302333075534934,
+    "sources": {
+      "breast_cancer": -0.21556712962962968,
+      "wine": -0.5478395061728396,
+      "iris": -0.37962962962962976,
+      "digits": -0.25896990740740744,
+      "openml-44-spambase": 0.20833333333333334,
+      "openml-31-credit-g": 0.14322916666666652,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.11501736111111119,
+      "openml-151-electricity": -0.026765046296296516,
+      "openml-1590-adult": -0.004340277777777807,
+      "openml-1480-ilpd": -0.029658564814814888,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.06148726851851867
+    },
+    "interval": [
+      -0.21054140328228874,
+      0.0035682091346152015
+    ]
+  },
+  "16-ranked-uniform-generalized_proportional_share": {
+    "gap": -0.12603127967711306,
+    "switch": 1.9686609686609688,
+    "conditional": -6.401878316449592,
+    "sources": {
+      "breast_cancer": -0.22048611111111116,
+      "wine": -0.6689814814814814,
+      "iris": -0.40432098765432106,
+      "digits": -0.15625,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.02170138888888886,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.11501736111111119,
+      "openml-151-electricity": -0.0021701388888890893,
+      "openml-1590-adult": 0.0043402777777777155,
+      "openml-1480-ilpd": -0.03284143518518525,
+      "openml-38-sick": -0.002893518518518539,
+      "openml-46-splice": -0.06148726851851866
+    },
+    "interval": [
+      -0.24250689992877492,
+      -0.03334919204059838
+    ]
+  },
+  "16-ranked-neighbor-generalized_proportional_share": {
+    "gap": -0.12279647435897442,
+    "switch": 1.9871794871794872,
+    "conditional": -6.179435483870971,
+    "sources": {
+      "breast_cancer": -0.21556712962962968,
+      "wine": -0.6597222222222223,
+      "iris": -0.37962962962962976,
+      "digits": -0.15625,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.02170138888888886,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.11501736111111119,
+      "openml-151-electricity": -0.0021701388888890893,
+      "openml-1590-adult": 0.0043402777777777155,
+      "openml-1480-ilpd": -0.029658564814814888,
+      "openml-38-sick": -0.002893518518518539,
+      "openml-46-splice": -0.06148726851851867
+    },
+    "interval": [
+      -0.2369813924501425,
+      -0.032600772346866265
+    ]
+  },
+  "16-equal-uniform-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-equal-neighbor-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-ranked-uniform-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-ranked-neighbor-cgl_deterministic": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-equal-uniform-cgl_randomized": {
+    "gap": -0.08588853276353277,
+    "switch": 0.7025641025641026,
+    "conditional": -12.2250101378751,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.2856481481481482,
+      "iris": -0.2555555555555556,
+      "digits": -0.011284722222222217,
+      "openml-44-spambase": -0.19531250000000003,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.19097222222222227,
+      "openml-151-electricity": 0.004513888888888956,
+      "openml-1590-adult": -0.10416666666666663,
+      "openml-1480-ilpd": -0.03645833333333332,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.04166666666666662
+    },
+    "interval": [
+      -0.14349659455128205,
+      -0.03301215277777778
+    ]
+  },
+  "16-equal-neighbor-cgl_randomized": {
+    "gap": -0.08414129273504273,
+    "switch": 0.7051282051282052,
+    "conditional": -11.932765151515149,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.27083333333333337,
+      "iris": -0.24444444444444444,
+      "digits": -0.011284722222222217,
+      "openml-44-spambase": -0.19531250000000003,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.19097222222222227,
+      "openml-151-electricity": 0.0013020833333333703,
+      "openml-1590-adult": -0.10416666666666663,
+      "openml-1480-ilpd": -0.03645833333333331,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.04166666666666662
+    },
+    "interval": [
+      -0.13950587606837608,
+      -0.03301949786324785
+    ]
+  },
+  "16-ranked-uniform-cgl_randomized": {
+    "gap": -0.05281784188034188,
+    "switch": 0.5615384615384615,
+    "conditional": -9.40591704718417,
+    "sources": {
+      "breast_cancer": 0.2713541666666667,
+      "wine": -0.2777777777777778,
+      "iris": -0.4111111111111111,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.19097222222222227,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": -0.03645833333333332,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.04166666666666662
+    },
+    "interval": [
+      -0.14081196581196578,
+      0.03052884615384616
+    ]
+  },
+  "16-ranked-neighbor-cgl_randomized": {
+    "gap": -0.05225694444444444,
+    "switch": 0.5641025641025641,
+    "conditional": -9.263731060606059,
+    "sources": {
+      "breast_cancer": 0.27864583333333337,
+      "wine": -0.2777777777777778,
+      "iris": -0.4111111111111111,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.19097222222222227,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": -0.03645833333333331,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.04166666666666662
+    },
+    "interval": [
+      -0.14081196581196578,
+      0.03211805555555556
+    ]
+  },
+  "16-equal-uniform-jt_greedy_tm": {
+    "gap": -0.14314755460588793,
+    "switch": 1.170940170940171,
+    "conditional": -12.2250101378751,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.47608024691358036,
+      "iris": -0.425925925925926,
+      "digits": -0.018807870370370364,
+      "openml-44-spambase": -0.32552083333333337,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.3182870370370371,
+      "openml-151-electricity": 0.0075231481481482605,
+      "openml-1590-adult": -0.17361111111111108,
+      "openml-1480-ilpd": -0.06076388888888886,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.06944444444444438
+    },
+    "interval": [
+      -0.23916099091880344,
+      -0.05502025462962964
+    ]
+  },
+  "16-equal-neighbor-jt_greedy_tm": {
+    "gap": -0.1402354878917379,
+    "switch": 1.1752136752136753,
+    "conditional": -11.93276515151515,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": -0.451388888888889,
+      "iris": -0.40740740740740744,
+      "digits": -0.018807870370370364,
+      "openml-44-spambase": -0.32552083333333337,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.3182870370370371,
+      "openml-151-electricity": 0.0021701388888889506,
+      "openml-1590-adult": -0.17361111111111105,
+      "openml-1480-ilpd": -0.06076388888888885,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.06944444444444438
+    },
+    "interval": [
+      -0.23250979344729344,
+      -0.055032496438746414
+    ]
+  },
+  "16-ranked-uniform-jt_greedy_tm": {
+    "gap": -0.08802973646723646,
+    "switch": 0.9358974358974359,
+    "conditional": -9.405917047184168,
+    "sources": {
+      "breast_cancer": 0.4522569444444445,
+      "wine": -0.4629629629629629,
+      "iris": -0.6851851851851852,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.3182870370370371,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": -0.06076388888888886,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.06944444444444438
+    },
+    "interval": [
+      -0.23468660968660965,
+      0.05088141025641028
+    ]
+  },
+  "16-ranked-neighbor-jt_greedy_tm": {
+    "gap": -0.0870949074074074,
+    "switch": 0.9401709401709402,
+    "conditional": -9.26373106060606,
+    "sources": {
+      "breast_cancer": 0.4644097222222222,
+      "wine": -0.4629629629629629,
+      "iris": -0.6851851851851852,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": -0.3182870370370371,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": -0.06076388888888885,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": -0.06944444444444438
+    },
+    "interval": [
+      -0.23468660968660965,
+      0.05353009259259259
+    ]
+  },
+  "16-equal-uniform-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-equal-neighbor-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-ranked-uniform-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-ranked-neighbor-jt_deterministic_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-equal-uniform-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-equal-neighbor-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-ranked-uniform-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "16-ranked-neighbor-jt_random_eom": {
+    "gap": 0.0,
+    "switch": 0.0,
+    "conditional": null,
+    "sources": {
+      "breast_cancer": 0.0,
+      "wine": 0.0,
+      "iris": 0.0,
+      "digits": 0.0,
+      "openml-44-spambase": 0.0,
+      "openml-31-credit-g": 0.0,
+      "openml-1461-bank-marketing": 0.0,
+      "openml-54-vehicle": 0.0,
+      "openml-151-electricity": 0.0,
+      "openml-1590-adult": 0.0,
+      "openml-1480-ilpd": 0.0,
+      "openml-38-sick": 0.0,
+      "openml-46-splice": 0.0
+    },
+    "interval": [
+      0.0,
+      0.0
+    ]
+  }
+}

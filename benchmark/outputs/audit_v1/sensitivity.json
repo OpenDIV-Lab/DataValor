@@ -1,0 +1,524 @@
+{
+  "included": {
+    "n": 125,
+    "sales": 2.808,
+    "empty": 0.0,
+    "loss": 30.484330484330485,
+    "sources": 12,
+    "surplus": 30.179045816
+  },
+  "excluded": {
+    "n": 307,
+    "sales": 1.1335504885993486,
+    "empty": 0.5700325732899023,
+    "loss": 61.49425287356322,
+    "sources": 12,
+    "surplus": 4.5245065798045605
+  },
+  "excluded_positive": {
+    "n": 132,
+    "sales": 2.6363636363636362,
+    "empty": 0.0,
+    "loss": 61.49425287356322,
+    "sources": 12,
+    "surplus": 10.522905454545453
+  },
+  "uniform": {
+    "intervals": [
+      [
+        -7.915713588223294,
+        2.7559733912571316
+      ],
+      [
+        0.593457149224147,
+        7.6923076923076925
+      ]
+    ],
+    "omissions": {
+      "cancer": [
+        -1.7106549364613866,
+        3.812316715542522
+      ],
+      "ccard": [
+        -2.0644511581067455,
+        3.9274924471299095
+      ],
+      "danish_data": [
+        -2.576235541535223,
+        4.100946372239748
+      ],
+      "engel": [
+        -2.0157325467059963,
+        3.8348082595870205
+      ],
+      "grunfeld": [
+        -2.070707070707069,
+        3.9393939393939394
+      ],
+      "macrodata": [
+        -2.6797385620915013,
+        5.098039215686274
+      ],
+      "nile": [
+        -2.768729641693811,
+        2.2801302931596092
+      ],
+      "randhie": [
+        -1.3211382113821124,
+        3.658536585365854
+      ],
+      "star98": [
+        -2.0337301587301573,
+        3.869047619047619
+      ],
+      "statecrime": [
+        0.4966887417218543,
+        3.3112582781456954
+      ],
+      "strikes": [
+        -1.6908212560386457,
+        3.7681159420289854
+      ],
+      "sunspots": [
+        -2.9797979797979783,
+        3.0303030303030303
+      ]
+    }
+  },
+  "ascending": {
+    "intervals": [
+      [
+        -1.6071428571428572,
+        3.7735849056603774
+      ],
+      [
+        0.5207995129870131,
+        11.309804582210239
+      ]
+    ],
+    "omissions": {
+      "cancer": [
+        1.2820512820512822,
+        5.413105413105413
+      ],
+      "ccard": [
+        0.14619883040935672,
+        4.678362573099415
+      ],
+      "danish_data": [
+        1.2345679012345678,
+        5.864197530864198
+      ],
+      "engel": [
+        1.146131805157593,
+        5.444126074498567
+      ],
+      "grunfeld": [
+        1.3274336283185841,
+        5.6047197640118
+      ],
+      "macrodata": [
+        0.9505703422053232,
+        7.224334600760456
+      ],
+      "nile": [
+        0.15625,
+        3.125
+      ],
+      "randhie": [
+        1.1904761904761905,
+        5.059523809523809
+      ],
+      "star98": [
+        1.0204081632653061,
+        5.539358600583091
+      ],
+      "statecrime": [
+        1.1217948717948718,
+        4.166666666666667
+      ],
+      "strikes": [
+        0.9915014164305949,
+        5.38243626062323
+      ],
+      "sunspots": [
+        1.0324483775811208,
+        5.899705014749262
+      ]
+    }
+  },
+  "descending": {
+    "intervals": [
+      [
+        -1.4619883040935693,
+        5.06343697135857
+      ],
+      [
+        1.7130228321021137,
+        11.11111111111111
+      ]
+    ],
+    "omissions": {
+      "cancer": [
+        1.3765978367748293,
+        5.6047197640118
+      ],
+      "ccard": [
+        0.5050505050505065,
+        4.848484848484849
+      ],
+      "danish_data": [
+        1.1752136752136768,
+        5.769230769230769
+      ],
+      "engel": [
+        1.084812623274163,
+        5.325443786982248
+      ],
+      "grunfeld": [
+        1.7171717171717187,
+        5.757575757575758
+      ],
+      "macrodata": [
+        1.8666666666666685,
+        7.6
+      ],
+      "nile": [
+        0.8771929824561419,
+        4.605263157894737
+      ],
+      "randhie": [
+        0.8255933952528395,
+        5.882352941176471
+      ],
+      "star98": [
+        1.3930348258706482,
+        5.6716417910447765
+      ],
+      "statecrime": [
+        2.348993288590604,
+        5.369127516778524
+      ],
+      "strikes": [
+        1.3605442176870761,
+        5.539358600583091
+      ],
+      "sunspots": [
+        1.7382413087934576,
+        3.9877300613496933
+      ]
+    }
+  },
+  "1": {
+    "low": 5,
+    "high": 5,
+    "winners": [
+      "cgl_deterministic",
+      "generalized_proportional_share"
+    ],
+    "groups": [
+      {
+        "group": [
+          "aws-data-exchange"
+        ],
+        "top": "cgl_deterministic",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "datarade"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      }
+    ]
+  },
+  "2": {
+    "low": 5,
+    "high": 5,
+    "winners": [
+      "generalized_proportional_share"
+    ],
+    "groups": [
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "datarade"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange",
+          "datarade"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange",
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "datarade",
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "datarade",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      }
+    ]
+  },
+  "3": {
+    "low": 5,
+    "high": 5,
+    "winners": [
+      "generalized_proportional_share"
+    ],
+    "groups": [
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange",
+          "datarade"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange",
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "datarade",
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "datarade",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange",
+          "datarade",
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange",
+          "datarade",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange",
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "datarade",
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      }
+    ]
+  },
+  "4": {
+    "low": 5,
+    "high": 5,
+    "winners": [
+      "generalized_proportional_share"
+    ],
+    "groups": [
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange",
+          "datarade",
+          "snowflake"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange",
+          "datarade",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange",
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "aws-data-exchange",
+          "datarade",
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      },
+      {
+        "group": [
+          "beijing-international-data-exchange",
+          "datarade",
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      }
+    ]
+  },
+  "5": {
+    "low": 5,
+    "high": 5,
+    "winners": [
+      "generalized_proportional_share"
+    ],
+    "groups": [
+      {
+        "group": [
+          "aws-data-exchange",
+          "beijing-international-data-exchange",
+          "datarade",
+          "snowflake",
+          "zhejiang-big-data-exchange"
+        ],
+        "top": "generalized_proportional_share",
+        "resolved": 5
+      }
+    ]
+  }
+}

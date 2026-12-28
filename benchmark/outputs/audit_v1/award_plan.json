@@ -1,0 +1,7 @@
+{
+ "scope":"Local design after inspecting schema and status counts, before supplier linkage. Public procurement proxy for supplier recurrence.",
+ "filter":"One active award, positive CLP amount, dated in 2024, one named supplier ID, known buyer ID and OCID. Unique OCID. Use UTC dates.",
+ "unit":"Buyer-month with at least ten eligible awards and at least one adjacent pair on distinct dates.",
+ "contrast":"Fraction of successive awards going to the same supplier across date boundaries minus the expected fraction after permuting supplier IDs within buyer-month. Sort by timestamp then OCID. Average months within buyer, then buyers equally. Bootstrap whole buyers 20000 times, seed 7405.",
+ "checks":"Same comparison including same-day pairs, removing the largest supplier in each buyer-month, and restricted to December. Descriptive. These are awards, not observed fulfillment."
+}

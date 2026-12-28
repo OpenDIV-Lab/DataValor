@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "files": {
+    "scale_case_support.csv": true,
+    "scale_frontier.csv": true,
+    "acquisition_by_family.csv": true,
+    "source_variant_pairs.csv": true,
+    "private_count_clipped_frontier.csv": true,
+    "findings.json": true
+  },
+  "scope": "Deterministic derivation replay from three frozen study outputs; no new independent sample."
+}

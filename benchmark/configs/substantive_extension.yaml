@@ -1,0 +1,33 @@
+schema_version: '1.0'
+study_id: cross-task-market-v1
+dataset_families: [breast_cancer, wine, digits, diabetes, openml-44-spambase, openml-31-credit-g, openml-1461-bank-marketing]
+split_seeds: [67, 83]
+owner_partitions: [iid, quantity_skew]
+owner_count: 6
+maximum_rows: 240
+models: [linear, forest]
+forest_trees: 24
+budget_ratios: [0.25, 0.5]
+cost_utility_alignments: [positive, permuted]
+permutation_seed: 61224
+cohort_ids: [aws-data-exchange--subscription, datarade--one-off, beijing-international-data-exchange--usage-based]
+seeds: [1701, 2903, 4703]
+oracle: budget_optimum
+methods: [generalized_proportional_share, cgl_deterministic, cgl_randomized, jt_greedy_tm, jt_random_tm, jt_random_eom, jt_deterministic_eom, bfm_vm, triple_eagle_randomized, triple_eagle_deterministic, proportional_share, procurement_vcg, uniform_posted_offer, reverse_second_price]
+practical_tie_tolerance: 0.01
+query_caps: [16, 64, 256]
+licensing:
+  buyer_count: 2
+  owner_count: 4
+  exclusivity: [nonexclusive, exclusive]
+  purpose_policy: [open, restricted]
+  horizon_policy: [current, expired]
+  methods: [independent, single_use, rights_aware_greedy, joint_oracle]
+privacy:
+  epsilons: [0.5, 1, 3, 8]
+  delta: 0.00001
+  primary_methods: [dp_tnn_shapley, dp_knn_shapley]
+  nonprivate_companions: [tnn_shapley, knn_shapley]
+  additional_comparator: bounded_owner_laplace
+evidence_class: exploratory_controlled_extension
+source_scope: Measured task utilities and observed listed-price shapes; license restrictions and reservation-cost proxies are specified experimental inputs.

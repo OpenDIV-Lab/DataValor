@@ -1,0 +1,226 @@
+[
+  {
+    "cohort_id": "aws-data-exchange--subscription",
+    "platform": "AWS Data Exchange",
+    "price_mode": "subscription",
+    "raw_price_statistics": {
+      "maximum": 1524000.0,
+      "median": 20000.0,
+      "minimum": 5.0,
+      "q25": 4800.0,
+      "q75": 40800.0
+    },
+    "reported_costs": {
+      "o0": "0.636966391",
+      "o1": "0.820383222",
+      "o2": "0.906445218",
+      "o3": "0.962400216",
+      "o4": "1.037599784",
+      "o5": "1.063486262",
+      "o6": "1.127299741",
+      "o7": "1.252689112"
+    },
+    "source_row_count": 1592,
+    "transformation_diagnostics": {
+      "selected_log_median": 9.7597081808409,
+      "winsor_lower_price": 243.02250000000004,
+      "winsor_upper_price": 299400.0
+    }
+  },
+  {
+    "cohort_id": "beijing-international-data-exchange--usage-based",
+    "platform": "Beijing International Data Exchange",
+    "price_mode": "usage-based",
+    "raw_price_statistics": {
+      "maximum": 13.851590106007066,
+      "median": 0.021201413427561835,
+      "minimum": 0.0014134275618374558,
+      "q25": 0.012720848056537101,
+      "q75": 0.08480565371024734
+    },
+    "reported_costs": {
+      "o0": "0.453837317",
+      "o1": "0.453837317",
+      "o2": "0.453837317",
+      "o3": "0.753239439",
+      "o4": "1.246760561",
+      "o5": "1.733589666",
+      "o6": "4.746584133",
+      "o7": "22.049332511"
+    },
+    "source_row_count": 196,
+    "transformation_diagnostics": {
+      "selected_log_median": 0.02785275092151211,
+      "winsor_lower_price": 0.011307420494699646,
+      "winsor_upper_price": 0.8480565371024735
+    }
+  },
+  {
+    "cohort_id": "datarade--one-off",
+    "platform": "Datarade",
+    "price_mode": "one-off",
+    "raw_price_statistics": {
+      "maximum": 999999.0,
+      "median": 319.0,
+      "minimum": 0.15,
+      "q25": 75.0,
+      "q75": 1803.4825870646764
+    },
+    "reported_costs": {
+      "o0": "0.584130098",
+      "o1": "0.588345033",
+      "o2": "0.785043927",
+      "o3": "0.936471122",
+      "o4": "1.063528878",
+      "o5": "1.23238328",
+      "o6": "1.385859425",
+      "o7": "1.566719709"
+    },
+    "source_row_count": 695,
+    "transformation_diagnostics": {
+      "selected_log_median": 5.878805451271373,
+      "winsor_lower_price": 25.0,
+      "winsor_upper_price": 20000.0
+    }
+  },
+  {
+    "cohort_id": "datarade--subscription",
+    "platform": "Datarade",
+    "price_mode": "subscription",
+    "raw_price_statistics": {
+      "maximum": 500000.0,
+      "median": 8400.0,
+      "minimum": 1.0,
+      "q25": 2701.4069264069262,
+      "q75": 14925.373134328358
+    },
+    "reported_costs": {
+      "o0": "0.627232097",
+      "o1": "0.823848259",
+      "o2": "0.89999713",
+      "o3": "0.987739231",
+      "o4": "1.012260769",
+      "o5": "1.012260769",
+      "o6": "1.132994914",
+      "o7": "1.243903214"
+    },
+    "source_row_count": 1082,
+    "transformation_diagnostics": {
+      "selected_log_median": 9.09888108991332,
+      "winsor_lower_price": 100.0,
+      "winsor_upper_price": 180000.0
+    }
+  },
+  {
+    "cohort_id": "datarade--usage-based",
+    "platform": "Datarade",
+    "price_mode": "usage-based",
+    "raw_price_statistics": {
+      "maximum": 20000.0,
+      "median": 1.5,
+      "minimum": 0.01,
+      "q25": 0.2597402597402597,
+      "q75": 30.0
+    },
+    "reported_costs": {
+      "o0": "0.030380439",
+      "o1": "0.187389492",
+      "o2": "0.416735694",
+      "o3": "0.712414374",
+      "o4": "1.287585626",
+      "o5": "3.129150068",
+      "o6": "4.73317865",
+      "o7": "7.181957567"
+    },
+    "source_row_count": 209,
+    "transformation_diagnostics": {
+      "selected_log_median": 0.9729550745276567,
+      "winsor_lower_price": 0.01,
+      "winsor_upper_price": 15000.0
+    }
+  },
+  {
+    "cohort_id": "snowflake--subscription",
+    "platform": "Snowflake",
+    "price_mode": "subscription",
+    "raw_price_statistics": {
+      "maximum": 420000.0,
+      "median": 5020.0,
+      "minimum": 72.0,
+      "q25": 1485.0,
+      "q75": 18000.0
+    },
+    "reported_costs": {
+      "o0": "0.612516348",
+      "o1": "0.83430794",
+      "o2": "0.906961939",
+      "o3": "0.974954289",
+      "o4": "1.025045711",
+      "o5": "1.106654848",
+      "o6": "1.188372033",
+      "o7": "1.296315446"
+    },
+    "source_row_count": 172,
+    "transformation_diagnostics": {
+      "selected_log_median": 8.48711556006009,
+      "winsor_lower_price": 100.0,
+      "winsor_upper_price": 141749.99999999983
+    }
+  },
+  {
+    "cohort_id": "zhejiang-big-data-exchange--one-off",
+    "platform": "Zhejiang Big Data Exchange",
+    "price_mode": "one-off",
+    "raw_price_statistics": {
+      "maximum": 282685.51236749114,
+      "median": 141.3427561837456,
+      "minimum": 0.0014134275618374558,
+      "q25": 141.3427561837456,
+      "q75": 706.7137809187279
+    },
+    "reported_costs": {
+      "o0": "1.0",
+      "o1": "1.0",
+      "o2": "1.0",
+      "o3": "1.0",
+      "o4": "1.0",
+      "o5": "1.323462054",
+      "o6": "1.323462054",
+      "o7": "1.323462054"
+    },
+    "source_row_count": 735,
+    "transformation_diagnostics": {
+      "selected_log_median": 4.958237925065318,
+      "winsor_lower_price": 141.3427561837456,
+      "winsor_upper_price": 13639.484098939898
+    }
+  },
+  {
+    "cohort_id": "zhejiang-big-data-exchange--usage-based",
+    "platform": "Zhejiang Big Data Exchange",
+    "price_mode": "usage-based",
+    "raw_price_statistics": {
+      "maximum": 21201.413427561838,
+      "median": 0.0706713780918728,
+      "minimum": 0.0014134275618374558,
+      "q25": 0.04240282685512367,
+      "q75": 0.5144876325088339
+    },
+    "reported_costs": {
+      "o0": "0.140009225",
+      "o1": "0.414266871",
+      "o2": "0.414266871",
+      "o3": "0.681185632",
+      "o4": "1.318814368",
+      "o5": "3.52623386",
+      "o6": "5.332597143",
+      "o7": "49.460870351"
+    },
+    "source_row_count": 97,
+    "transformation_diagnostics": {
+      "selected_log_median": 0.10024566672277521,
+      "winsor_lower_price": 0.006219081272084806,
+      "winsor_upper_price": 226.14840989399215
+    }
+  }
+]

@@ -1,0 +1,56 @@
+schema_version: "2.0"
+ladder_id: datamechbench-track-native-scaling-v2
+no_cross_track_composite: true
+claim_boundary: >-
+  Exact-tier rows compare every headline mechanism. Research and practical
+  tiers execute only declared scalable implementations on deterministic
+  synthetic stress cases; they measure implementation behavior, not observed
+  market scale or asymptotic complexity.
+tiers:
+  exact: {interpretation: complete headline comparison at certifiable small sizes}
+  research: {interpretation: scalable research implementations at intermediate sizes}
+  practical: {interpretation: operational stress test for the most scalable registered implementations}
+tracks:
+  valuation:
+    scale_axis: owner_count
+    resource_metrics: [runtime_seconds, peak_memory_bytes, utility_calls]
+    method_ids_by_tier:
+      exact: [shapley_exact, tmc_shapley, banzhaf_exact, knn_shapley, volume_shapley, robust_volume_shapley]
+      research: [knn_shapley]
+      practical: [knn_shapley]
+    points:
+      - {scale_id: V-N4, participant_count: 4, tier: exact}
+      - {scale_id: V-N6, participant_count: 6, tier: exact}
+      - {scale_id: V-N8, participant_count: 8, tier: exact}
+      - {scale_id: V-N16, participant_count: 16, tier: research}
+      - {scale_id: V-N32, participant_count: 32, tier: research}
+      - {scale_id: V-N64, participant_count: 64, tier: practical}
+      - {scale_id: V-N128, participant_count: 128, tier: practical}
+  procurement:
+    scale_axis: seller_count
+    resource_metrics: [runtime_seconds, peak_memory_bytes, utility_oracle_calls]
+    method_ids_by_tier:
+      exact: [generalized_proportional_share, cgl_deterministic, cgl_randomized, jt_greedy_tm, jt_random_eom, jt_deterministic_eom]
+      research: [generalized_proportional_share]
+      practical: [generalized_proportional_share]
+    points:
+      - {scale_id: P-N4, participant_count: 4, tier: exact}
+      - {scale_id: P-N8, participant_count: 8, tier: exact}
+      - {scale_id: P-N16, participant_count: 16, tier: exact}
+      - {scale_id: P-N20, participant_count: 20, tier: research}
+      - {scale_id: P-N24, participant_count: 24, tier: practical}
+  trading:
+    scale_axis: participants_per_side
+    resource_metrics: [runtime_seconds, peak_memory_bytes, submitted_reports, clearing_passes]
+    method_ids_by_tier:
+      exact: [mcafee, trade_reduction, sbba, lottery_muda, vickrey_muda]
+      research: [mcafee, trade_reduction, sbba, lottery_muda, vickrey_muda]
+      practical: [mcafee, trade_reduction, sbba, lottery_muda, vickrey_muda]
+    points:
+      - {scale_id: T-N4, participant_count: 4, tier: exact}
+      - {scale_id: T-N8, participant_count: 8, tier: exact}
+      - {scale_id: T-N16, participant_count: 16, tier: exact}
+      - {scale_id: T-N64, participant_count: 64, tier: research}
+      - {scale_id: T-N128, participant_count: 128, tier: research}
+      - {scale_id: T-N256, participant_count: 256, tier: practical}
+      - {scale_id: T-N1024, participant_count: 1024, tier: practical}

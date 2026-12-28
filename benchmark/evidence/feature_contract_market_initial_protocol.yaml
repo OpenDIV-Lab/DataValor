@@ -1,0 +1,86 @@
+schema_version: '1.0'
+study_id: feature_contract_market_v1
+status: exploratory_protocol_frozen_before_mechanism_outcomes
+dataset_families:
+- breast_cancer
+- wine
+- iris
+- digits
+- diabetes
+- openml-44-spambase
+- openml-31-credit-g
+- openml-1461-bank-marketing
+- openml-50-tic-tac-toe
+- openml-54-vehicle
+- openml-151-electricity
+- openml-1590-adult
+- openml-1479-hill-valley
+- openml-1480-ilpd
+- openml-38-sick
+- openml-46-splice
+maximum_rows: 480
+split_seed: 941
+owner_count: 8
+owner_partitions:
+- iid
+- feature_cluster
+design_bandwidth_scales:
+- 0.25
+- 1.0
+design_point_cap: 96
+pca_dimensions: 16
+budget_ratios:
+- 0.15
+- 0.35
+- 0.65
+price_assignments:
+- permuted
+- quantity_rank
+permutation_seed: 92401
+seeds:
+- 13
+- 37
+- 71
+models:
+- linear
+procurement_methods:
+- generalized_proportional_share
+- cgl_deterministic
+- cgl_randomized
+- jt_greedy_tm
+- jt_random_eom
+- jt_deterministic_eom
+- bfm_vm
+- triple_eagle_randomized
+- triple_eagle_deterministic
+- proportional_share
+- procurement_vcg
+- reverse_second_price
+- uniform_posted_procurement
+- jt_random_tm
+controls:
+- buy_nothing
+- cheapest_first
+- density_greedy
+- uniform_random
+price_profile_source: benchmark/outputs/direct_market_decisions_v1/price_profiles.json
+selection_information: Unlabeled buyer design features, seller features and specified
+  posted cost proxies; labels evaluator-only.
+objective: Mean maximum Gaussian feature similarity over unlabeled design points,
+  aggregated by acquired owner bundle; normalized monotone submodular, empty=0.
+evaluation:
+- budget-feasible facility oracle ratio
+- task-family-specific heldout metric and absolute gain over buy-nothing
+- payment completeness/hard budget/seller IR
+- all-seed completion
+- per-method utility queries and runtime
+- same-family practical separation at tolerances [0,.01,.02,.05]
+- cross-family selection regret vs cheapest/greedy/no-buy controls
+replication_unit: Dataset family; owner partitions, bandwidths, price modes/assignments,
+  budgets, seeds nested. Per-platform price modes normalized separately. Regression
+  not pooled with accuracy.
+guarantee_scope: Facility objective in normalized monotone submodular domain; framework
+  check is independent of predictive utility. Posted/listed prices are not observed
+  reservation values. No new confirmatory superiority tests.
+failure_policy: Retain all failed/exhausted/unsupported runs. Case means require all
+  expected seeds complete. No post-outcome task deletion or parameter retuning.

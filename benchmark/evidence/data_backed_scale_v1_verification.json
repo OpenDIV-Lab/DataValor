@@ -1,0 +1,8 @@
+{
+  "completed_outcomes_replayed": 468,
+  "errors": [],
+  "outcome_count": 792,
+  "reference_intervals_rechecked": 36,
+  "scope": "No model refits or runtime replay. Stored feasible incumbents are checked; reference intervals are independently re-solved and small cases exhaustively enumerated.",
+  "valid": true
+}

@@ -1,0 +1,7 @@
+{
+  "valid": true,
+  "errors": [],
+  "offer_count": 100,
+  "quote_comparisons_replayed": 500,
+  "scope": "Public offer and pricing replay. Preview member hashes remain bound receipts; no hidden seller data or purchase utility is inferred."
+}

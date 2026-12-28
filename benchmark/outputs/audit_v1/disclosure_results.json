@@ -1,0 +1,499 @@
+{
+  "all": {
+    "attempts": 51,
+    "wins": 50,
+    "losses": 0,
+    "select": 0.034722222222222224,
+    "random": 0.005324074074074074,
+    "winner": 0.010185185185185186,
+    "buyer_loss": 0.00040137083333333334,
+    "rank_only": 0.01670138888888889,
+    "rank_timed": 0.034722222222222224,
+    "gap": 0.02939814814814815
+  },
+  "random": {
+    "attempts": 23,
+    "wins": 23,
+    "losses": 0,
+    "select": 0.03194444444444444,
+    "random": 0.004861111111111111,
+    "winner": 0.008796296296296297,
+    "buyer_loss": 8.26875e-05,
+    "rank_only": 0.0125,
+    "rank_timed": 0.03194444444444444,
+    "gap": 0.027083333333333334
+  },
+  "cluster": {
+    "attempts": 28,
+    "wins": 27,
+    "losses": 0,
+    "select": 0.0375,
+    "random": 0.005787037037037037,
+    "winner": 0.011574074074074073,
+    "buyer_loss": 0.0007200541666666667,
+    "rank_only": 0.02263888888888889,
+    "rank_timed": 0.0375,
+    "gap": 0.031712962962962964
+  },
+  "positive": 9,
+  "nonzero": 9,
+  "p": 0.00390625,
+  "blocks": {
+    "1": {
+      "all": {
+        "attempts": 1,
+        "wins": 1,
+        "losses": 0,
+        "select": 0.008333333333333333,
+        "random": -0.001388888888888889,
+        "winner": -0.002777777777777778,
+        "buyer_loss": 6.183333333333333e-06,
+        "rank_only": 0.0033333333333333335,
+        "rank_timed": 0.008333333333333333,
+        "gap": 0.009722222222222222
+      },
+      "random": {
+        "attempts": 1,
+        "wins": 1,
+        "losses": 0,
+        "select": 0.016666666666666666,
+        "random": -0.002777777777777778,
+        "winner": -0.005555555555555556,
+        "buyer_loss": 1.2366666666666666e-05,
+        "rank_only": 0.006666666666666667,
+        "rank_timed": 0.016666666666666666,
+        "gap": 0.019444444444444445
+      },
+      "cluster": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      }
+    },
+    "9": {
+      "all": {
+        "attempts": 1,
+        "wins": 1,
+        "losses": 0,
+        "select": 0.008333333333333333,
+        "random": 0.001388888888888889,
+        "winner": 0.002777777777777778,
+        "buyer_loss": 0.000362625,
+        "rank_only": 0.005,
+        "rank_timed": 0.008333333333333333,
+        "gap": 0.006944444444444444
+      },
+      "random": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "cluster": {
+        "attempts": 1,
+        "wins": 1,
+        "losses": 0,
+        "select": 0.016666666666666666,
+        "random": 0.002777777777777778,
+        "winner": 0.005555555555555556,
+        "buyer_loss": 0.00072525,
+        "rank_only": 0.01,
+        "rank_timed": 0.016666666666666666,
+        "gap": 0.013888888888888888
+      }
+    },
+    "29": {
+      "all": {
+        "attempts": 13,
+        "wins": 13,
+        "losses": 0,
+        "select": 0.10833333333333334,
+        "random": 0.025,
+        "winner": 0.044444444444444446,
+        "buyer_loss": 0.0006939583333333333,
+        "rank_only": 0.059583333333333335,
+        "rank_timed": 0.10833333333333334,
+        "gap": 0.08333333333333333
+      },
+      "random": {
+        "attempts": 7,
+        "wins": 7,
+        "losses": 0,
+        "select": 0.11666666666666667,
+        "random": 0.03611111111111111,
+        "winner": 0.06111111111111111,
+        "buyer_loss": -0.0005277666666666667,
+        "rank_only": 0.08166666666666667,
+        "rank_timed": 0.11666666666666667,
+        "gap": 0.08055555555555556
+      },
+      "cluster": {
+        "attempts": 6,
+        "wins": 6,
+        "losses": 0,
+        "select": 0.1,
+        "random": 0.013888888888888888,
+        "winner": 0.027777777777777776,
+        "buyer_loss": 0.0019156833333333334,
+        "rank_only": 0.04,
+        "rank_timed": 0.1,
+        "gap": 0.08611111111111111
+      }
+    },
+    "87": {
+      "all": {
+        "attempts": 9,
+        "wins": 9,
+        "losses": 0,
+        "select": 0.075,
+        "random": 0.004166666666666667,
+        "winner": 0.008333333333333333,
+        "buyer_loss": 0.0031327666666666667,
+        "rank_only": 0.04125,
+        "rank_timed": 0.075,
+        "gap": 0.07083333333333333
+      },
+      "random": {
+        "attempts": 4,
+        "wins": 4,
+        "losses": 0,
+        "select": 0.06666666666666667,
+        "random": 0.008333333333333333,
+        "winner": 0.016666666666666666,
+        "buyer_loss": 0.00096655,
+        "rank_only": 0.013333333333333334,
+        "rank_timed": 0.06666666666666667,
+        "gap": 0.058333333333333334
+      },
+      "cluster": {
+        "attempts": 5,
+        "wins": 5,
+        "losses": 0,
+        "select": 0.08333333333333333,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.005298983333333333,
+        "rank_only": 0.075,
+        "rank_timed": 0.08333333333333333,
+        "gap": 0.08333333333333333
+      }
+    },
+    "89": {
+      "all": {
+        "attempts": 7,
+        "wins": 7,
+        "losses": 0,
+        "select": 0.058333333333333334,
+        "random": 0.009722222222222222,
+        "winner": 0.019444444444444445,
+        "buyer_loss": 0.0006813,
+        "rank_only": 0.020416666666666666,
+        "rank_timed": 0.058333333333333334,
+        "gap": 0.04861111111111111
+      },
+      "random": {
+        "attempts": 4,
+        "wins": 4,
+        "losses": 0,
+        "select": 0.06666666666666667,
+        "random": 0.008333333333333333,
+        "winner": 0.016666666666666666,
+        "buyer_loss": 0.0021189666666666667,
+        "rank_only": 0.03333333333333333,
+        "rank_timed": 0.06666666666666667,
+        "gap": 0.058333333333333334
+      },
+      "cluster": {
+        "attempts": 3,
+        "wins": 3,
+        "losses": 0,
+        "select": 0.05,
+        "random": 0.011111111111111112,
+        "winner": 0.022222222222222223,
+        "buyer_loss": -0.0007563666666666667,
+        "rank_only": 0.01,
+        "rank_timed": 0.05,
+        "gap": 0.03888888888888889
+      }
+    },
+    "162": {
+      "all": {
+        "attempts": 3,
+        "wins": 3,
+        "losses": 0,
+        "select": 0.025,
+        "random": 0.001388888888888889,
+        "winner": 0.002777777777777778,
+        "buyer_loss": -0.0008442916666666667,
+        "rank_only": -0.00125,
+        "rank_timed": 0.025,
+        "gap": 0.02361111111111111
+      },
+      "random": {
+        "attempts": 2,
+        "wins": 2,
+        "losses": 0,
+        "select": 0.03333333333333333,
+        "random": 0.005555555555555556,
+        "winner": 0.011111111111111112,
+        "buyer_loss": -0.0016868,
+        "rank_only": -0.01,
+        "rank_timed": 0.03333333333333333,
+        "gap": 0.027777777777777776
+      },
+      "cluster": {
+        "attempts": 1,
+        "wins": 1,
+        "losses": 0,
+        "select": 0.016666666666666666,
+        "random": -0.002777777777777778,
+        "winner": -0.005555555555555556,
+        "buyer_loss": -1.7833333333333333e-06,
+        "rank_only": 0.0033333333333333335,
+        "rank_timed": 0.016666666666666666,
+        "gap": 0.019444444444444445
+      }
+    },
+    "165": {
+      "all": {
+        "attempts": 5,
+        "wins": 5,
+        "losses": 0,
+        "select": 0.041666666666666664,
+        "random": 0.011111111111111112,
+        "winner": 0.022222222222222223,
+        "buyer_loss": -0.00022925,
+        "rank_only": 0.03125,
+        "rank_timed": 0.041666666666666664,
+        "gap": 0.030555555555555555
+      },
+      "random": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "cluster": {
+        "attempts": 5,
+        "wins": 5,
+        "losses": 0,
+        "select": 0.08333333333333333,
+        "random": 0.022222222222222223,
+        "winner": 0.044444444444444446,
+        "buyer_loss": -0.0004585,
+        "rank_only": 0.075,
+        "rank_timed": 0.08333333333333333,
+        "gap": 0.06111111111111111
+      }
+    },
+    "242": {
+      "all": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "random": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "cluster": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      }
+    },
+    "291": {
+      "all": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "random": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "cluster": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      }
+    },
+    "294": {
+      "all": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "random": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "cluster": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      }
+    },
+    "368": {
+      "all": {
+        "attempts": 11,
+        "wins": 10,
+        "losses": 0,
+        "select": 0.08333333333333333,
+        "random": 0.009722222222222222,
+        "winner": 0.019444444444444445,
+        "buyer_loss": 0.000870525,
+        "rank_only": 0.03666666666666667,
+        "rank_timed": 0.08333333333333333,
+        "gap": 0.07361111111111111
+      },
+      "random": {
+        "attempts": 5,
+        "wins": 5,
+        "losses": 0,
+        "select": 0.08333333333333333,
+        "random": 0.002777777777777778,
+        "winner": 0.005555555555555556,
+        "buyer_loss": 0.00010893333333333333,
+        "rank_only": 0.025,
+        "rank_timed": 0.08333333333333333,
+        "gap": 0.08055555555555556
+      },
+      "cluster": {
+        "attempts": 6,
+        "wins": 5,
+        "losses": 0,
+        "select": 0.08333333333333333,
+        "random": 0.016666666666666666,
+        "winner": 0.03333333333333333,
+        "buyer_loss": 0.0016321166666666666,
+        "rank_only": 0.05,
+        "rank_timed": 0.08333333333333333,
+        "gap": 0.06666666666666667
+      }
+    },
+    "477": {
+      "all": {
+        "attempts": 1,
+        "wins": 1,
+        "losses": 0,
+        "select": 0.008333333333333333,
+        "random": 0.002777777777777778,
+        "winner": 0.005555555555555556,
+        "buyer_loss": 0.00014263333333333332,
+        "rank_only": 0.004166666666666667,
+        "rank_timed": 0.008333333333333333,
+        "gap": 0.005555555555555556
+      },
+      "random": {
+        "attempts": 0,
+        "wins": 0,
+        "losses": 0,
+        "select": 0.0,
+        "random": 0.0,
+        "winner": 0.0,
+        "buyer_loss": 0.0,
+        "rank_only": 0.0,
+        "rank_timed": 0.0,
+        "gap": 0.0
+      },
+      "cluster": {
+        "attempts": 1,
+        "wins": 1,
+        "losses": 0,
+        "select": 0.016666666666666666,
+        "random": 0.005555555555555556,
+        "winner": 0.011111111111111112,
+        "buyer_loss": 0.00028526666666666664,
+        "rank_only": 0.008333333333333333,
+        "rank_timed": 0.016666666666666666,
+        "gap": 0.011111111111111112
+      }
+    }
+  }
+}

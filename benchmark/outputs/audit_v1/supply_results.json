@@ -1,0 +1,743 @@
+{
+  "single": {
+    "listings": 519,
+    "providers": 77,
+    "groups": 96,
+    "eligible": 41,
+    "forced": 17,
+    "ties": 0,
+    "no_alternative": 8,
+    "premium": 9,
+    "median_premium": 0.2545454545454545,
+    "within_10": 27,
+    "within_50": 29,
+    "rows": {
+      "0": {
+        "minimum": "50.0",
+        "diverse": "50.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "1": {
+        "minimum": "50.0",
+        "diverse": "145.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "2": {
+        "minimum": "969.0",
+        "diverse": "969.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "3": {
+        "minimum": "749.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "9": {
+        "minimum": "378.78787878787876",
+        "diverse": "388.39393939393938",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "10": {
+        "minimum": "195.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "12": {
+        "minimum": "420.0",
+        "diverse": "420.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "13": {
+        "minimum": "275.0",
+        "diverse": "275.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "14": {
+        "minimum": "370.0",
+        "diverse": "370.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "15": {
+        "minimum": "200.0",
+        "diverse": "345.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "16": {
+        "minimum": "175.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "17": {
+        "minimum": "300.0",
+        "diverse": "370.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "18": {
+        "minimum": "275.0",
+        "diverse": "345.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "19": {
+        "minimum": "710.0",
+        "diverse": "710.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "23": {
+        "minimum": "320.0",
+        "diverse": "320.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "25": {
+        "minimum": "395.0",
+        "diverse": "395.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "26": {
+        "minimum": "345.0",
+        "diverse": "345.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "27": {
+        "minimum": "545.0",
+        "diverse": "545.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "29": {
+        "minimum": "445.0",
+        "diverse": "445.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "33": {
+        "minimum": "320.0",
+        "diverse": "320.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "34": {
+        "minimum": "395.0",
+        "diverse": "395.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "35": {
+        "minimum": "2453.4825870646764",
+        "diverse": "2453.4825870646764",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "36": {
+        "minimum": "1632.2510822510822",
+        "diverse": "1632.2510822510822",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "39": {
+        "minimum": "545.0",
+        "diverse": "545.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "40": {
+        "minimum": "795.0",
+        "diverse": "795.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "41": {
+        "minimum": "445.0",
+        "diverse": "445.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "45": {
+        "minimum": "595.0",
+        "diverse": "595.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "49": {
+        "minimum": "50.0",
+        "diverse": "55.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "52": {
+        "minimum": "60.0",
+        "diverse": "60.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "53": {
+        "minimum": "1900.0",
+        "diverse": "5600.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "54": {
+        "minimum": "322.33766233766232",
+        "diverse": "27216.277056277057",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "60": {
+        "minimum": "50.0",
+        "diverse": "55.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "61": {
+        "minimum": "224.0",
+        "diverse": "224.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "71": {
+        "minimum": "20.15",
+        "diverse": "20.15",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "75": {
+        "minimum": "1957.99",
+        "diverse": "1957.99",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "81": {
+        "minimum": "128103.84952067810",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "114": {
+        "minimum": "14925.373134328358",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "115": {
+        "minimum": "10578.358208955224",
+        "diverse": "10578.358208955224",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "140": {
+        "minimum": "1250.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "153": {
+        "minimum": "4180.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "174": {
+        "minimum": "21000.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      }
+    }
+  },
+  "all": {
+    "listings": 695,
+    "providers": 111,
+    "groups": 188,
+    "eligible": 52,
+    "forced": 24,
+    "ties": 0,
+    "no_alternative": 13,
+    "premium": 11,
+    "median_premium": 0.725,
+    "within_10": 31,
+    "within_50": 33,
+    "rows": {
+      "0": {
+        "minimum": "50.0",
+        "diverse": "50.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "1": {
+        "minimum": "50.0",
+        "diverse": "145.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "2": {
+        "minimum": "969.0",
+        "diverse": "969.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "3": {
+        "minimum": "749.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "4": {
+        "minimum": "20.0",
+        "diverse": "309.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "9": {
+        "minimum": "378.78787878787876",
+        "diverse": "388.39393939393938",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "10": {
+        "minimum": "195.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "12": {
+        "minimum": "420.0",
+        "diverse": "420.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "13": {
+        "minimum": "275.0",
+        "diverse": "275.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "14": {
+        "minimum": "370.0",
+        "diverse": "370.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "15": {
+        "minimum": "200.0",
+        "diverse": "345.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "16": {
+        "minimum": "175.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "17": {
+        "minimum": "300.0",
+        "diverse": "370.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "18": {
+        "minimum": "275.0",
+        "diverse": "345.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "19": {
+        "minimum": "710.0",
+        "diverse": "710.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "23": {
+        "minimum": "320.0",
+        "diverse": "320.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "25": {
+        "minimum": "395.0",
+        "diverse": "395.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "26": {
+        "minimum": "345.0",
+        "diverse": "345.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "27": {
+        "minimum": "545.0",
+        "diverse": "545.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "29": {
+        "minimum": "445.0",
+        "diverse": "445.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "33": {
+        "minimum": "320.0",
+        "diverse": "320.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "34": {
+        "minimum": "395.0",
+        "diverse": "395.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "35": {
+        "minimum": "2453.4825870646764",
+        "diverse": "2453.4825870646764",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "36": {
+        "minimum": "1632.2510822510822",
+        "diverse": "1632.2510822510822",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "39": {
+        "minimum": "545.0",
+        "diverse": "545.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "40": {
+        "minimum": "795.0",
+        "diverse": "795.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "41": {
+        "minimum": "445.0",
+        "diverse": "445.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "45": {
+        "minimum": "595.0",
+        "diverse": "595.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "47": {
+        "minimum": "30.303030303030303",
+        "diverse": "334.41558441558439",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "48": {
+        "minimum": "758.9567099567099",
+        "diverse": "758.9567099567099",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "49": {
+        "minimum": "50.0",
+        "diverse": "55.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "52": {
+        "minimum": "60.0",
+        "diverse": "60.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "53": {
+        "minimum": "1900.0",
+        "diverse": "5600.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "54": {
+        "minimum": "322.33766233766232",
+        "diverse": "27216.277056277057",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "60": {
+        "minimum": "50.0",
+        "diverse": "55.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "61": {
+        "minimum": "224.0",
+        "diverse": "224.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "67": {
+        "minimum": "400.0",
+        "diverse": "400.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "71": {
+        "minimum": "20.15",
+        "diverse": "20.15",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "75": {
+        "minimum": "1957.99",
+        "diverse": "1957.99",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "77": {
+        "minimum": "600.0",
+        "diverse": "600.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "81": {
+        "minimum": "128103.84952067810",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "82": {
+        "minimum": "130.83",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "114": {
+        "minimum": "14925.373134328358",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "115": {
+        "minimum": "10578.358208955224",
+        "diverse": "10578.358208955224",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "127": {
+        "minimum": "55000.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "130": {
+        "minimum": "1100.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "137": {
+        "minimum": "1600.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "140": {
+        "minimum": "1250.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "153": {
+        "minimum": "4180.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "174": {
+        "minimum": "21000.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "176": {
+        "minimum": "10000.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "179": {
+        "minimum": "400.0",
+        "diverse": "400.0",
+        "ambiguous": false,
+        "forced_same": false
+      }
+    }
+  },
+  "volume": {
+    "listings": 695,
+    "providers": 111,
+    "groups": 188,
+    "eligible": 23,
+    "forced": 20,
+    "ties": 0,
+    "no_alternative": 13,
+    "premium": 7,
+    "median_premium": 0.6125,
+    "within_10": 4,
+    "within_50": 6,
+    "rows": {
+      "0": {
+        "minimum": "60.0",
+        "diverse": "85.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "1": {
+        "minimum": "50.0",
+        "diverse": "789.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "3": {
+        "minimum": "749.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "4": {
+        "minimum": "2500.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "9": {
+        "minimum": "378.78787878787876",
+        "diverse": "489.39393939393938",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "15": {
+        "minimum": "200.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "16": {
+        "minimum": "175.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "17": {
+        "minimum": "300.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "18": {
+        "minimum": "275.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "19": {
+        "minimum": "2253.4825870646764",
+        "diverse": "2253.4825870646764",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "35": {
+        "minimum": "3606.9651741293528",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "45": {
+        "minimum": "700.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "47": {
+        "minimum": "57.359307359307353",
+        "diverse": "5395.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "48": {
+        "minimum": "5459.9567099567099",
+        "diverse": "5459.9567099567099",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "49": {
+        "minimum": "50.0",
+        "diverse": "55.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "52": {
+        "minimum": "80.0",
+        "diverse": "129.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "53": {
+        "minimum": "1900.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "60": {
+        "minimum": "50.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "67": {
+        "minimum": "400.0",
+        "diverse": "400.0",
+        "ambiguous": false,
+        "forced_same": false
+      },
+      "77": {
+        "minimum": "1680.0",
+        "diverse": "4700.0",
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "82": {
+        "minimum": "199.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "137": {
+        "minimum": "1600.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      },
+      "153": {
+        "minimum": "4180.0",
+        "diverse": null,
+        "ambiguous": false,
+        "forced_same": true
+      }
+    }
+  }
+}

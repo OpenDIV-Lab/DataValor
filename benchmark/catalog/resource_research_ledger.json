@@ -1,0 +1,126 @@
+{
+  "audited_on": "2026-12-23",
+  "resources": [
+    {
+      "actual_use": "5 specified markets;100 offers+previews;500 source quotes",
+      "name": "DAM",
+      "remaining_boundary": "No complete seller rows, observed reservations, settlements or after-purchase utility",
+      "rights": "Apache-2.0 code; public artifact receipt retained",
+      "source": "https://github.com/facebookresearch/Data_Acquisition_for_ML_Benchmark",
+      "status": "integrated_public_bridge"
+    },
+    {
+      "actual_use": "7-policy336-outcome feature-visible panel;8 independent core fixtures",
+      "name": "DAVED",
+      "remaining_boundary": "Common-budget rounding and centralized visibility are benchmark specializations",
+      "rights": "MIT pinned vendored core",
+      "source": "https://github.com/clu5/data-acquisition-via-experimental-design",
+      "status": "integrated_author_core"
+    },
+    {
+      "actual_use": "FacilityLocationSelection with native cost input",
+      "name": "apricot",
+      "remaining_boundary": "Feature similarity surrogate; no mechanism truthfulness claim",
+      "rights": "MIT;0.6.1; original sidecar notice retained",
+      "source": "https://github.com/jmschrei/apricot",
+      "status": "integrated_dependency"
+    },
+    {
+      "actual_use": "36coverage references;32 certified4 gapped;small brute check",
+      "name": "SciPy/HiGHS",
+      "remaining_boundary": "Timeout incumbent is a feasible lower bound, not an optimum",
+      "rights": "SciPy BSD-3-Clause, dependency notices retained",
+      "source": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html",
+      "status": "integrated_solver"
+    },
+    {
+      "actual_use": "8new taskfamilies; frozen2contrasts;736procurement runs",
+      "name": "OpenML",
+      "remaining_boundary": "Public is not asserted CC0; not a random sample of markets",
+      "rights": "Per-dataset metadata and MD5 receipts, verbatim Public when supplied",
+      "source": "https://www.openml.org/",
+      "status": "integrated_fetch_only"
+    },
+    {
+      "actual_use": "5platform direct-listing transfer;14methods",
+      "name": "DaDaDa",
+      "remaining_boundary": "Observed asks do not identify seller private costs",
+      "rights": "Existing release source/terms audit",
+      "source": "https://arxiv.org/abs/2607.08785",
+      "status": "existing_listing_layer"
+    },
+    {
+      "actual_use": "78 role-complete licensing records; partial financial terms",
+      "name": "DataDeal",
+      "remaining_boundary": "Deals do not expose executable owner utility/payment outcomes",
+      "rights": "Existing candidate admission and reuse audit",
+      "source": "benchmark/catalog/direct_market_source_candidates.yaml",
+      "status": "existing_deal_evidence"
+    },
+    {
+      "actual_use": "KNN-Shapley finite fixture agreement",
+      "name": "OpenDataVal",
+      "remaining_boundary": "Point valuation is not owner payment procurement",
+      "rights": "Existing pinned upstream audit",
+      "source": "https://github.com/opendataval/opendataval",
+      "status": "existing_external_agreement"
+    },
+    {
+      "actual_use": "Exact enumerator comparison including empty-set boundary",
+      "name": "S-SVARM",
+      "remaining_boundary": "Does not validate every stochastic approximation path",
+      "rights": "Existing source provenance",
+      "source": "benchmark/evidence/external_svarm_exact_shapley_results_v1.json",
+      "status": "existing_external_agreement"
+    },
+    {
+      "actual_use": "Complete PE count stage;216costcases;expected budget retained",
+      "name": "SMQ",
+      "remaining_boundary": "Counts only;no median/linear-predictor or general legacy promotion",
+      "rights": "Paper-defined independent implementation, not author-code parity",
+      "source": "https://proceedings.mlr.press/v124/zhang20b.html",
+      "status": "integrated_paper_specialization"
+    },
+    {
+      "actual_use": "Retained admission blockers",
+      "name": "BFM-SWM author repository",
+      "remaining_boundary": "Native BFM VM/SWM specializations are separate from author-code validation",
+      "rights": "Existing audit lacks redistribution authorization and output parity",
+      "source": "benchmark/outputs/kdd_external_asset_gate/audit.json (paper evidence packet)",
+      "status": "not_admitted"
+    },
+    {
+      "actual_use": "Repository listings accessible",
+      "name": "TripleEagle",
+      "remaining_boundary": "No executed comparison or completeness claim",
+      "rights": "Anonymous author repository discovery;full license/core audit incomplete",
+      "source": "https://anonymous.4open.science/r/TripleEagle-4D1B/",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "actual_use": "Repository reports paid annotation and task labels",
+      "name": "CHI24 paid annotation",
+      "remaining_boundary": "No raw redistribution;fees are not reservation costs;not substituted for a transaction market",
+      "rights": "No explicit reuse LICENSE found at audit",
+      "source": "https://github.com/Crowd-AI-Lab/If-In-A-Crowdsourced-Data-Annotation-Pipeline-A-GPT-4-Dataset",
+      "status": "candidate_not_admitted"
+    },
+    {
+      "actual_use": "Reproducible repeated bidding environment;explicit off-policy task",
+      "name": "AuctionGym",
+      "remaining_boundary": "Advertising information/utility differs from dataset resale",
+      "rights": "Primary KDD2023 paper audited",
+      "source": "https://doi.org/10.1145/3580305.3599877",
+      "status": "comparison_neighbor"
+    },
+    {
+      "actual_use": "Large-scale real-platform-derived ad auctions",
+      "name": "AuctionNet",
+      "remaining_boundary": "Realism and scale reference,not a source of observed data-market private types",
+      "rights": "Primary D&B paper audited",
+      "source": "https://papers.nips.cc/paper_files/paper/2024/hash/ab9b7c23edfea0011507f7e1eae82cd2-Abstract-Datasets_and_Benchmarks_Track.html",
+      "status": "comparison_neighbor"
+    }
+  ],
+  "scope": "Purposive source and framework audit, not a systematic exhaustive literature census"
+}

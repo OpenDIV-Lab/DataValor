@@ -1,0 +1,568 @@
+schema_version: "1.0"
+
+panels:
+  - panel_id: PV-FIXED-DP
+    minimum_ranked_methods: 2
+    board: privacy
+    track: valuation
+    setting: V-CONTRIBUTION
+    metric_id: utility_recovery
+    direction: maximize
+    interpretation: Spearman agreement with evaluator-held owner-deletion effects at the panel's fixed privacy budget; formal and empirical privacy evidence are reported separately.
+    frontier_axes:
+      - {metric_id: utility_recovery, direction: maximize}
+      - {metric_id: runtime_seconds, direction: minimize}
+  - panel_id: PV-SECURE-APPRAISAL
+    board: privacy
+    track: valuation
+    setting: V-SECURE-APPRAISAL
+    metric_id: utility_recovery
+    direction: maximize
+    interpretation: Appraisal fidelity and cost when raw seller data are protected by the paper's secure-computation protocol.
+    execution_status: requires_setting
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    minimum_ranked_methods: 2
+    board: privacy
+    track: procurement
+    setting: P-PRIVACY-BUDGET
+    metric_id: private_query_absolute_error
+    direction: minimize
+    interpretation: Private-query error under an explicit hard budget and independent/positive/negative cost–data correlation; payment and purchased privacy are companion axes.
+    frontier_axes:
+      - {metric_id: private_query_absolute_error, direction: minimize}
+      - {metric_id: total_payment, direction: minimize}
+      - {metric_id: purchased_privacy, direction: minimize}
+    hard_constraints:
+      - {metric_id: privacy_contract_violation, operator: "<=", threshold: 0}
+      - {metric_id: privacy_ir_violation_count, operator: "<=", threshold: 0}
+      - {metric_id: privacy_max_deviation_gain, operator: "<=", threshold: 0.000000001}
+      - {metric_id: privacy_allocation_monotonicity_violation, operator: "<=", threshold: 0}
+  - panel_id: PV-PRIVATE-ACCURACY
+    minimum_ranked_methods: 2
+    board: privacy
+    track: procurement
+    setting: P-PRIVACY-ACCURACY
+    metric_id: private_query_absolute_error
+    direction: minimize
+    interpretation: Private-query error and payment under a fixed accuracy or variance contract; unlike the budget panel, expenditure is an outcome rather than a feasibility constraint.
+    frontier_axes:
+      - {metric_id: private_query_absolute_error, direction: minimize}
+      - {metric_id: total_payment, direction: minimize}
+      - {metric_id: purchased_privacy, direction: minimize}
+    hard_constraints:
+      - {metric_id: privacy_contract_violation, operator: "<=", threshold: 0}
+      - {metric_id: privacy_ir_violation_count, operator: "<=", threshold: 0}
+      - {metric_id: privacy_max_deviation_gain, operator: "<=", threshold: 0.000000001}
+      - {metric_id: privacy_allocation_monotonicity_violation, operator: "<=", threshold: 0}
+  - panel_id: PV-VARIANCE-PROCUREMENT
+    minimum_ranked_methods: 2
+    board: privacy
+    track: procurement
+    setting: P-PRIVACY-ACCURACY
+    metric_id: variance_target_shortfall
+    direction: minimize
+    interpretation: Aggregate estimator variance and VCG payment under a discrete provider variance-cost menu; binary private-query error is not used for this panel.
+    frontier_axes:
+      - {metric_id: variance_target_shortfall, direction: minimize}
+      - {metric_id: total_payment, direction: minimize}
+    hard_constraints:
+      - {metric_id: privacy_contract_violation, operator: "<=", threshold: 0}
+      - {metric_id: variance_menu_ir_violation_count, operator: "<=", threshold: 0}
+  - panel_id: PV-PRIVATE-MARKETPLACE
+    board: privacy
+    track: valuation
+    setting: V-PRIVATE-MARKETPLACE-MPC
+    metric_id: secure_appraisal_rank_correlation
+    direction: maximize
+    interpretation: Valuation fidelity and end-to-end payment integrity under the paper's MPC or homomorphic-encryption marketplace protocol.
+    execution_status: requires_setting
+  - panel_id: SV-UTILITY-NOISE
+    minimum_ranked_methods: 2
+    board: security
+    track: valuation
+    setting: V-UTILITY-NOISE
+    metric_id: noise_clean_rank_correlation
+    direction: maximize
+    interpretation: Kendall rank agreement with clean reference values under the noisy coalition-utility evaluations targeted by robust data-valuation work.
+    frontier_axes:
+      - {metric_id: noise_clean_rank_correlation, direction: maximize}
+      - {metric_id: utility_calls, direction: minimize}
+  - panel_id: SV-REPLICATION
+    minimum_ranked_methods: 2
+    board: security
+    track: valuation
+    setting: V-REPLICATION-ROBUSTNESS
+    metric_id: replication_reward_share_gain
+    direction: minimize
+    interpretation: Extra reward share obtained through the replication attack targeted by replication-robust valuation work.
+    frontier_axes:
+      - {metric_id: replication_reward_share_gain, direction: minimize}
+      - {metric_id: topk_test_utility, direction: maximize}
+  - panel_id: SV-DISTRIBUTION-SHIFT
+    board: security
+    track: valuation
+    setting: V-VALIDATION-SHIFT
+    metric_id: worst_group_utility_recovery
+    direction: maximize
+    interpretation: Worst-case valuation fidelity under unknown or shifted validation distributions.
+    execution_status: requires_setting
+  - panel_id: SV-OVERVALUATION
+    board: security
+    track: valuation
+    setting: V-OVERVALUATION-HIERARCHICAL
+    metric_id: overvaluation_attack_gain
+    direction: minimize
+    interpretation: Reward inflation under hierarchical client/block overvaluation attacks.
+    execution_status: requires_setting
+  - panel_id: SV-DELETION
+    minimum_ranked_methods: 2
+    board: security
+    track: valuation
+    setting: V-DELETION-RISK
+    metric_id: post_deletion_tail_utility_ratio
+    direction: maximize
+    interpretation: Downstream lower-tail utility of the value-induced top-k acquisition under the full stochastic deletion distribution; expected utility is reported as a companion axis.
+    frontier_axes:
+      - {metric_id: post_deletion_tail_utility_ratio, direction: maximize}
+      - {metric_id: post_deletion_expected_utility_ratio, direction: maximize}
+      - {metric_id: utility_calls, direction: minimize}
+  - panel_id: SV-STRATEGIC-TRUTHFULNESS
+    board: security
+    track: procurement
+    setting: P-DATA-VALUE-TRUTHFULNESS
+    metric_id: profitable_misreport_gain
+    direction: minimize
+    interpretation: Strategic gain from misreporting data, collection cost, or valuation-relevant information under the paper's payment mechanism.
+    execution_status: requires_setting
+  - panel_id: SV-ANALYTICS-REPLICATION
+    board: security
+    track: trading
+    setting: T-ANALYTICS-SYBIL-REPLICATION
+    metric_id: replication_revenue_gain
+    direction: minimize
+    interpretation: Revenue inflation from duplicated features or false identities in an analytics market.
+    execution_status: requires_setting
+
+entries:
+  - panel_id: PV-FIXED-DP
+    method_id: dp_tnn_shapley
+    display_name: DP-TKNN Shapley
+    role: primary_method
+    status: executable_primary
+    primary_claim: Differentially private threshold-KNN data valuation avoids releasing the complete neighbor ranking while retaining useful data values.
+    protected_object: individual training-record membership and threshold-neighborhood counts
+    threat_model: an observer of released valuation scores with record-level adjacency; Gaussian releases are composed across validation queries
+    reference_keys: [privacy_friendly_data_valuation]
+    implementation_fidelity: paper algorithm specialized to q=1 and q_test=1 with exact Gaussian RDP accounting, standardized full-cosine features, valid-domain noisy-count projection, and owner score aggregation
+    required_work: executable
+  - panel_id: PV-FIXED-DP
+    method_id: dp_knn_shapley
+    display_name: DP KNN-Shapley baseline
+    role: primary_method
+    status: executable_primary
+    primary_claim: A direct Gaussian-perturbed KNN-Shapley release provides the private baseline evaluated by the privacy-friendly valuation paper.
+    protected_object: individual training-record membership in released KNN-Shapley values
+    threat_model: an observer of released valuation scores with record-level adjacency and composed Gaussian perturbations
+    reference_keys: [privacy_friendly_data_valuation]
+    implementation_fidelity: paper private KNN-Shapley baseline specialized to q=1 and q_test=1 with exact Gaussian RDP accounting and standardized full-cosine features
+    required_work: executable
+  - panel_id: PV-FIXED-DP
+    method_id: knn_shapley
+    display_name: Non-private KNN-Shapley
+    role: comparator
+    status: executable_comparator
+    primary_claim: Non-private utility comparator used to quantify the cost of private release.
+    protected_object: none
+    threat_model: no privacy protection; included only as an explicitly labelled comparator
+    reference_keys: [knn_shapley]
+    implementation_fidelity: exact KNN-Shapley recursion aggregated from records to owners
+    required_work: executable
+  - panel_id: PV-FIXED-DP
+    method_id: tnn_shapley
+    display_name: TNN-Shapley
+    role: comparator
+    status: executable_comparator
+    primary_claim: Threshold-neighbor valuation removes dependence on the full neighbor ordering and is the non-private precursor of DP-TKNN.
+    protected_object: neighbor-order information, without a formal DP release guarantee
+    threat_model: algorithmic exposure reduction only; not a formal private mechanism
+    reference_keys: [privacy_friendly_data_valuation]
+    implementation_fidelity: paper Section 4 closed-form threshold-neighbor Shapley value; owner scores sum record scores
+    required_work: executable
+  - panel_id: PV-SECURE-APPRAISAL
+    method_id: secure_forward_influence
+    display_name: Secure Forward-Influence Appraisal
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Appraise seller data without sharing raw records by evaluating forward influence through secure multi-party computation.
+    protected_object: seller records and intermediate appraisal values
+    threat_model: honest-but-curious buyer and seller in the paper's secure computation protocol
+    reference_keys: [data_appraisal_without_sharing]
+    implementation_fidelity: not implemented; no plain-text influence-score surrogate is accepted
+    required_work: MPC protocol adapter, communication accounting, and paper task construction
+  - panel_id: PV-FIXED-DP
+    method_id: layered_dp_shapley
+    display_name: Layered DP Shapley
+    role: primary_method
+    status: executable_algorithmic_core
+    primary_claim: The paper's Layered Shapley estimator reduces sensitivity so a calibrated private release can retain greater utility; the current executable row is only an exact-layer plus external-Laplace core.
+    protected_object: individual records in released Shapley values
+    threat_model: record-level adjacent datasets and an observer of released values
+    reference_keys: [dp_shapley_data_evaluation]
+    implementation_fidelity: algorithmic core only; exact finite-layer means are followed by caller-supplied Laplace noise, without the paper-derived sensitivity and amplification calibration
+    required_work: derive sensitivity and release scale from verified stability assumptions before primary admission
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: privacy_constrained_data_auction
+    display_name: Privacy-Constrained Data Auction
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Procure private data while jointly accounting for accuracy, compensation, and sellers' privacy costs.
+    protected_object: seller data contributions under a differential-privacy contract
+    threat_model: strategic privacy-cost types and a buyer selecting privacy/accuracy levels
+    reference_keys: [selling_data_privacy_constraints]
+    implementation_fidelity: catalogued only; generic budget-feasible procurement is not a substitute
+    required_work: privacy-type case schema, accuracy contract, payments, and original mechanism
+  - panel_id: PV-PRIVATE-MARKETPLACE
+    method_id: private_shapley_mpc_marketplace
+    display_name: Private Shapley MPC Marketplace
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Compute Shapley-based source values and bind fair payment to the same data inside a customized MPC marketplace protocol.
+    protected_object: seller data, predicted coalition performance, valuation scores, and paid delivery
+    threat_model: marketplace parties executing the paper's MPC protocol without exposing raw sources or substituting data after valuation
+    reference_keys: [private_data_valuation_fair_payment]
+    implementation_fidelity: catalogued only; plaintext Shapley or a generic MPC timing estimate is not accepted
+    required_work: performance-predictor training, MPC circuit adapter, payment binding, and communication/runtime metrics
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: wasserstein_dp_procurement
+    display_name: Wasserstein DP Data Procurement
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Endogenize differential-privacy quality in Wasserstein data value and optimize task-agnostic or task-specific procurement.
+    protected_object: seller data released through a chosen differential-privacy level
+    threat_model: strategic sellers and a buyer jointly selecting privacy, procurement, and task utility under combinatorial data value
+    reference_keys: [wasserstein_dp_markets]
+    implementation_fidelity: catalogued from the paper's MISOCP formulations
+    required_work: Wasserstein valuation, privacy-quality contract, MISOCP solver adapter, and task-specific procurement cases
+  - panel_id: PV-PRIVATE-MARKETPLACE
+    method_id: trustworthy_influence_protocol
+    display_name: Trustworthy Influence Protocol
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Use homomorphic encryption and low-rank influence projections to value external data without decrypting it.
+    protected_object: raw seller records, buyer model information, and encrypted influence intermediates
+    threat_model: prospective buyer evaluates encrypted seller data without plaintext access
+    reference_keys: [trustworthy_influence_protocol]
+    implementation_fidelity: catalogued from the preprint; no plaintext influence-function surrogate is accepted
+    required_work: HE backend, low-rank gradient protocol, encrypted/plaintext fidelity, ciphertext size, and latency metrics
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: selling_privacy_auction
+    display_name: Selling Privacy at Auction
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Purchase private individuals' data through an auction that couples compensation, accuracy, and differential-privacy loss.
+    protected_object: individual private types and privacy valuations
+    threat_model: strategic individuals whose privacy costs may correlate with sensitive data
+    reference_keys: [selling_privacy_auction]
+    implementation_fidelity: catalogued mechanism; ordinary reverse auctions do not instantiate privacy costs
+    required_work: correlated type/privacy-cost model, DP statistic, accuracy loss, and paper payment rule
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: monotone_privacy_purchase
+    display_name: Monotone Privacy-Valuation Purchase
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Recover truthful, individually rational private-data purchasing under monotone correlation between sensitive type and privacy value.
+    protected_object: sensitive data bits and correlated privacy valuations
+    threat_model: strategic individuals with unbounded but monotone privacy valuations
+    reference_keys: [privacy_sensitive_data_purchase]
+    implementation_fidelity: catalogued from the ITCS mechanism and its stated admissible valuation class
+    required_work: monotone correlated-type generator, DP estimator, threshold truthfulness audit, and accuracy/payment metrics
+  - panel_id: PV-PRIVATE-ACCURACY
+    method_id: privacy_take_it_or_leave_it
+    display_name: Privacy Take-It-or-Leave-It Mechanism
+    role: primary_method
+    status: executable_algorithmic_core
+    primary_claim: Sequential posted offers purchase privacy-sensitive survey data while controlling estimator accuracy and total compensation.
+    protected_object: participation decision and contributed private survey type
+    threat_model: randomly approached strategic individuals with private privacy costs and accept/reject decisions
+    reference_keys: [take_it_or_leave_it_privacy]
+    implementation_fidelity: algorithmic core only; geometric offers are executable but paper epoch sizes, noisy stopping, and the second private statistic stage are omitted
+    required_work: implement the complete two-stage private survey protocol before primary admission
+
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: fairquery_fixed_budget
+    display_name: FairQuery
+    role: primary_method
+    status: executable_primary
+    primary_claim: A truthful fixed-budget privacy auction purchases a common privacy level from the largest affordable low-cost prefix.
+    protected_object: binary private types and per-unit privacy valuations
+    threat_model: strategic privacy costs with a hard analyst budget
+    reference_keys: [selling_privacy_auction]
+    implementation_fidelity: paper FairQuery prefix condition, threshold payment, and Laplace count estimator
+    required_work: executable
+  - panel_id: PV-PRIVATE-ACCURACY
+    method_id: min_cost_privacy_auction
+    display_name: MinCostAuction
+    role: primary_method
+    status: executable_primary
+    primary_claim: A Vickrey-style privacy procurement auction meets a fixed accuracy target at minimum truthful payment.
+    protected_object: binary private types and privacy valuations
+    threat_model: strategic privacy costs under a fixed accuracy contract
+    reference_keys: [selling_privacy_auction]
+    implementation_fidelity: paper alpha-prime transformation, k-lowest allocation, critical payment, and Laplace estimator
+    required_work: executable
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: single_minded_query
+    display_name: SingleMindedQuery
+    role: primary_method
+    status: executable_algorithmic_core
+    primary_claim: Seller-specific privacy requirements improve private-query accuracy under a fixed budget and truthful threshold payments.
+    protected_object: private types and heterogeneous privacy requirements
+    threat_model: strategic single-minded sellers with uniform cost priors
+    reference_keys: [selling_data_privacy_constraints]
+    implementation_fidelity: algorithmic core only; the uniform-prior threshold program is solved, but the personalized-DP query release is not implemented
+    required_work: add the paper PE query stage and privacy accounting before primary admission
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: correlated_cost_privacy_auction
+    display_name: Correlated-Cost Privacy Auction
+    role: primary_method
+    status: executable_algorithmic_core
+    primary_claim: Bayesian procurement protects and compensates agents when privacy costs are correlated with sensitive data.
+    protected_object: sensitive bits and correlated privacy costs
+    threat_model: data-conditioned public cost distributions and strategic realized costs
+    reference_keys: [correlated_privacy_auction]
+    implementation_fidelity: exploratory allocation core using finite correlation-aware scores; it is not the paper's conditional-CDF contract and private payment release
+    required_work: implement type-conditioned posted contracts plus noisy estimate and payment releases
+  - panel_id: PV-PRIVATE-PROCUREMENT
+    method_id: recommender_privacy_auction
+    display_name: Recommender Privacy Auction
+    role: primary_method
+    status: executable_algorithmic_core
+    primary_claim: A truthful threshold privacy auction attains a constant-factor accuracy trade-off for recommender data.
+    protected_object: user records and privacy costs
+    threat_model: strategic users selling differentially private access
+    reference_keys: [privacy_auction_recommender]
+    implementation_fidelity: exploratory threshold core only; predictor weights, DCLEF privacy externality, FairInnerProduct allocation, and critical payments are omitted
+    required_work: implement the paper recommender objective and payment rule before primary admission
+  - panel_id: PV-VARIANCE-PROCUREMENT
+    method_id: accuracy_for_sale
+    display_name: Accuracy for Sale
+    role: primary_method
+    status: executable_primary
+    primary_claim: VCG allocation purchases a cost-minimal menu of data accuracies while meeting an aggregate variance constraint.
+    protected_object: seller-selected accuracy/privacy levels and reported costs
+    threat_model: strategic providers reporting a finite variance-cost menu
+    reference_keys: [accuracy_for_sale]
+    implementation_fidelity: exact discrete variance allocation and VCG externality payments
+    required_work: executable
+
+  - panel_id: SV-UTILITY-NOISE
+    method_id: banzhaf_exact
+    display_name: Data Banzhaf
+    role: primary_method
+    status: executable_primary
+    primary_claim: Banzhaf data values have a larger safety margin and are more robust to noisy model-utility evaluations than Shapley values.
+    protected_object: valuation ranking under utility-evaluation noise
+    threat_model: stochastic or adversarial errors in coalition utility estimates
+    reference_keys: [data_banzhaf]
+    implementation_fidelity: paper Definition 2.1 exact Banzhaf value
+    required_work: executable
+  - panel_id: SV-UTILITY-NOISE
+    method_id: beta_shapley
+    display_name: Beta Shapley
+    role: primary_method
+    status: executable_primary
+    primary_claim: A beta-weighted semivalue reduces valuation noise while preserving useful data ranking behavior.
+    protected_object: valuation stability under noisy marginal contributions
+    threat_model: noisy utility evaluations across sampled coalitions
+    reference_keys: [beta_shapley]
+    implementation_fidelity: paper Definition 3 exact coalition enumeration
+    required_work: executable
+  - panel_id: SV-UTILITY-NOISE
+    method_id: shapley_exact
+    display_name: Data Shapley
+    role: comparator
+    status: executable_comparator
+    primary_claim: Standard reference used by robust-valuation papers to measure gains in noise stability.
+    protected_object: none
+    threat_model: no specialized robustness mechanism; comparator only
+    reference_keys: [data_shapley]
+    implementation_fidelity: exact enumeration
+    required_work: executable
+  - panel_id: SV-UTILITY-NOISE
+    method_id: weighted_banzhaf
+    display_name: Robust Weighted Banzhaf
+    role: primary_method
+    status: executable_primary
+    primary_claim: Weighted Banzhaf values select coalition-size emphasis to improve robustness under structured utility noise.
+    protected_object: valuation ranking under utility-evaluation noise
+    threat_model: noisy coalition utilities with robustness depending on the weight parameter
+    reference_keys: [weighted_banzhaf]
+    implementation_fidelity: paper exact weighted semivalue with an explicit coalition inclusion parameter on matched finite noise games
+    required_work: executable; automatic weight selection is reported as future work
+
+  - panel_id: SV-REPLICATION
+    method_id: volume_shapley
+    display_name: Volume Shapley Value
+    role: primary_method
+    status: executable_primary
+    primary_claim: Validation-free volume valuation limits rewards for replicated data through a data-geometry characteristic.
+    protected_object: reward allocation under exact or near data replication
+    threat_model: an owner replicates records to inflate its allocated value
+    reference_keys: [volume_valuation]
+    implementation_fidelity: paper Equation 3 with owner-bundle adaptation declared in the mechanism catalog
+    required_work: executable
+  - panel_id: SV-REPLICATION
+    method_id: robust_volume_shapley
+    display_name: Robust Volume Shapley Value
+    role: primary_method
+    status: executable_primary
+    primary_claim: Cube compression and density adjustment improve the replication robustness of volume-based valuation.
+    protected_object: reward allocation under exact or locally dense replicated records
+    threat_model: an owner duplicates or densely perturbs data to inflate value
+    reference_keys: [volume_valuation]
+    implementation_fidelity: paper Definitions 2-3 and Equation 3 with declared owner-bundle adaptation
+    required_work: executable
+  - panel_id: SV-REPLICATION
+    method_id: shapley_exact
+    display_name: Data Shapley
+    role: comparator
+    status: executable_comparator
+    primary_claim: Utility-based non-replication-specific reference used to expose reward inflation.
+    protected_object: none
+    threat_model: no specialized replication defense; comparator only
+    reference_keys: [data_shapley]
+    implementation_fidelity: exact enumeration
+    required_work: executable
+
+  - panel_id: SV-DISTRIBUTION-SHIFT
+    method_id: distributionally_robust_data_valuation
+    display_name: Distributionally Robust Data Valuation
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Values data robustly when the validation distribution is unknown by optimizing against a distributional uncertainty set.
+    protected_object: valuation validity under validation-distribution uncertainty
+    threat_model: deployment or validation distribution deviates from the observed reference distribution
+    reference_keys: [distributionally_robust_data_valuation]
+    implementation_fidelity: catalogued only; ordinary corruption cases do not reproduce the paper setting
+    required_work: uncertainty-set construction, DRGE implementation, and shifted evaluation populations
+  - panel_id: SV-OVERVALUATION
+    method_id: truth_shapley
+    display_name: Truth-Shapley
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Hierarchical client/block valuation suppresses data-overvaluation attacks while retaining collaborative contribution accounting.
+    protected_object: participant rewards under crafted overvaluation submissions
+    threat_model: a federated client injects high-influence or manipulated blocks to inflate compensation
+    reference_keys: [truth_shapley]
+    implementation_fidelity: catalogued only; a flat owner-level Shapley score is not treated as Truth-Shapley
+    required_work: hierarchical client/block setting, attack generator, and paper mechanism implementation
+  - panel_id: SV-DELETION
+    method_id: risk_derdava_shapley
+    display_name: Risk-DeRDaVa (Shapley)
+    role: primary_method
+    status: executable_primary
+    primary_claim: Value sources up front for their contribution to robust model performance after stochastic deletions, including risk-sensitive utilities.
+    protected_object: valuation validity under anticipated deletion requests
+    threat_model: exogenous source deletion with known/estimated deletion probabilities and risk-averse or risk-seeking model owners
+    reference_keys: [deletion_robust_data_valuation]
+    implementation_fidelity: paper Equation 10 with exact independent deletion-state enumeration, lower-tail CVaR utility, and Shapley base
+    required_work: executable
+  - panel_id: SV-DELETION
+    method_id: derdava_shapley
+    display_name: DeRDaVa (Shapley)
+    role: primary_method
+    status: executable_primary
+    primary_claim: Values each source by its expected contribution after stochastic deletion.
+    protected_object: expected post-deletion valuation validity
+    threat_model: independent source deletion with known stay probabilities
+    reference_keys: [deletion_robust_data_valuation]
+    implementation_fidelity: paper Equation 8 exact survival-state enumeration with Shapley base
+    required_work: executable
+  - panel_id: SV-DELETION
+    method_id: derdava_banzhaf
+    display_name: DeRDaVa (Banzhaf)
+    role: primary_method
+    status: executable_primary
+    primary_claim: Extends deletion-robust valuation to the Banzhaf prior over coalitions.
+    protected_object: expected post-deletion valuation validity
+    threat_model: independent source deletion with known stay probabilities
+    reference_keys: [deletion_robust_data_valuation]
+    implementation_fidelity: paper NPO extension and Equation 8 with Banzhaf base
+    required_work: executable
+  - panel_id: SV-DELETION
+    method_id: derdava_beta
+    display_name: DeRDaVa (Beta)
+    role: primary_method
+    status: executable_primary
+    primary_claim: Extends deletion-robust valuation to a Beta-Shapley coalition prior.
+    protected_object: expected post-deletion valuation validity
+    threat_model: independent source deletion with known stay probabilities
+    reference_keys: [deletion_robust_data_valuation]
+    implementation_fidelity: paper NPO extension and Equation 8 with Beta-Shapley base
+    required_work: executable
+  - panel_id: SV-DELETION
+    method_id: risk_derdava_banzhaf
+    display_name: Risk-DeRDaVa (Banzhaf)
+    role: primary_method
+    status: executable_primary
+    primary_claim: Applies tail-risk-aware post-deletion utility to Banzhaf allocation.
+    protected_object: lower-tail post-deletion valuation validity
+    threat_model: independent source deletion and a risk-averse model owner
+    reference_keys: [deletion_robust_data_valuation]
+    implementation_fidelity: paper Equation 10 exact lower-tail game with Banzhaf base
+    required_work: executable
+  - panel_id: SV-DELETION
+    method_id: risk_derdava_beta
+    display_name: Risk-DeRDaVa (Beta)
+    role: primary_method
+    status: executable_primary
+    primary_claim: Applies tail-risk-aware post-deletion utility to a Beta-Shapley allocation.
+    protected_object: lower-tail post-deletion valuation validity
+    threat_model: independent source deletion and a risk-averse model owner
+    reference_keys: [deletion_robust_data_valuation]
+    implementation_fidelity: paper Equation 10 exact lower-tail game with Beta-Shapley base
+    required_work: executable
+  - panel_id: SV-STRATEGIC-TRUTHFULNESS
+    method_id: truthful_bayesian_dvf
+    display_name: Truthful Bayesian DVF + Semivalue
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Combine a validation set unknown to sources with semivalue rewards to make truthful Bayesian data submission an equilibrium.
+    protected_object: reward allocation against duplicated, noisy, or selectively submitted source data
+    threat_model: Bayesian data sources strategically manipulating submissions with incomplete knowledge of the mediator's validation set
+    reference_keys: [truthful_bayesian_data_valuation]
+    implementation_fidelity: catalogued from the ICML 2026 mechanism and equilibrium assumptions
+    required_work: Bayesian source/mediator setting, hidden validation protocol, strategic submissions, and equilibrium-regret metric
+  - panel_id: SV-ANALYTICS-REPLICATION
+    method_id: causal_replication_robust_market
+    display_name: Causal Replication-Robust Analytics Market
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Use observational/interventional distinctions to make analytics-market rewards robust to feature replication and false identities.
+    protected_object: participant revenues under replicated features and Sybil identities
+    threat_model: a feature seller duplicates data or enters through multiple identities to inflate revenue
+    reference_keys: [replication_robust_analytics_markets]
+    implementation_fidelity: catalogued from the causal coalitional-game market
+    required_work: feature-player analytics market, causal interventions, Sybil generator, reward rule, and predictive-utility checks
+  - panel_id: SV-STRATEGIC-TRUTHFULNESS
+    method_id: myerson_data_pricing
+    display_name: Myerson Data Pricing
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Convert data value into the minimal truthful payment rule for sellers with private heterogeneous collection costs.
+    protected_object: allocation efficiency and buyer utility under cost misreports
+    threat_model: strategic data owners misreport private costs to manipulate compensation or selection
+    reference_keys: [truthful_data_prices]
+    implementation_fidelity: catalogued from the data-market adaptation, not the generic auction reserve already in the trading track
+    required_work: paper data-value/cost model, Myerson payment, RAG case, and dominant-strategy deviation audit
+  - panel_id: SV-STRATEGIC-TRUTHFULNESS
+    method_id: vcg_data_pricing
+    display_name: VCG Data Pricing
+    role: primary_method
+    status: catalogued_requires_setting
+    primary_claim: Use externality payments to align data-seller incentives and efficient data-market allocation under the paper's conditions.
+    protected_object: market efficiency and participant utilities under valuation/cost misreports
+    threat_model: strategic data owners changing declared collection costs or availability
+    reference_keys: [truthful_data_prices]
+    implementation_fidelity: catalogued from the data-market construction; the generic procurement VCG oracle is not substituted
+    required_work: paper allocation domain, externality payments, seller/buyer utility conditions, and cost-report audit

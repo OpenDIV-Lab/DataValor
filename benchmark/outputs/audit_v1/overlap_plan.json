@@ -1,0 +1,12 @@
+{
+ "status":"Additional local plan written before evaluating these splits. The 18 UCI task sources were inspected in previous studies. This comparison concerns the new overlap regimes.",
+ "seeds":[63101,63102,63103],
+ "owners":8,
+ "cap":480,
+ "overlap_percent":[0,50,90,100],
+ "design":"Shuffle, cap, divide 60/20/20. Assign training rows cyclically to eight sellers. Each seller in turn replaces one offer by two. Both contain the first floor(q*n) rows in shuffled seller order. Alternate the remaining rows between offers. Each delivered row counts once. The union and other sellers are fixed.",
+ "scoring":"3NN on the training-standardized representation of independent_games. Plurality on training pool for no purchase. Validation hits determine exact marginal scores. Uniform cutoff ties. Pay one per winning ID, three slots. Also test the positive-only rule.",
+ "primary":"At 50 percent overlap, Banzhaf minus Shapley frequency of increasing the deviating owner's expected receipts vs one offer. One two-sided exact sign test on the 18 task means excluding tied tasks. One opportunity per owner and split, exact tie averaging. All other comparisons descriptive.",
+ "license":"For each realized purchase, use linked_v1 unit rates, scale 1, bid multiplier 1 and McAfee with seed 13. Value is nonnegative accuracy gain over the empty purchase. Clear on validation, account on test. Report per-opportunity changes and buyer identities.",
+ "bootstrap":"20000 draws of 18 whole tasks with replacement, seed 60913. Report percentile intervals."
+}

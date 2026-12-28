@@ -1,0 +1,72 @@
+name: datamechbench-extended-core-v0.3
+output_dir: benchmark/outputs/extended_core
+seeds: [0]
+strategic_audit: true
+
+cases:
+  valuation:
+    - VCONT-breast_cancer
+    - VCORR-breast_cancer-label-20
+    - VNOISE-iid-s100-r0
+    - VREP-breast_cancer-c1
+    - VREP-breast_cancer-c2
+  procurement:
+    - PSMOD-coverage-b50
+    - PML-clean-b50
+    - PCONC-moderate-b3
+  trading:
+    - TDOUBLE-n5-medium
+    - TCORR-n5
+    - TTHICK-n8-k6
+
+methods:
+  valuation:
+    - shapley_exact
+    - tmc_shapley
+    - banzhaf_exact
+    - knn_shapley
+    - tnn_shapley
+    - id: dp_tnn_shapley
+      params: {epsilon: 3.0, delta: 0.00001, tau: -0.4}
+    - id: dp_knn_shapley
+      params: {epsilon: 3.0, delta: 0.00001, k: 5}
+    - volume_shapley
+    - robust_volume_shapley
+    - beta_shapley
+    - data_oob
+    - ame
+    - shapley_stratified
+    - gradient_cosine
+    - least_core_exact
+    - influence_function
+    - tracin_cp
+  procurement:
+    - generalized_proportional_share
+    - cgl_deterministic
+    - cgl_randomized
+    - jt_greedy_tm
+    - jt_random_tm
+    - jt_random_eom
+    - jt_deterministic_eom
+    - bfm_vm
+    - triple_eagle_randomized
+    - triple_eagle_deterministic
+    - proportional_share
+    - procurement_vcg
+    - uniform_posted_offer
+    - reverse_second_price
+  trading:
+    - mcafee
+    - trade_reduction
+    - sbba
+    - lottery_muda
+    - vickrey_muda
+    - efficient_clearing
+    - vcg_double_auction
+    - pay_as_bid_double
+    - seller_price_double
+    - midpoint_double
+    - buyer_price_double
+    - random_sampling_double
+    - bilateral_midpoint
+

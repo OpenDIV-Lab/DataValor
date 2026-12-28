@@ -1,0 +1,1288 @@
+{
+  "audit_kind": "track_native_resource_scaling",
+  "claim_boundary": "Exact-tier rows compare every headline mechanism. Research and practical tiers execute only declared scalable implementations on deterministic synthetic stress cases; they measure implementation behavior, not observed market scale or asymptotic complexity.",
+  "cross_track_composite": null,
+  "headline_method_count": 17,
+  "ladder_id": "datamechbench-track-native-scaling-v2",
+  "missing_resources": [],
+  "passed": true,
+  "row_count": 77,
+  "rows": [
+    {
+      "case_id": "V-N4",
+      "error": null,
+      "method_id": "shapley_exact",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1973991,
+        "runtime_seconds": 0.2943006679415703,
+        "utility_calls": 16
+      },
+      "scale_id": "V-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N4",
+      "error": null,
+      "method_id": "tmc_shapley",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1902023,
+        "runtime_seconds": 0.05101819057017565,
+        "utility_calls": 1025
+      },
+      "scale_id": "V-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N4",
+      "error": null,
+      "method_id": "banzhaf_exact",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1902047,
+        "runtime_seconds": 0.003061937168240547,
+        "utility_calls": 64
+      },
+      "scale_id": "V-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N4",
+      "error": null,
+      "method_id": "knn_shapley",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1902039,
+        "runtime_seconds": 0.3483416549861431,
+        "utility_calls": 0
+      },
+      "scale_id": "V-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N4",
+      "error": null,
+      "method_id": "volume_shapley",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901839,
+        "runtime_seconds": 0.00896119698882103,
+        "utility_calls": 16
+      },
+      "scale_id": "V-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N4",
+      "error": null,
+      "method_id": "robust_volume_shapley",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901831,
+        "runtime_seconds": 0.08930241502821445,
+        "utility_calls": 16
+      },
+      "scale_id": "V-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N6",
+      "error": null,
+      "method_id": "shapley_exact",
+      "participant_count": 6,
+      "resource_usage": {
+        "peak_memory_bytes": 1902063,
+        "runtime_seconds": 1.0332698374986649,
+        "utility_calls": 64
+      },
+      "scale_id": "V-N6",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N6",
+      "error": null,
+      "method_id": "tmc_shapley",
+      "participant_count": 6,
+      "resource_usage": {
+        "peak_memory_bytes": 1901807,
+        "runtime_seconds": 0.08465819619596004,
+        "utility_calls": 1538
+      },
+      "scale_id": "V-N6",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N6",
+      "error": null,
+      "method_id": "banzhaf_exact",
+      "participant_count": 6,
+      "resource_usage": {
+        "peak_memory_bytes": 1901740,
+        "runtime_seconds": 0.01940338686108589,
+        "utility_calls": 384
+      },
+      "scale_id": "V-N6",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N6",
+      "error": null,
+      "method_id": "knn_shapley",
+      "participant_count": 6,
+      "resource_usage": {
+        "peak_memory_bytes": 1901791,
+        "runtime_seconds": 0.5288491873070598,
+        "utility_calls": 0
+      },
+      "scale_id": "V-N6",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N6",
+      "error": null,
+      "method_id": "volume_shapley",
+      "participant_count": 6,
+      "resource_usage": {
+        "peak_memory_bytes": 1901724,
+        "runtime_seconds": 0.010140510275959969,
+        "utility_calls": 64
+      },
+      "scale_id": "V-N6",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N6",
+      "error": null,
+      "method_id": "robust_volume_shapley",
+      "participant_count": 6,
+      "resource_usage": {
+        "peak_memory_bytes": 1901775,
+        "runtime_seconds": 0.4679448325186968,
+        "utility_calls": 64
+      },
+      "scale_id": "V-N6",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N8",
+      "error": null,
+      "method_id": "shapley_exact",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1902015,
+        "runtime_seconds": 4.261817434802651,
+        "utility_calls": 256
+      },
+      "scale_id": "V-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N8",
+      "error": null,
+      "method_id": "tmc_shapley",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901439,
+        "runtime_seconds": 0.1339683011174202,
+        "utility_calls": 2043
+      },
+      "scale_id": "V-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N8",
+      "error": null,
+      "method_id": "banzhaf_exact",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901743,
+        "runtime_seconds": 0.12571788672357798,
+        "utility_calls": 2048
+      },
+      "scale_id": "V-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N8",
+      "error": null,
+      "method_id": "knn_shapley",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901735,
+        "runtime_seconds": 0.779357211664319,
+        "utility_calls": 0
+      },
+      "scale_id": "V-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N8",
+      "error": null,
+      "method_id": "volume_shapley",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901727,
+        "runtime_seconds": 0.03271070495247841,
+        "utility_calls": 256
+      },
+      "scale_id": "V-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N8",
+      "error": null,
+      "method_id": "robust_volume_shapley",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901719,
+        "runtime_seconds": 2.470359133556485,
+        "utility_calls": 256
+      },
+      "scale_id": "V-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N16",
+      "error": null,
+      "method_id": "knn_shapley",
+      "participant_count": 16,
+      "resource_usage": {
+        "peak_memory_bytes": 1901900,
+        "runtime_seconds": 0.7786841783672571,
+        "utility_calls": 0
+      },
+      "scale_id": "V-N16",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N32",
+      "error": null,
+      "method_id": "knn_shapley",
+      "participant_count": 32,
+      "resource_usage": {
+        "peak_memory_bytes": 1901823,
+        "runtime_seconds": 0.779052184894681,
+        "utility_calls": 0
+      },
+      "scale_id": "V-N32",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N64",
+      "error": null,
+      "method_id": "knn_shapley",
+      "participant_count": 64,
+      "resource_usage": {
+        "peak_memory_bytes": 1901695,
+        "runtime_seconds": 0.783635139465332,
+        "utility_calls": 0
+      },
+      "scale_id": "V-N64",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "valuation"
+    },
+    {
+      "case_id": "V-N128",
+      "error": null,
+      "method_id": "knn_shapley",
+      "participant_count": 128,
+      "resource_usage": {
+        "peak_memory_bytes": 1924815,
+        "runtime_seconds": 0.8794024083763361,
+        "utility_calls": 0
+      },
+      "scale_id": "V-N128",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "valuation"
+    },
+    {
+      "case_id": "P-N4",
+      "error": null,
+      "method_id": "generalized_proportional_share",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901799,
+        "runtime_seconds": 0.00834353081882,
+        "utility_oracle_calls": 528
+      },
+      "scale_id": "P-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N4",
+      "error": null,
+      "method_id": "cgl_deterministic",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901663,
+        "runtime_seconds": 0.001215820200741291,
+        "utility_oracle_calls": 37
+      },
+      "scale_id": "P-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N4",
+      "error": null,
+      "method_id": "cgl_randomized",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901788,
+        "runtime_seconds": 0.005113497376441956,
+        "utility_oracle_calls": 339
+      },
+      "scale_id": "P-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N4",
+      "error": null,
+      "method_id": "jt_greedy_tm",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901839,
+        "runtime_seconds": 0.004700995050370693,
+        "utility_oracle_calls": 342
+      },
+      "scale_id": "P-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N4",
+      "error": null,
+      "method_id": "jt_random_eom",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901772,
+        "runtime_seconds": 0.000946476124227047,
+        "utility_oracle_calls": 21
+      },
+      "scale_id": "P-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N4",
+      "error": null,
+      "method_id": "jt_deterministic_eom",
+      "participant_count": 4,
+      "resource_usage": {
+        "peak_memory_bytes": 1901823,
+        "runtime_seconds": 0.0011390596628189087,
+        "utility_oracle_calls": 37
+      },
+      "scale_id": "P-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N8",
+      "error": null,
+      "method_id": "generalized_proportional_share",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901820,
+        "runtime_seconds": 0.06346646882593632,
+        "utility_oracle_calls": 4777
+      },
+      "scale_id": "P-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N8",
+      "error": null,
+      "method_id": "cgl_deterministic",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.007622177712619305,
+        "utility_oracle_calls": 289
+      },
+      "scale_id": "P-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N8",
+      "error": null,
+      "method_id": "cgl_randomized",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.013897762633860111,
+        "utility_oracle_calls": 1056
+      },
+      "scale_id": "P-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N8",
+      "error": null,
+      "method_id": "jt_greedy_tm",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.01373943593353033,
+        "utility_oracle_calls": 1056
+      },
+      "scale_id": "P-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N8",
+      "error": null,
+      "method_id": "jt_random_eom",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.03069567959755659,
+        "utility_oracle_calls": 1312
+      },
+      "scale_id": "P-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N8",
+      "error": null,
+      "method_id": "jt_deterministic_eom",
+      "participant_count": 8,
+      "resource_usage": {
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.007380236871540546,
+        "utility_oracle_calls": 289
+      },
+      "scale_id": "P-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N16",
+      "error": null,
+      "method_id": "generalized_proportional_share",
+      "participant_count": 16,
+      "resource_usage": {
+        "peak_memory_bytes": 1901879,
+        "runtime_seconds": 0.41862789262086153,
+        "utility_oracle_calls": 34282
+      },
+      "scale_id": "P-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N16",
+      "error": null,
+      "method_id": "cgl_deterministic",
+      "participant_count": 16,
+      "resource_usage": {
+        "peak_memory_bytes": 17561668,
+        "runtime_seconds": 2.1385604105889797,
+        "utility_oracle_calls": 65593
+      },
+      "scale_id": "P-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N16",
+      "error": null,
+      "method_id": "cgl_randomized",
+      "participant_count": 16,
+      "resource_usage": {
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.13563460018485785,
+        "utility_oracle_calls": 11564
+      },
+      "scale_id": "P-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N16",
+      "error": null,
+      "method_id": "jt_greedy_tm",
+      "participant_count": 16,
+      "resource_usage": {
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.14376288186758757,
+        "utility_oracle_calls": 11564
+      },
+      "scale_id": "P-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N16",
+      "error": null,
+      "method_id": "jt_random_eom",
+      "participant_count": 16,
+      "resource_usage": {
+        "peak_memory_bytes": 17561604,
+        "runtime_seconds": 2.4257143195718527,
+        "utility_oracle_calls": 77100
+      },
+      "scale_id": "P-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N16",
+      "error": null,
+      "method_id": "jt_deterministic_eom",
+      "participant_count": 16,
+      "resource_usage": {
+        "peak_memory_bytes": 17561516,
+        "runtime_seconds": 2.5317858196794987,
+        "utility_oracle_calls": 80843
+      },
+      "scale_id": "P-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N20",
+      "error": null,
+      "method_id": "generalized_proportional_share",
+      "participant_count": 20,
+      "resource_usage": {
+        "peak_memory_bytes": 1901999,
+        "runtime_seconds": 0.7312162769958377,
+        "utility_oracle_calls": 60648
+      },
+      "scale_id": "P-N20",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-N24",
+      "error": null,
+      "method_id": "generalized_proportional_share",
+      "participant_count": 24,
+      "resource_usage": {
+        "peak_memory_bytes": 1910191,
+        "runtime_seconds": 1.7552860844880342,
+        "utility_oracle_calls": 114166
+      },
+      "scale_id": "P-N24",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "procurement"
+    },
+    {
+      "case_id": "T-N4",
+      "error": null,
+      "method_id": "mcafee",
+      "participant_count": 4,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1902271,
+        "runtime_seconds": 0.0008154008537530899,
+        "submitted_reports": 8
+      },
+      "scale_id": "T-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N4",
+      "error": null,
+      "method_id": "trade_reduction",
+      "participant_count": 4,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0002817530184984207,
+        "submitted_reports": 8
+      },
+      "scale_id": "T-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N4",
+      "error": null,
+      "method_id": "sbba",
+      "participant_count": 4,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0004906170070171356,
+        "submitted_reports": 8
+      },
+      "scale_id": "T-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N4",
+      "error": null,
+      "method_id": "lottery_muda",
+      "participant_count": 4,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0009584790095686913,
+        "submitted_reports": 8
+      },
+      "scale_id": "T-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N4",
+      "error": null,
+      "method_id": "vickrey_muda",
+      "participant_count": 4,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0009213108569383621,
+        "submitted_reports": 8
+      },
+      "scale_id": "T-N4",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N8",
+      "error": null,
+      "method_id": "mcafee",
+      "participant_count": 8,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901935,
+        "runtime_seconds": 0.0011550886556506157,
+        "submitted_reports": 16
+      },
+      "scale_id": "T-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N8",
+      "error": null,
+      "method_id": "trade_reduction",
+      "participant_count": 8,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0003729313611984253,
+        "submitted_reports": 16
+      },
+      "scale_id": "T-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N8",
+      "error": null,
+      "method_id": "sbba",
+      "participant_count": 8,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0005274219438433647,
+        "submitted_reports": 16
+      },
+      "scale_id": "T-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N8",
+      "error": null,
+      "method_id": "lottery_muda",
+      "participant_count": 8,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0013345740735530853,
+        "submitted_reports": 16
+      },
+      "scale_id": "T-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N8",
+      "error": null,
+      "method_id": "vickrey_muda",
+      "participant_count": 8,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0012133074924349785,
+        "submitted_reports": 16
+      },
+      "scale_id": "T-N8",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N16",
+      "error": null,
+      "method_id": "mcafee",
+      "participant_count": 16,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901935,
+        "runtime_seconds": 0.0019494518637657166,
+        "submitted_reports": 32
+      },
+      "scale_id": "T-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N16",
+      "error": null,
+      "method_id": "trade_reduction",
+      "participant_count": 16,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1902652,
+        "runtime_seconds": 0.0006236229091882706,
+        "submitted_reports": 32
+      },
+      "scale_id": "T-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N16",
+      "error": null,
+      "method_id": "sbba",
+      "participant_count": 16,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0006972746923565865,
+        "submitted_reports": 32
+      },
+      "scale_id": "T-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N16",
+      "error": null,
+      "method_id": "lottery_muda",
+      "participant_count": 16,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901756,
+        "runtime_seconds": 0.0022613080218434334,
+        "submitted_reports": 32
+      },
+      "scale_id": "T-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N16",
+      "error": null,
+      "method_id": "vickrey_muda",
+      "participant_count": 16,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.002422899939119816,
+        "submitted_reports": 32
+      },
+      "scale_id": "T-N16",
+      "status": "completed",
+      "synthetic_stress_case": false,
+      "tier": "exact",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N64",
+      "error": null,
+      "method_id": "mcafee",
+      "participant_count": 64,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901935,
+        "runtime_seconds": 0.007545161060988903,
+        "submitted_reports": 128
+      },
+      "scale_id": "T-N64",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N64",
+      "error": null,
+      "method_id": "trade_reduction",
+      "participant_count": 64,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0019381605088710785,
+        "submitted_reports": 128
+      },
+      "scale_id": "T-N64",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N64",
+      "error": null,
+      "method_id": "sbba",
+      "participant_count": 64,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901756,
+        "runtime_seconds": 0.0015478897839784622,
+        "submitted_reports": 128
+      },
+      "scale_id": "T-N64",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N64",
+      "error": null,
+      "method_id": "lottery_muda",
+      "participant_count": 64,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.009236885234713554,
+        "submitted_reports": 128
+      },
+      "scale_id": "T-N64",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N64",
+      "error": null,
+      "method_id": "vickrey_muda",
+      "participant_count": 64,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.010064806789159775,
+        "submitted_reports": 128
+      },
+      "scale_id": "T-N64",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N128",
+      "error": null,
+      "method_id": "mcafee",
+      "participant_count": 128,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901935,
+        "runtime_seconds": 0.015362576581537724,
+        "submitted_reports": 256
+      },
+      "scale_id": "T-N128",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N128",
+      "error": null,
+      "method_id": "trade_reduction",
+      "participant_count": 128,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1910191,
+        "runtime_seconds": 0.004950404167175293,
+        "submitted_reports": 256
+      },
+      "scale_id": "T-N128",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N128",
+      "error": null,
+      "method_id": "sbba",
+      "participant_count": 128,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1902151,
+        "runtime_seconds": 0.0026388904079794884,
+        "submitted_reports": 256
+      },
+      "scale_id": "T-N128",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N128",
+      "error": null,
+      "method_id": "lottery_muda",
+      "participant_count": 128,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.02304469794034958,
+        "submitted_reports": 256
+      },
+      "scale_id": "T-N128",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N128",
+      "error": null,
+      "method_id": "vickrey_muda",
+      "participant_count": 128,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.02449015434831381,
+        "submitted_reports": 256
+      },
+      "scale_id": "T-N128",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "research",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N256",
+      "error": null,
+      "method_id": "mcafee",
+      "participant_count": 256,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901935,
+        "runtime_seconds": 0.030947500839829445,
+        "submitted_reports": 512
+      },
+      "scale_id": "T-N256",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N256",
+      "error": null,
+      "method_id": "trade_reduction",
+      "participant_count": 256,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.007278387434780598,
+        "submitted_reports": 512
+      },
+      "scale_id": "T-N256",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N256",
+      "error": null,
+      "method_id": "sbba",
+      "participant_count": 256,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.004805975593626499,
+        "submitted_reports": 512
+      },
+      "scale_id": "T-N256",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N256",
+      "error": null,
+      "method_id": "lottery_muda",
+      "participant_count": 256,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.0702631426975131,
+        "submitted_reports": 512
+      },
+      "scale_id": "T-N256",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N256",
+      "error": null,
+      "method_id": "vickrey_muda",
+      "participant_count": 256,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.07323017157614231,
+        "submitted_reports": 512
+      },
+      "scale_id": "T-N256",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N1024",
+      "error": null,
+      "method_id": "mcafee",
+      "participant_count": 1024,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 3199605,
+        "runtime_seconds": 0.13106750138103962,
+        "submitted_reports": 2048
+      },
+      "scale_id": "T-N1024",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N1024",
+      "error": null,
+      "method_id": "trade_reduction",
+      "participant_count": 1024,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 2264283,
+        "runtime_seconds": 0.03060273639857769,
+        "submitted_reports": 2048
+      },
+      "scale_id": "T-N1024",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N1024",
+      "error": null,
+      "method_id": "sbba",
+      "participant_count": 1024,
+      "resource_usage": {
+        "clearing_passes": 1,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.020298777148127556,
+        "submitted_reports": 2048
+      },
+      "scale_id": "T-N1024",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N1024",
+      "error": null,
+      "method_id": "lottery_muda",
+      "participant_count": 1024,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 1901815,
+        "runtime_seconds": 0.8503830879926682,
+        "submitted_reports": 2048
+      },
+      "scale_id": "T-N1024",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    },
+    {
+      "case_id": "T-N1024",
+      "error": null,
+      "method_id": "vickrey_muda",
+      "participant_count": 1024,
+      "resource_usage": {
+        "clearing_passes": 2,
+        "peak_memory_bytes": 2220049,
+        "runtime_seconds": 0.863286959938705,
+        "submitted_reports": 2048
+      },
+      "scale_id": "T-N1024",
+      "status": "completed",
+      "synthetic_stress_case": true,
+      "tier": "practical",
+      "track": "trading"
+    }
+  ],
+  "schema_version": "2.0",
+  "status_counts": {
+    "completed": 77
+  },
+  "tiers": {
+    "exact": "complete headline comparison at certifiable small sizes",
+    "practical": "operational stress test for the most scalable registered implementations",
+    "research": "scalable research implementations at intermediate sizes"
+  }
+}

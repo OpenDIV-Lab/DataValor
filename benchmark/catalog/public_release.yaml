@@ -1,0 +1,22 @@
+schema_version: "1.0"
+release_id: datamechbench-reference-v0.3-code
+artifact_license: Apache-2.0
+distribution:
+  kind: python_source_library
+  root_project: pyproject.toml
+  benchmark_project: benchmark/pyproject.toml
+  cpu_lock: benchmark/reproduction/requirements-cpu.lock
+  container_image: false
+candidate:
+  archive: benchmark/dist/datamechbench-reference-core.tar.gz
+  manifest: benchmark/dist/datamechbench-reference-core.manifest.json
+publication:
+  public_repository_url: https://github.com/OpenDIV-Lab/DataValor
+  archive_url: null
+  archive_doi: null
+  archival_status: pending_external_deposit
+claim_boundary: >-
+  The source release verifies code, reference outcomes, and bound evidence.
+  Repository availability is declared above. Archival persistence and an
+  independent reproduction remain separate external records and are not
+  inferred from a local source-tree check.

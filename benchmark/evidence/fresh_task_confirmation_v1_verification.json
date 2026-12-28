@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "errors": [],
+  "source_count": 8,
+  "run_count": 736,
+  "hypotheses_recomputed": 2,
+  "scope": "Frozen raw-outcome and exact sign-flip/Holm/bootstrap replay; local registration is not external registration."
+}

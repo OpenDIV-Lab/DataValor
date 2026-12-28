@@ -1,0 +1,678 @@
+{
+  "frontier": {
+    "0": {
+      "best": {
+        "prices": [],
+        "groups": 1,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.19205544
+      },
+      "cheapest": {
+        "prices": [],
+        "groups": 1,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.19205544
+      },
+      "dearest": {
+        "prices": [],
+        "groups": 1,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.19205544
+      }
+    },
+    "1": {
+      "best": {
+        "prices": [
+          0
+        ],
+        "groups": 8,
+        "positive": 2,
+        "negative": 1,
+        "resolved": 3,
+        "max_width": 3.52598231
+      },
+      "cheapest": {
+        "prices": [
+          0
+        ],
+        "groups": 8,
+        "positive": 2,
+        "negative": 1,
+        "resolved": 3,
+        "max_width": 3.52598231
+      },
+      "dearest": {
+        "prices": [
+          7
+        ],
+        "groups": 8,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.04788402
+      }
+    },
+    "2": {
+      "best": {
+        "prices": [
+          0,
+          7
+        ],
+        "groups": 56,
+        "positive": 22,
+        "negative": 8,
+        "resolved": 30,
+        "max_width": 3.07257538
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1
+        ],
+        "groups": 56,
+        "positive": 18,
+        "negative": 8,
+        "resolved": 26,
+        "max_width": 2.7444207
+      },
+      "dearest": {
+        "prices": [
+          6,
+          7
+        ],
+        "groups": 56,
+        "positive": 1,
+        "negative": 0,
+        "resolved": 1,
+        "max_width": 5.88562441
+      }
+    },
+    "3": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          7
+        ],
+        "groups": 336,
+        "positive": 173,
+        "negative": 60,
+        "resolved": 233,
+        "max_width": 2.4576656
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2
+        ],
+        "groups": 336,
+        "positive": 138,
+        "negative": 52,
+        "resolved": 190,
+        "max_width": 2.4736764
+      },
+      "dearest": {
+        "prices": [
+          5,
+          6,
+          7
+        ],
+        "groups": 336,
+        "positive": 33,
+        "negative": 0,
+        "resolved": 33,
+        "max_width": 5.57029025
+      }
+    },
+    "4": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "groups": 1680,
+        "positive": 974,
+        "negative": 410,
+        "resolved": 1384,
+        "max_width": 1.86084402
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "groups": 1680,
+        "positive": 807,
+        "negative": 298,
+        "resolved": 1105,
+        "max_width": 2.20941655
+      },
+      "dearest": {
+        "prices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 1680,
+        "positive": 360,
+        "negative": 6,
+        "resolved": 366,
+        "max_width": 5.27203526
+      }
+    },
+    "5": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        "groups": 6720,
+        "positive": 4323,
+        "negative": 1888,
+        "resolved": 6211,
+        "max_width": 1.19824312
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "groups": 6720,
+        "positive": 3685,
+        "negative": 1440,
+        "resolved": 5125,
+        "max_width": 1.93843483
+      },
+      "dearest": {
+        "prices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 6720,
+        "positive": 2432,
+        "negative": 306,
+        "resolved": 2738,
+        "max_width": 4.55604523
+      }
+    },
+    "6": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "groups": 20160,
+        "positive": 13500,
+        "negative": 6168,
+        "resolved": 19668,
+        "max_width": 0.82247151
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "groups": 20160,
+        "positive": 12348,
+        "negative": 5016,
+        "resolved": 17364,
+        "max_width": 1.66804665
+      },
+      "dearest": {
+        "prices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 20160,
+        "positive": 10472,
+        "negative": 3140,
+        "resolved": 13612,
+        "max_width": 3.96509972
+      }
+    },
+    "7": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "groups": 40320,
+        "positive": 27492,
+        "negative": 12828,
+        "resolved": 40320,
+        "max_width": 0.0
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "groups": 40320,
+        "positive": 27492,
+        "negative": 12828,
+        "resolved": 40320,
+        "max_width": 0.0
+      },
+      "dearest": {
+        "prices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 40320,
+        "positive": 27492,
+        "negative": 12828,
+        "resolved": 40320,
+        "max_width": 0.0
+      }
+    }
+  },
+  "sensitivity": {
+    "0": {
+      "best": {
+        "prices": [],
+        "groups": 1,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.73795975
+      },
+      "cheapest": {
+        "prices": [],
+        "groups": 1,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.73795975
+      },
+      "dearest": {
+        "prices": [],
+        "groups": 1,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.73795975
+      }
+    },
+    "1": {
+      "best": {
+        "prices": [
+          0
+        ],
+        "groups": 8,
+        "positive": 2,
+        "negative": 0,
+        "resolved": 2,
+        "max_width": 4.09289802
+      },
+      "cheapest": {
+        "prices": [
+          0
+        ],
+        "groups": 8,
+        "positive": 2,
+        "negative": 0,
+        "resolved": 2,
+        "max_width": 4.09289802
+      },
+      "dearest": {
+        "prices": [
+          7
+        ],
+        "groups": 8,
+        "positive": 0,
+        "negative": 0,
+        "resolved": 0,
+        "max_width": 6.65989905
+      }
+    },
+    "2": {
+      "best": {
+        "prices": [
+          0,
+          7
+        ],
+        "groups": 56,
+        "positive": 16,
+        "negative": 3,
+        "resolved": 19,
+        "max_width": 3.87045075
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1
+        ],
+        "groups": 56,
+        "positive": 14,
+        "negative": 1,
+        "resolved": 15,
+        "max_width": 3.42427019
+      },
+      "dearest": {
+        "prices": [
+          6,
+          7
+        ],
+        "groups": 56,
+        "positive": 1,
+        "negative": 0,
+        "resolved": 1,
+        "max_width": 6.43155221
+      }
+    },
+    "3": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          7
+        ],
+        "groups": 336,
+        "positive": 124,
+        "negative": 39,
+        "resolved": 163,
+        "max_width": 3.28457755
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2
+        ],
+        "groups": 336,
+        "positive": 105,
+        "negative": 32,
+        "resolved": 137,
+        "max_width": 3.13599537
+      },
+      "dearest": {
+        "prices": [
+          5,
+          6,
+          7
+        ],
+        "groups": 336,
+        "positive": 22,
+        "negative": 0,
+        "resolved": 22,
+        "max_width": 6.09211034
+      }
+    },
+    "4": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "groups": 1680,
+        "positive": 750,
+        "negative": 264,
+        "resolved": 1014,
+        "max_width": 2.73397312
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "groups": 1680,
+        "positive": 614,
+        "negative": 182,
+        "resolved": 796,
+        "max_width": 2.96268969
+      },
+      "dearest": {
+        "prices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 1680,
+        "positive": 198,
+        "negative": 0,
+        "resolved": 198,
+        "max_width": 5.81698495
+      }
+    },
+    "5": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        "groups": 6720,
+        "positive": 3342,
+        "negative": 1182,
+        "resolved": 4524,
+        "max_width": 2.12599189
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "groups": 6720,
+        "positive": 2868,
+        "negative": 889,
+        "resolved": 3757,
+        "max_width": 2.75756226
+      },
+      "dearest": {
+        "prices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 6720,
+        "positive": 1466,
+        "negative": 136,
+        "resolved": 1602,
+        "max_width": 5.10300926
+      }
+    },
+    "6": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "groups": 20160,
+        "positive": 10770,
+        "negative": 3954,
+        "resolved": 14724,
+        "max_width": 2.08099767
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "groups": 20160,
+        "positive": 9839,
+        "negative": 3019,
+        "resolved": 12858,
+        "max_width": 2.61419753
+      },
+      "dearest": {
+        "prices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 20160,
+        "positive": 7343,
+        "negative": 1481,
+        "resolved": 8824,
+        "max_width": 4.50434028
+      }
+    },
+    "7": {
+      "best": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "groups": 40320,
+        "positive": 22199,
+        "negative": 8369,
+        "resolved": 30568,
+        "max_width": 1.88114855
+      },
+      "cheapest": {
+        "prices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "groups": 40320,
+        "positive": 22199,
+        "negative": 8369,
+        "resolved": 30568,
+        "max_width": 1.88114855
+      },
+      "dearest": {
+        "prices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "groups": 40320,
+        "positive": 22199,
+        "negative": 8369,
+        "resolved": 30568,
+        "max_width": 1.88114855
+      }
+    }
+  },
+  "examples": {
+    "01??????": {
+      "count": 720,
+      "low": 1.61412334,
+      "high": 3.5610755,
+      "low_witness": "01653427",
+      "high_witness": "01423576",
+      "sensitivity_min": 1.01675026,
+      "sensitivity_max": 3.87987076,
+      "positive_sources": 6,
+      "negative_sources": 0
+    },
+    "76??????": {
+      "count": 720,
+      "low": -2.17263177,
+      "high": -0.81776769,
+      "low_witness": "76415302",
+      "high_witness": "76234150",
+      "sensitivity_min": -2.40528549,
+      "sensitivity_max": -0.1128516,
+      "positive_sources": 1,
+      "negative_sources": 4
+    },
+    "012?????": {
+      "count": 120,
+      "low": 2.13917082,
+      "high": 3.54580662,
+      "low_witness": "01254637",
+      "high_witness": "01235476",
+      "sensitivity_min": 1.46231996,
+      "sensitivity_max": 3.87987076,
+      "positive_sources": 6,
+      "negative_sources": 0
+    },
+    "765?????": {
+      "count": 120,
+      "low": -2.07803597,
+      "high": -1.2426104,
+      "low_witness": "76503142",
+      "high_witness": "76524130",
+      "sensitivity_min": -2.31196952,
+      "sensitivity_max": -0.41533775,
+      "positive_sources": 3,
+      "negative_sources": 4
+    }
+  }
+}

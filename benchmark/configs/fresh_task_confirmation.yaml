@@ -1,0 +1,37 @@
+schema_version: '1.0'
+study_id: fresh-task-confirmation-v1
+source_ids: [50, 54, 151, 1590, 1479, 1480, 38, 46]
+split_seed: 173
+maximum_rows: 240
+owner_count: 6
+owner_partition: iid
+models: [linear, forest]
+forest_trees: 24
+budget_ratios: [0.25, 0.5]
+cost_utility_alignments: [permuted]
+permutation_seed: 61224
+seeds: [1701, 2903, 4703]
+methods: [generalized_proportional_share, cgl_deterministic, cgl_randomized, jt_greedy_tm, jt_random_tm, jt_random_eom, jt_deterministic_eom, bfm_vm, triple_eagle_randomized, triple_eagle_deterministic, proportional_share, procurement_vcg, uniform_posted_offer, reverse_second_price]
+oracle: budget_optimum
+practical_tie_tolerance: 0.01
+price_cohorts: [aws-data-exchange--subscription]
+licensing:
+  methods: [independent, single_use, rights_aware_greedy, joint_oracle]
+tests:
+  - id: training_constraint_screening
+    estimand: Dataset-family mean reduction in out-of-family selected-method constraint-failure rate.
+    favorable_direction: positive
+    practical_margin: 0.01
+  - id: reusable_license_allocation
+    estimand: Dataset-family mean paired gain-ratio difference of rights-aware greedy minus single-use control on common valid nonexclusive positive-oracle-gain cases.
+    favorable_direction: positive
+    practical_margin: 0.01
+analysis:
+  unit: dataset_family
+  alpha: 0.05
+  multiple_testing: Holm across the two fixed contrasts
+  test: Exact two-sided sign-flip of dataset-family paired differences against zero.
+  confidence_interval: Percentile bootstrap over dataset families, 10000 samples, seed 99173.
+  decision_rule: Bootstrap lower bound exceeds practical margin and Holm-adjusted p is below alpha.
+  scope: Conditional task-family evidence under sign-exchangeability; these convenience-sampled datasets do not form a random sample of data marketplaces.
+  registration: Local protocol freeze before any fresh-task model fitting; not an externally registered study.

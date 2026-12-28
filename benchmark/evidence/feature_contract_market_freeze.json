@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-12-23T17:00:19.893038+00:00",
+  "protocol_path": "benchmark/configs/feature_contract_market.yaml",
+  "protocol_sha256": "deee1c3cc30d6dcac824abc2ec0911f9f54ce042cd953355b3af10eb991e8c49",
+  "scope": "Local exploratory protocol freeze, not external preregistration; existing dataset families reused intentionally, not a fresh confirmatory cohort.",
+  "source_price_profiles_sha256": "599f0a64ceb01393142c2f31d005e01ea90bdd43cf3acd7175d3e54ecb80c611",
+  "pre_execution_amendment": "Registry preflight failed before any task fitting/mechanism outcome; correct misspelled uniform_posted_offer ID. No task/metric/budget changes.",
+  "supersedes_sha256": "91c312984ab03d4e667080bdd06a94319d7c5b8118d0321f71ee5c34d7991a4b",
+  "study_id": "feature_contract_market_v2",
+  "amendment": "After seeing exploratory v1: remove unpurchased-label predictor fallback, retain all other design choices and all cases. v2 is not a new confirmatory freeze.",
+  "amended_utc": "2026-12-23T17:12:03.990661+00:00"
+}

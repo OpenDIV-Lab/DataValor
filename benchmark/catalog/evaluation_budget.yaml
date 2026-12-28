@@ -1,0 +1,29 @@
+schema_version: "1.0"
+contract_id: datamechbench-evaluation-budget-v1
+claim_boundary: >-
+  The contract controls selection information and declared evaluation effort;
+  it is not a hardware-normalized runtime comparison.
+required_suites: [reference, extended]
+suite_contracts:
+  reference:
+    method_source: reference_method_ids
+    parameter_policy: frozen_defaults
+    selection_data: none
+    heldout_access: forbidden
+    seed_policy: {kind: fixed, seeds: [1701, 2903, 4703]}
+    tuning_budget: {max_trials_per_method_setting: 0, selection_metric: none}
+    external_data_policy: declaration_required
+    resource_reporting: [runtime_seconds, peak_memory_bytes, native_operation_count]
+  extended:
+    method_source: extended_method_ids
+    parameter_policy: development_selected_or_paper_default
+    selection_data: development_only
+    heldout_access: forbidden
+    seed_policy: {kind: fixed, seeds: [1701, 2903, 4703]}
+    tuning_budget: {max_trials_per_method_setting: 20, selection_metric: track_primary_metric}
+    external_data_policy: declaration_required
+    resource_reporting: [runtime_seconds, peak_memory_bytes, native_operation_count]
+tracks:
+  valuation: {reference: 6, extended: 17}
+  procurement: {reference: 6, extended: 14}
+  trading: {reference: 5, extended: 13}

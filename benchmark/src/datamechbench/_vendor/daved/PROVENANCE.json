@@ -1,0 +1,9 @@
+{
+  "changes": [],
+  "commit": "42f862b1f0a8d35f68a1a8052f1891088b2089da",
+  "files": {
+    "frank_wolfe.py": "d0d9516770e1fce03aff0aefb2dbc79c83417b33e75a7a6b5faf1a2d7fa99bb1"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/clu5/data-acquisition-via-experimental-design"
+}

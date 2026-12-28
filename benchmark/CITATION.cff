@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original method and data sources listed in its evidence catalogs."
+title: "DataMechBench: Claim- and Constraint-Aware Benchmarking for Data-Market Mechanisms"
+type: software
+version: 0.5.0rc1
+license: Apache-2.0
+repository-code: "https://github.com/OpenDIV-Lab/DataValor"
+authors:
+  - name: "Data Intelligence and Valorization Laboratory"
+keywords:
+  - data markets
+  - mechanism design
+  - data valuation
+  - data pricing
+  - benchmark

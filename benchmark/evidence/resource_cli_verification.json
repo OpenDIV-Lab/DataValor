@@ -1,0 +1,43 @@
+{
+  "studies": {
+    "acquisition": {
+      "errors": [],
+      "model_predictions_replayed": 336,
+      "outcome_count": 336,
+      "scope": "Saved train/design/test features, posted payments, optional policy replay and fresh evaluator fits; runtime is not replayed.",
+      "selection_replayed": false,
+      "valid": true
+    },
+    "dam": {
+      "errors": [],
+      "offer_count": 100,
+      "quote_comparisons_replayed": 500,
+      "scope": "Public offer and pricing replay. Preview member hashes remain bound receipts; no hidden seller data or purchase utility is inferred.",
+      "valid": true
+    },
+    "fresh": {
+      "errors": [],
+      "hypotheses_recomputed": 2,
+      "run_count": 736,
+      "scope": "Frozen raw-outcome and exact sign-flip/Holm/bootstrap replay; local registration is not external registration.",
+      "source_count": 8,
+      "valid": true
+    },
+    "private_count": {
+      "case_count": 216,
+      "errors": [],
+      "outcome_count": 10368,
+      "scope": "Allocation, payments, noisy count, error and native/hard-budget checks replayed from public synthetic cases and saved seeds; not a deployed private-release certification.",
+      "valid": true
+    },
+    "scale": {
+      "completed_outcomes_replayed": 468,
+      "errors": [],
+      "outcome_count": 792,
+      "reference_intervals_rechecked": 0,
+      "scope": "No model refits or runtime replay. Stored feasible incumbents are checked; reference intervals are independently re-solved and small cases exhaustively enumerated.",
+      "valid": true
+    }
+  },
+  "verification_mode": "outcomes_only"
+}

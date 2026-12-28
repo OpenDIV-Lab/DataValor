@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DataMechBench · One seller, two offers</title>
+<style>
+body{margin:3% auto;padding:0 4%;max-width:940px;font:16px/1.55 system-ui;color:#132f45;background:#faf9f4}
+h1{font: bold clamp(28px,5vw,50px) Georgia;margin:.2em 0}h2{font: bold 24px Georgia}b,small{color:#036353}small{letter-spacing:2px;font-weight:700}
+section{padding:1em 1.3em;background:white;border:1px solid #dddcd6;border-radius:10px;margin:1em 0;overflow:auto}form{display:flex;flex-wrap:wrap;gap:12px}label{font-size:13px;font-weight:600}select,button{display:block;font:inherit;padding:8px;color:inherit;background:white;border:1px solid #79918e;border-radius:5px;max-width:220px}button{background:#06584e;color:white;align-self:end;cursor:pointer}table{width:100%;border-collapse:collapse}td,th{padding:7px 4px;border-bottom:1px solid #dfebe9;text-align:right}td:first-child,th:first-child{text-align:left}td{font-variant-numeric:tabular-nums}p{max-width:80ch}code{overflow-wrap:anywhere}#answer{background:#e1f2ec;padding:12px}
+</style>
+<small>DATAMECHBENCH &nbsp; / &nbsp; 29 &nbsp; · &nbsp; OFFLINE</small>
+<h1>One seller, two offers</h1>
+<p>Eight sellers supply records. One repackages the same records under two IDs. A service pays one unit per winning offer, buys three and counts each record once. Can the seller earn more?</p>
+<form><label>UCI task<select id="task"></select></label><label>Split<select id="seed"></select></label><label>Seller<select id="owner"></select></label><label>Scoring<select id="rule"></select></label><label>Shared rows<select id="share"></select></label><button type="button" id="reset">Figure 1</button></form>
+<section aria-live="polite"><b id="setup"></b><div id="answer"></div>
+<table><thead><tr><th>Outcome</th><th>One offer</th><th>Two offers</th></tr></thead><tbody id="ledger"></tbody></table>
+<p>Validation examples set scores and bids. Test examples measure actual prediction accuracy and license value. A customer loses money if payment exceeds that value. At the cutoff, tied offers have equal chances. Counts below the score row are averages over all tied outcomes.</p>
+<details><summary>Inspect all scores and winning IDs</summary><div id="detail"></div></details>
+</section>
+<h2>Across the 18 tasks at half overlap</h2>
+<p>In 432 paired comparisons the seller earns more 29 times under Banzhaf and 52 under Shapley. Fewer gains can come with more losses for the seller. The two counts of lower payments are 60 and 49. Each task contributes 24 comparisons.</p>
+<section><b id="local"></b><p id="omit"></p><p>Excluding one task at a time tests sensitivity. Each two-sided sign test counts tasks with different gain rates, giving each task one vote. The full comparison is −5.32 percentage points (p = 0.0352). These 18 omissions are descriptive checks.</p></section>
+<p>DataMechBench · Simulated offers and customers on public classification tasks. Three nearest neighbors. The case in Figure 1 was selected for illustration. To inspect the full receipt record, run the following in the prepared archive environment.</p><code id="command"></code>
+<script>
+const [data,names,report]=/*DATA*/;
+const el=id=>document.getElementById(id);
+function options(id,values){for(const [v,label] of values)el(id).add(new Option(label,v));el(id).onchange=render}
+options('task',Object.entries(names).map(([n,x])=>[n,n+' · '+x]));
+for(const [id,v] of Object.entries({seed:[63101,63102,63103],owner:[0,1,2,3,4,5,6,7],rule:['banzhaf','shapley'],share:[0,50,90,100]}))options(id,v.map(x=>[x,id==='share'?x+'%':x]));
+function reset(){for(const [id,v] of Object.entries({task:43,seed:63102,owner:4,rule:'banzhaf',share:50}))el(id).value=v;render()}
+function render(){
+ const [s,k,i,r,q]=['task','seed','owner','rule','share'].map(x=>el(x).value);
+ const [n,left,right]=data[[s,k,i,r,q].join('-')],a=Math.floor(.6*n),b=Math.floor(.8*n),size=Math.ceil((a-i)/8),shared=Math.floor(q*size/100);
+ const fmt=x=>Number(x.toFixed(4));
+ function column([scores,d,rows]){
+ const avg=f=>fmt(rows.reduce((sum,row)=>sum+f(row),0)/rows.length);
+ const ids=m=>scores.map((_,j)=>j).filter(j=>(m>>j)&1);
+ return {values:[fmt((scores[i]+(scores[8]||0))/d),avg(([m])=>((m>>i)&1)+((m>>8)&1)),avg(x=>x[1])+' / '+(b-a),avg(x=>x[2])+' / '+(n-b),avg(x=>x[3]),avg(x=>x[4])],details:'<p>Scores in units of 1/'+d+'<br>'+scores.map((x,j)=>(j==i||j===8?'<b>':'')+'ID '+j+' ('+x+')'+(j==i||j===8?'</b>':'')).join(' · ')+'<br>Winning sets '+rows.map(([m])=>'['+ids(m).join(', ')+']').join(' ')+'</p>'}}
+ const l=column(left),h=column(right);
+ el('setup').textContent=size+' original records · '+shared+' shared · IDs '+i+' and 8 belong to seller '+i;
+ el('answer').textContent='Seller '+i+' earns '+l.values[1]+' → '+h.values[1]+' units. Test hits change from '+l.values[3]+' to '+h.values[3]+'.';
+ el('ledger').innerHTML=['Combined seller score','Seller payment','Validation hits','Test hits','Licenses sold','Customers losing money'].map((x,j)=>'<tr><td>'+x+'</td><td>'+l.values[j]+'</td><td>'+h.values[j]+'</td></tr>').join('');
+ el('detail').innerHTML='One offer'+l.details+'Two offers'+h.details;
+ const [u,v]=report.by_source[s],o=report.omit[s];
+ el('local').textContent='Task '+s+' at 50% · Banzhaf '+u[0]+'/24 gains · Shapley '+v[0]+'/24 gains';
+ el('omit').textContent='Excluding task '+s+', the gap on the other 17 tasks is '+o.pp.toFixed(2)+' percentage points (p = '+o.p.toFixed(4)+').';
+ el('command').textContent='python -B code/benchmark/scripts/overlap_trial.py studies --trace '+s+'-'+k+' '+i+' '+q+' '+r+' fixed';
+}
+el('reset').onclick=reset;reset()
+</script></html>

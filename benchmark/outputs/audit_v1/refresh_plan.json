@@ -1,0 +1,7 @@
+{
+  "scope": "Local plan before new splits. Same twelve disclosure sources and designs. Previously examined for duplicate earnings, new licensing outcomes. Sign tests concern these tasks, not real adoption.",
+  "seeds": [59131,59132,59133,59134,59135,59136,59137,59138,59139,59140],
+  "design": "Keep training and seller construction from disclosure_trial. Bisect validation data in row order. Select the best of twenty triples by negative standardized MAE on first half, ties by lowest mask. Price on the same half or the second half. Trade by McAfee, using linked_v1 rates, asks and three scales. Bids and realized values equal rate times nonnegative standardized MAE improvement over empty. No access to test before clearing.",
+  "primary": "Excess loss count per market using same versus separate examples. Losing means payment exceeds test value. Average all markets including empty markets within source. Single two-sided exact sign test alpha .05 excluding ties.",
+  "secondary": "Report sales, loss share, loss differences for returning and changing buyers. Fixed triple 7 as negative control. Also on the original games, evaluate unchanged disclosure decisions on a fresh scoring sample, uniform exit of one other seller, and both together. Descriptive."
+}

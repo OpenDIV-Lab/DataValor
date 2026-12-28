@@ -1,0 +1,24 @@
+schema_version: "1.0"
+release_id: datamechbench-heldout-v1-v2
+claim_boundary: >-
+  Source contracts are tracked with the code release. Large downloaded inputs
+  and generated outcomes are rebuilt locally or distributed as a separately
+  versioned evidence bundle; their absence must never be interpreted as a
+  successful scientific reproduction.
+waves:
+  heldout_v1:
+    config: configs/heldout_confirmatory.yaml
+    protocol: evidence/heldout_protocol_v6.json
+    evidence_manifest: evidence/heldout_confirmatory_v1.json
+    results: outputs/heldout_confirmatory/raw_results.jsonl
+    build_command: >-
+      PYTHONPATH=benchmark/src:src python benchmark/scripts/build_evidence_release.py
+      --wave heldout_v1
+  replication_v2:
+    config: configs/heldout_replication.yaml
+    protocol: evidence/heldout_replication_protocol_v1.json
+    evidence_manifest: evidence/heldout_replication_v2.json
+    results: outputs/heldout_replication/raw_results.jsonl
+    build_command: >-
+      PYTHONPATH=benchmark/src:src python benchmark/scripts/build_evidence_release.py
+      --wave replication_v2

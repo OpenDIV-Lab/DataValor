@@ -1,0 +1,413 @@
+{
+  "audit": {
+    "auditable_rows": 140,
+    "completed_rows": 140,
+    "errors": [],
+    "execution_dependent_metric_count": 368,
+    "execution_dependent_metric_ids": [
+      "allocation_monotonicity_violation",
+      "critical_payment_gap",
+      "max_deviation_gain",
+      "profitable_deviation_count",
+      "runtime_seconds",
+      "trading_max_deviation_gain"
+    ],
+    "metric_mismatches": [],
+    "outcome_rows": 140,
+    "passed": true,
+    "recomputed_metric_count": 2540,
+    "result_rows": 140,
+    "track_rows": {
+      "procurement": 44,
+      "trading": 48,
+      "valuation": 48
+    }
+  },
+  "current_evaluator_audit": {
+    "auditable_rows": 140,
+    "completed_rows": 140,
+    "errors": [],
+    "execution_dependent_metric_count": 368,
+    "execution_dependent_metric_ids": [
+      "adversarial_budget_failure_rate",
+      "adversarial_constraint_failure_rate",
+      "adversarial_false_trade_rate",
+      "adversarial_ir_failure_rate",
+      "adversarial_worst_deficit_ratio",
+      "allocation_monotonicity_violation",
+      "critical_payment_gap",
+      "empirical_report_leakage_bits_mean",
+      "empirical_report_leakage_ratio_max",
+      "max_deviation_gain",
+      "profitable_deviation_count",
+      "runtime_seconds",
+      "trading_max_deviation_gain"
+    ],
+    "metric_mismatches": [
+      {
+        "case_id": "PR2-chile-20240119-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_used_ratio",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "cc1e6d33e7be06e5",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_violation",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": false
+        },
+        "run_id": "cc1e6d33e7be06e5",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "buyer_utility",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.76
+        },
+        "run_id": "cc1e6d33e7be06e5",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "seller_surplus",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "cc1e6d33e7be06e5",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "total_payment",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": "0"
+        },
+        "run_id": "cc1e6d33e7be06e5",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_used_ratio",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "97b585c83b7b1c7f",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_violation",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": false
+        },
+        "run_id": "97b585c83b7b1c7f",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "buyer_utility",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.76
+        },
+        "run_id": "97b585c83b7b1c7f",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "seller_surplus",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "97b585c83b7b1c7f",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20240119-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "total_payment",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": "0"
+        },
+        "run_id": "97b585c83b7b1c7f",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_used_ratio",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "7b31064c9be67ccc",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_violation",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": false
+        },
+        "run_id": "7b31064c9be67ccc",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "buyer_utility",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.5966666666666667
+        },
+        "run_id": "7b31064c9be67ccc",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "seller_surplus",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "7b31064c9be67ccc",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b30",
+        "method_id": "jt_random_eom",
+        "metric_id": "total_payment",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": "0"
+        },
+        "run_id": "7b31064c9be67ccc",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_used_ratio",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "9696ae65973b9571",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "budget_violation",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": false
+        },
+        "run_id": "9696ae65973b9571",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "buyer_utility",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.5966666666666667
+        },
+        "run_id": "9696ae65973b9571",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "seller_surplus",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": 0.0
+        },
+        "run_id": "9696ae65973b9571",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      },
+      {
+        "case_id": "PR2-chile-20241115-b50",
+        "method_id": "jt_random_eom",
+        "metric_id": "total_payment",
+        "recomputed": {
+          "applicable": true,
+          "reason": null,
+          "value": "0"
+        },
+        "run_id": "9696ae65973b9571",
+        "stored": {
+          "applicable": false,
+          "reason": "missing_payments",
+          "value": null
+        },
+        "track": "procurement"
+      }
+    ],
+    "outcome_rows": 140,
+    "passed": false,
+    "recomputed_metric_count": 2540,
+    "result_rows": 140,
+    "track_rows": {
+      "procurement": 44,
+      "trading": 48,
+      "valuation": 48
+    }
+  },
+  "historical_evaluator_commit": "901c0640a6a0e7d2593293dfb9526fed4842b392",
+  "oracle": {
+    "case_count": 8,
+    "errors": [],
+    "track_case_counts": {
+      "procurement": 4,
+      "trading": 4
+    },
+    "valid": true
+  },
+  "original_audit_exactly_reproduced": true,
+  "original_result_hash_verified": true,
+  "scope": "Recompute saved outcomes and finite reference certificates. This is not mechanism re-execution, new data collection, or external reproduction.",
+  "valid": true,
+  "verification_mode": "source_case_model_refit"
+}

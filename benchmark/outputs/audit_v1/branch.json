@@ -1,0 +1,36 @@
+{
+  "raw_empty": 2712,
+  "rows": 2808,
+  "weighted": {
+    "empty": 0.970275403608737,
+    "singleton": 0.9005165393148207,
+    "greedy": 0.010359360889451937
+  },
+  "platforms": {
+    "aws-data-exchange": {
+      "empty": 0.9743589743589743,
+      "singleton": 0.9054651043987582,
+      "greedy": 0.010393118856365027
+    },
+    "beijing-international-data-exchange": {
+      "empty": 1.0,
+      "singleton": 0.8969258029261427,
+      "greedy": 0.0
+    },
+    "datarade": {
+      "empty": 0.9439696106362773,
+      "singleton": 0.8970577442033929,
+      "greedy": 0.0160223957363913
+    },
+    "snowflake": {
+      "empty": 0.9458689458689459,
+      "singleton": 0.8989529959762679,
+      "greedy": 0.021440226483033915
+    },
+    "zhejiang-big-data-exchange": {
+      "empty": 0.9871794871794872,
+      "singleton": 0.9041810490695412,
+      "greedy": 0.0039410633714694445
+    }
+  }
+}

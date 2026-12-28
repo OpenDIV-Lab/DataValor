@@ -1,0 +1,7 @@
+{
+  "case_count": 216,
+  "errors": [],
+  "outcome_count": 10368,
+  "scope": "Allocation, payments, noisy count, error and native/hard-budget checks replayed from public synthetic cases and saved seeds; not a deployed private-release certification.",
+  "valid": true
+}

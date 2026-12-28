@@ -1,0 +1,132 @@
+{
+  "banzhaf": {
+    "1": {
+      "gain": 3,
+      "loss": 33,
+      "rivals_only": 23,
+      "gain_over_tenth": 3,
+      "mean_change": -0.20833333
+    },
+    "2": {
+      "gain": 12,
+      "loss": 50,
+      "rivals_only": 53,
+      "gain_over_tenth": 12,
+      "mean_change": -0.12673611
+    },
+    "3": {
+      "gain": 29,
+      "loss": 60,
+      "rivals_only": 60,
+      "gain_over_tenth": 29,
+      "mean_change": -0.06134259
+    },
+    "4": {
+      "gain": 69,
+      "loss": 43,
+      "rivals_only": 36,
+      "gain_over_tenth": 69,
+      "mean_change": 0.04427083
+    },
+    "5": {
+      "gain": 119,
+      "loss": 36,
+      "rivals_only": 40,
+      "gain_over_tenth": 119,
+      "mean_change": 0.11736111
+    },
+    "6": {
+      "gain": 194,
+      "loss": 17,
+      "rivals_only": 17,
+      "gain_over_tenth": 194,
+      "mean_change": 0.20543981
+    },
+    "tiered": {
+      "gain": 29,
+      "loss": 94,
+      "rivals_only": 102,
+      "gain_over_tenth": 29,
+      "mean_change": -0.10763889
+    },
+    "proportional": {
+      "gain": 332,
+      "loss": 51,
+      "rivals_only": 48,
+      "gain_over_tenth": 100,
+      "mean_change": 0.0669951
+    },
+    "pool3": {
+      "gain": 29,
+      "loss": 8,
+      "rivals_only": 70,
+      "gain_over_tenth": 29,
+      "mean_change": 0.04861111
+    }
+  },
+  "shapley": {
+    "1": {
+      "gain": 2,
+      "loss": 34,
+      "rivals_only": 19,
+      "gain_over_tenth": 2,
+      "mean_change": -0.22222222
+    },
+    "2": {
+      "gain": 18,
+      "loss": 41,
+      "rivals_only": 25,
+      "gain_over_tenth": 18,
+      "mean_change": -0.07986111
+    },
+    "3": {
+      "gain": 52,
+      "loss": 49,
+      "rivals_only": 45,
+      "gain_over_tenth": 52,
+      "mean_change": 0.00694444
+    },
+    "4": {
+      "gain": 74,
+      "loss": 42,
+      "rivals_only": 41,
+      "gain_over_tenth": 74,
+      "mean_change": 0.05555556
+    },
+    "5": {
+      "gain": 115,
+      "loss": 38,
+      "rivals_only": 20,
+      "gain_over_tenth": 115,
+      "mean_change": 0.10833333
+    },
+    "6": {
+      "gain": 166,
+      "loss": 37,
+      "rivals_only": 25,
+      "gain_over_tenth": 166,
+      "mean_change": 0.14988426
+    },
+    "tiered": {
+      "gain": 51,
+      "loss": 79,
+      "rivals_only": 77,
+      "gain_over_tenth": 51,
+      "mean_change": -0.06018519
+    },
+    "proportional": {
+      "gain": 332,
+      "loss": 54,
+      "rivals_only": 45,
+      "gain_over_tenth": 255,
+      "mean_change": 0.12695016
+    },
+    "pool3": {
+      "gain": 112,
+      "loss": 11,
+      "rivals_only": 46,
+      "gain_over_tenth": 112,
+      "mean_change": 0.2337963
+    }
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "audit_kind": "reference_outcome_metamorphic_contract",
+  "checks": [
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "cgl_deterministic",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "cgl_deterministic",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "cgl_deterministic",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "cgl_randomized",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "cgl_randomized",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "cgl_randomized",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "generalized_proportional_share",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "generalized_proportional_share",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "generalized_proportional_share",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "jt_deterministic_eom",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "jt_deterministic_eom",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "jt_deterministic_eom",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "jt_greedy_tm",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "jt_greedy_tm",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "jt_greedy_tm",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "jt_random_eom",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "jt_random_eom",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "P-C-add-b50",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "jt_random_eom",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "procurement"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "lottery_muda",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "lottery_muda",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "lottery_muda",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "mcafee",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "mcafee",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "mcafee",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "sbba",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "sbba",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "sbba",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "trade_reduction",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "trade_reduction",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "trade_reduction",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "vickrey_muda",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "vickrey_muda",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "S6-double-auction",
+      "detail": "semantic_equal",
+      "expectation": "payment amounts survive a positive currency-unit round trip",
+      "method_id": "vickrey_muda",
+      "operator": "monetary_unit_roundtrip",
+      "status": "passed",
+      "track": "trading"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "banzhaf_exact",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "banzhaf_exact",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "track_has_no_payment_unit_contract",
+      "expectation": "valuation scores are not declared monetary payments",
+      "method_id": "banzhaf_exact",
+      "operator": "monetary_unit_roundtrip",
+      "status": "not_applicable",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "knn_shapley",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "knn_shapley",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "track_has_no_payment_unit_contract",
+      "expectation": "valuation scores are not declared monetary payments",
+      "method_id": "knn_shapley",
+      "operator": "monetary_unit_roundtrip",
+      "status": "not_applicable",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "robust_volume_shapley",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "robust_volume_shapley",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "track_has_no_payment_unit_contract",
+      "expectation": "valuation scores are not declared monetary payments",
+      "method_id": "robust_volume_shapley",
+      "operator": "monetary_unit_roundtrip",
+      "status": "not_applicable",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "shapley_exact",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "shapley_exact",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "track_has_no_payment_unit_contract",
+      "expectation": "valuation scores are not declared monetary payments",
+      "method_id": "shapley_exact",
+      "operator": "monetary_unit_roundtrip",
+      "status": "not_applicable",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "tmc_shapley",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "tmc_shapley",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "track_has_no_payment_unit_contract",
+      "expectation": "valuation scores are not declared monetary payments",
+      "method_id": "tmc_shapley",
+      "operator": "monetary_unit_roundtrip",
+      "status": "not_applicable",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "canonical outcome is invariant to mapping insertion order",
+      "method_id": "volume_shapley",
+      "operator": "mapping_order",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "canonical_equal",
+      "expectation": "participant identifiers survive a bijective relabel round trip",
+      "method_id": "volume_shapley",
+      "operator": "participant_relabel_roundtrip",
+      "status": "passed",
+      "track": "valuation"
+    },
+    {
+      "case_id": "C-real-clean",
+      "detail": "track_has_no_payment_unit_contract",
+      "expectation": "valuation scores are not declared monetary payments",
+      "method_id": "volume_shapley",
+      "operator": "monetary_unit_roundtrip",
+      "status": "not_applicable",
+      "track": "valuation"
+    }
+  ],
+  "claim_boundary": "Outcome representation metrology only; this is not a proof of mechanism correctness, incentive compatibility, or input-level invariance.",
+  "headline_method_count": 17,
+  "operator_count": 3,
+  "passed": true,
+  "schema_version": "1.0",
+  "status_counts": {
+    "not_applicable": 6,
+    "passed": 45
+  }
+}

@@ -1,0 +1,31 @@
+name: datamechbench-reference-core-v1
+output_dir: benchmark/reproduction/reference_run
+seeds: [1701]
+strategic_audit: true
+
+cases:
+  valuation: [C-real-clean]
+  procurement: [P-C-add-b50]
+  trading: [S6-double-auction]
+
+methods:
+  valuation:
+    - shapley_exact
+    - tmc_shapley
+    - banzhaf_exact
+    - knn_shapley
+    - volume_shapley
+    - robust_volume_shapley
+  procurement:
+    - generalized_proportional_share
+    - cgl_deterministic
+    - cgl_randomized
+    - jt_greedy_tm
+    - jt_random_eom
+    - jt_deterministic_eom
+  trading:
+    - mcafee
+    - trade_reduction
+    - sbba
+    - lottery_muda
+    - vickrey_muda

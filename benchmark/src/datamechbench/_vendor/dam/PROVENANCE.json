@@ -1,0 +1,9 @@
+{
+  "changes": [],
+  "commit": "5b60f90a41b6dad7f58d519b4637cd1e7bf845c6",
+  "files": {
+    "pricefunction.py": "82cd0e34cd2f92b7a166fd8d9e561898f2fdb17108ba6071a8e199a7da2f3ebd"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/facebookresearch/Data_Acquisition_for_ML_Benchmark"
+}

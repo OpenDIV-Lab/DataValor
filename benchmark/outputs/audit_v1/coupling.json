@@ -1,0 +1,298 @@
+{
+  "assignments": 40320,
+  "banks": 78,
+  "profiles": 8,
+  "common": {
+    "low": -2.17263177,
+    "high": 4.01942367,
+    "uniform": 0.59375847,
+    "ascending": 2.58257657,
+    "descending": -1.42362595,
+    "positive": 27492,
+    "low_index": 33113,
+    "high_index": 5308
+  },
+  "random_tie": {
+    "low": -1.12757301,
+    "high": 3.07057746,
+    "uniform": 0.59375847,
+    "ascending": 2.02094112,
+    "descending": -0.56003173,
+    "positive": 29628,
+    "low_index": 12827,
+    "high_index": 5308
+  },
+  "independent_sources": [
+    -3.910894468186135,
+    6.289426044634377
+  ],
+  "per_source": {
+    "breast_cancer": {
+      "low": -3.27256944,
+      "high": 17.8587963,
+      "uniform": 2.73693783,
+      "ascending": 9.12905093,
+      "descending": 0.24016204,
+      "positive": 36509,
+      "low_index": 6879,
+      "high_index": 5524
+    },
+    "digits": {
+      "low": -0.89409722,
+      "high": 5.90277778,
+      "uniform": 1.08999933,
+      "ascending": 1.02430556,
+      "descending": 0.46875,
+      "positive": 36488,
+      "low_index": 33564,
+      "high_index": 10349
+    },
+    "iris": {
+      "low": -3.62037037,
+      "high": 8.92592593,
+      "uniform": 1.6354828,
+      "ascending": 4.44444444,
+      "descending": -2.05555556,
+      "positive": 30771,
+      "low_index": 33923,
+      "high_index": 4249
+    },
+    "openml-1461-bank-marketing": {
+      "low": -1.5306713,
+      "high": 1.88368056,
+      "uniform": 0.21259725,
+      "ascending": 0.50925926,
+      "descending": 1.12268519,
+      "positive": 26255,
+      "low_index": 19980,
+      "high_index": 175
+    },
+    "openml-1480-ilpd": {
+      "low": -1.59143519,
+      "high": 2.64756944,
+      "uniform": 0.29234096,
+      "ascending": 1.12847222,
+      "descending": 0.61053241,
+      "positive": 26298,
+      "low_index": 6512,
+      "high_index": 14647
+    },
+    "openml-151-electricity": {
+      "low": -5.69155093,
+      "high": 2.37268519,
+      "uniform": -2.15221917,
+      "ascending": -0.39351852,
+      "descending": -3.09895833,
+      "positive": 2820,
+      "low_index": 9761,
+      "high_index": 377
+    },
+    "openml-1590-adult": {
+      "low": -1.16608796,
+      "high": 2.15856481,
+      "uniform": 0.19592307,
+      "ascending": 1.36863426,
+      "descending": 0.07233796,
+      "positive": 20298,
+      "low_index": 12135,
+      "high_index": 5225
+    },
+    "openml-31-credit-g": {
+      "low": -3.00925926,
+      "high": 2.93113426,
+      "uniform": 0.08800085,
+      "ascending": 0.62789352,
+      "descending": -1.70138889,
+      "positive": 20947,
+      "low_index": 13545,
+      "high_index": 8708
+    },
+    "openml-38-sick": {
+      "low": -0.52662037,
+      "high": 0.33564815,
+      "uniform": 0.02745053,
+      "ascending": 0.08680556,
+      "descending": -0.06365741,
+      "positive": 22058,
+      "low_index": 31010,
+      "high_index": 1124
+    },
+    "openml-44-spambase": {
+      "low": -3.72974537,
+      "high": 6.94155093,
+      "uniform": 0.59327636,
+      "ascending": 1.13425926,
+      "descending": -1.20659722,
+      "positive": 24076,
+      "low_index": 32952,
+      "high_index": 10242
+    },
+    "openml-46-splice": {
+      "low": -11.63194444,
+      "high": 12.6099537,
+      "uniform": -0.53755718,
+      "ascending": 9.82638889,
+      "descending": -5.45138889,
+      "positive": 16315,
+      "low_index": 22149,
+      "high_index": 1
+    },
+    "openml-54-vehicle": {
+      "low": -2.109375,
+      "high": 9.91030093,
+      "uniform": 4.63914379,
+      "ascending": 3.57638889,
+      "descending": 0.61921296,
+      "positive": 39145,
+      "low_index": 32121,
+      "high_index": 10216
+    },
+    "wine": {
+      "low": -12.06790123,
+      "high": 7.28395062,
+      "uniform": -1.10251629,
+      "ascending": 1.11111111,
+      "descending": -8.0632716,
+      "positive": 14775,
+      "low_index": 27305,
+      "high_index": 710
+    }
+  },
+  "zero_rank": [
+    -1.8885772792022792,
+    2.74465811965812
+  ],
+  "zero_count": 936,
+  "omissions": {
+    "breast_cancer": {
+      "low": -2.35923032,
+      "high": 3.31602045,
+      "uniform": 0.41516019,
+      "ascending": 2.03703704,
+      "descending": -1.56227495,
+      "positive": 25902,
+      "low_index": 33113,
+      "high_index": 265
+    },
+    "digits": {
+      "low": -2.40528549,
+      "high": 4.06851209,
+      "uniform": 0.55240507,
+      "ascending": 2.71243248,
+      "descending": -1.58132395,
+      "positive": 26384,
+      "low_index": 33113,
+      "high_index": 5065
+    },
+    "iris": {
+      "low": -2.27920846,
+      "high": 4.11980774,
+      "uniform": 0.50694811,
+      "ascending": 2.42742091,
+      "descending": -1.37096515,
+      "positive": 26586,
+      "low_index": 22271,
+      "high_index": 5308
+    },
+    "openml-1461-bank-marketing": {
+      "low": -2.40266525,
+      "high": 4.32881623,
+      "uniform": 0.62552191,
+      "ascending": 2.75535301,
+      "descending": -1.63581854,
+      "positive": 27558,
+      "low_index": 22271,
+      "high_index": 5308
+    },
+    "openml-1480-ilpd": {
+      "low": -2.36959877,
+      "high": 4.24418081,
+      "uniform": 0.6188766,
+      "ascending": 2.70375193,
+      "descending": -1.59313915,
+      "positive": 27493,
+      "low_index": 33113,
+      "high_index": 5308
+    },
+    "openml-151-electricity": {
+      "low": -1.9538966,
+      "high": 4.27925669,
+      "uniform": 0.82258994,
+      "ascending": 2.83058449,
+      "descending": -1.28401492,
+      "positive": 30063,
+      "low_index": 33113,
+      "high_index": 5041
+    },
+    "openml-1590-adult": {
+      "low": -2.30613426,
+      "high": 4.25816615,
+      "uniform": 0.62691142,
+      "ascending": 2.68373843,
+      "descending": -1.54828961,
+      "positive": 27385,
+      "low_index": 6999,
+      "high_index": 5308
+    },
+    "openml-31-credit-g": {
+      "low": -2.29388503,
+      "high": 4.22079154,
+      "uniform": 0.63590494,
+      "ascending": 2.74546682,
+      "descending": -1.40047904,
+      "positive": 27635,
+      "low_index": 33113,
+      "high_index": 5308
+    },
+    "openml-38-sick": {
+      "low": -2.34910301,
+      "high": 4.33267425,
+      "uniform": 0.6409508,
+      "ascending": 2.79055748,
+      "descending": -1.53695666,
+      "positive": 27469,
+      "low_index": 33113,
+      "high_index": 5308
+    },
+    "openml-44-spambase": {
+      "low": -2.22545332,
+      "high": 4.05179398,
+      "uniform": 0.59379865,
+      "ascending": 2.70326968,
+      "descending": -1.44171168,
+      "positive": 26663,
+      "low_index": 6879,
+      "high_index": 5548
+    },
+    "openml-46-splice": {
+      "low": -1.7105517,
+      "high": 3.52171746,
+      "uniform": 0.68803478,
+      "ascending": 1.97892554,
+      "descending": -1.08797904,
+      "positive": 31234,
+      "low_index": 28073,
+      "high_index": 5188
+    },
+    "openml-54-vehicle": {
+      "low": -2.36019483,
+      "high": 3.69259581,
+      "uniform": 0.25664303,
+      "ascending": 2.49975887,
+      "descending": -1.59386253,
+      "positive": 22601,
+      "low_index": 33113,
+      "high_index": 5041
+    },
+    "wine": {
+      "low": -1.78997878,
+      "high": 4.27850116,
+      "uniform": 0.7351147,
+      "ascending": 2.70519869,
+      "descending": -0.87032215,
+      "positive": 29230,
+      "low_index": 6879,
+      "high_index": 5308
+    }
+  }
+}

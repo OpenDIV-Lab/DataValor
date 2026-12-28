@@ -1,0 +1,32 @@
+{
+  "valid": true,
+  "waves": {
+    "kdd_heldout_confirmatory": {
+      "valid": true,
+      "contrast_count": 6,
+      "decision_rule": "legacy_interval",
+      "adjusted_p_values": [
+        0.5,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "kdd_heldout_replication_v2": {
+      "valid": true,
+      "contrast_count": 6,
+      "decision_rule": "legacy_interval",
+      "adjusted_p_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "scope": "Historical exact contrast/bootstrap/sign/Holm replay. Interval-only historical labels are retained; no original contrast becomes conventionally significant."
+}

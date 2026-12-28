@@ -1,0 +1,198 @@
+{
+  "sources": {
+    "1": {
+      "name": "Abalone",
+      "doi": "10.24432/C55C7W",
+      "authors": [
+        "Warwick Nash",
+        "Tracy Sellers",
+        "Simon Talbot",
+        "Andrew Cawthorn",
+        "Wes Ford"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/1/data.csv",
+      "sha256": "25f3dc964447fcb3d68cf1048c04ed69d1474771c4fb34318e10778800a4342f",
+      "target": "Rings",
+      "drop": [],
+      "rows": 4177
+    },
+    "9": {
+      "name": "Auto MPG",
+      "doi": "10.24432/C5859H",
+      "authors": [
+        "R. Quinlan"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/9/data.csv",
+      "sha256": "240f4657d747fe105f3c992251daba65f926ef54c4dec3cde34e398e8cf5da9c",
+      "target": "mpg",
+      "drop": [
+        "car_name"
+      ],
+      "rows": 398
+    },
+    "29": {
+      "name": "Computer Hardware",
+      "doi": "10.24432/C5830D",
+      "authors": [
+        "Jacob Feldmesser"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/29/data.csv",
+      "sha256": "6af00403e5bcea52609620fbe0f52e80a7e807fc0e31476f3a1c899617ad1000",
+      "target": "PRP",
+      "drop": [
+        "VendorName",
+        "ModelName",
+        "ERP"
+      ],
+      "rows": 209
+    },
+    "87": {
+      "name": "Servo",
+      "doi": "10.24432/C5Q30F",
+      "authors": [
+        "Karl Ulrich"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/87/data.csv",
+      "sha256": "9ebb659d324f607903848871419aa41f1ccca3615abfd8843dc07e0387fea187",
+      "target": "class",
+      "drop": [],
+      "rows": 167
+    },
+    "89": {
+      "name": "Solar Flare",
+      "doi": "10.24432/C5530G",
+      "authors": [],
+      "url": "https://archive.ics.uci.edu/static/public/89/data.csv",
+      "sha256": "a653db52e851ede9935cf95ab46d58ffcf5e9e221d861bf51c894ccd27f081ac",
+      "target": "common flares",
+      "drop": [
+        "moderate flares",
+        "severe flares"
+      ],
+      "rows": 1389
+    },
+    "162": {
+      "name": "Forest Fires",
+      "doi": "10.24432/C5D88D",
+      "authors": [
+        "Paulo Cortez",
+        "Anbal Morais"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/162/data.csv",
+      "sha256": "0d6586a1fa52f55bef48578aef14eb97273f1e9330e1a53423df497a77065253",
+      "target": "area",
+      "drop": [],
+      "rows": 517
+    },
+    "165": {
+      "name": "Concrete Compressive Strength",
+      "doi": "10.24432/C5PK67",
+      "authors": [
+        "I-Cheng Yeh"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/165/data.csv",
+      "sha256": "8d4b15b6fc68cd932d745cbd663d5ceae66dd54422e99c1e4865f2936ab7e2af",
+      "target": "Concrete compressive strength",
+      "drop": [],
+      "rows": 1030
+    },
+    "242": {
+      "name": "Energy Efficiency",
+      "doi": "10.24432/C51307",
+      "authors": [
+        "Athanasios Tsanas",
+        "Angeliki Xifara"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/242/data.csv",
+      "sha256": "db44dbe453acd464b5cf65be2fb01a28aa9c5b2630300e65fbe28cde35f5d96f",
+      "target": "Y1",
+      "drop": [
+        "Y2"
+      ],
+      "rows": 768
+    },
+    "291": {
+      "name": "Airfoil Self-Noise",
+      "doi": "10.24432/C5VW2C",
+      "authors": [
+        "Thomas Brooks",
+        "D. Pope",
+        "Michael Marcolini"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/291/data.csv",
+      "sha256": "0beffa51c5b1493960d046c7d512a67d06a7884df6db599408087ee2fc2fc18a",
+      "target": "scaled-sound-pressure",
+      "drop": [],
+      "rows": 1503
+    },
+    "294": {
+      "name": "Combined Cycle Power Plant",
+      "doi": "10.24432/C5002N",
+      "authors": [
+        "Pnar Tfekci",
+        "Heysem Kaya"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/294/data.csv",
+      "sha256": "3c1fc11025f8424f8d95802d8b7086dffd3f73a552c6dcab3d973620986194b2",
+      "target": "PE",
+      "drop": [],
+      "rows": 9568
+    },
+    "368": {
+      "name": "Facebook Metrics",
+      "doi": "10.24432/C5QK55",
+      "authors": [
+        "Srgio Moro",
+        "Paulo Rita",
+        "Bernardo Vala"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/368/data.csv",
+      "sha256": "7f2c1dc78e46bb38e6c59fb852edb7a212484f590d259c3a1e0afb2f894a4f63",
+      "target": "Total Interactions",
+      "drop": [
+        "Lifetime Post Total Reach",
+        "Lifetime Post Total Impressions",
+        "Lifetime Engaged Users",
+        "Lifetime Post Consumers",
+        "Lifetime Post Consumptions",
+        "Lifetime Post Impressions by people who have liked your Page",
+        "Lifetime Post reach by people who like your Page",
+        "Lifetime People who have liked your Page and engaged with your post",
+        "comment",
+        "like",
+        "share"
+      ],
+      "rows": 500
+    },
+    "477": {
+      "name": "Real Estate Valuation",
+      "doi": "10.24432/C5J30W",
+      "authors": [
+        "I-Cheng Yeh"
+      ],
+      "url": "https://archive.ics.uci.edu/static/public/477/data.csv",
+      "sha256": "0730a5687ec285a3c2f9921a808855bd1bde21fc53e6377561cbdce2dda9cbb1",
+      "target": "Y house price of unit area",
+      "drop": [
+        "No"
+      ],
+      "rows": 414
+    }
+  },
+  "seeds": [
+    49011,
+    49012,
+    49013,
+    49014,
+    49015,
+    49016,
+    49017,
+    49018,
+    49019,
+    49020
+  ],
+  "scope": "Fixed locally before first fit, 12 separate regression sources selected for accessible complete CSVs and prediction targets. No external timestamp.",
+  "design": "First up to 1200 shuffled rows, 60/20/20. Six random or first-feature ordered bundles. Standardized ridge alpha 1, negative MAE rounded to millionths. Buy up to three positive Banzhaf offers with random cutoff ties for one unit each. One seller duplicates at a time.",
+  "primary": "Attempt if half original score exceeds zero and second rival. Compare change in receipts against same number of attempts uniform over six per game. Average per opportunity within source over seeds and layouts. One two-sided sign test excluding zero source gaps, alpha 0.05.",
+  "secondary": "Report layouts, selective vs lottery among original positive winners at matched counts, wins/losses and test MAE cost per opportunity descriptively."
+}

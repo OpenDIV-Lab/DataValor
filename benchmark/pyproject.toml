@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datamechbench"
+version = "0.5.0rc1"
+description = "Mechanism-first benchmark for data valuation and pricing"
+requires-python = ">=3.10"
+dependencies = [
+  "datavalor>=0.1.0a0",
+  "numpy>=1.24",
+  "scikit-learn>=1.3",
+  "scipy>=1.10",
+  "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+valuation = ["pyDVL==0.10.0"]
+sota = ["shapiq==1.7.0"]
+resources = ["apricot-select==0.6.1", "matplotlib>=3.8", "tqdm>=4.66", "pandas>=2.2", "pyarrow>=15"]
+dev = ["pytest>=7", "ruff>=0.4", "tomli>=2; python_version < '3.11'"]
+
+[project.scripts]
+datamechbench = "datamechbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/datamechbench/catalog" = ["catalog/*.yaml", "catalog/*.json"]
+"share/datamechbench/configs" = [
+  "configs/heldout_confirmatory.yaml",
+  "configs/heldout_replication.yaml",
+  "configs/resource_completion.yaml",
+  "configs/feature_contract_market.yaml",
+  "configs/fresh_task_confirmation.yaml",
+  "configs/substantive_extension.yaml",
+]
+"share/datamechbench/evidence" = [
+  "evidence/heldout_confirmatory_v1.json",
+  "evidence/heldout_replication_v2.json",
+  "evidence/heldout_protocol_v6.json",
+  "evidence/heldout_replication_protocol_v1.json",
+]
+"share/datamechbench/submission_template" = [
+  "submission_template/results.jsonl",
+  "submission_template/submission.yaml",
+]
+"share/datamechbench/case_submission_template" = [
+  "case_submission_template/case_submission.yaml",
+  "case_submission_template/source_snapshot.json",
+  "case_submission_template/transform_case.py",
+]
+
+[tool.setuptools.package-data]
+"datamechbench._vendor.daved" = ["LICENSE", "PROVENANCE.json"]
+"datamechbench._vendor.dam" = ["LICENSE", "PROVENANCE.json"]

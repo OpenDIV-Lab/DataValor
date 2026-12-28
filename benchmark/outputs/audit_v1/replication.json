@@ -1,0 +1,41 @@
+{
+  "full": {
+    "units": 1512,
+    "sources": 13,
+    "gap": 8.044425654717115,
+    "interval": [
+      5.939246342796599,
+      10.550813993861068
+    ],
+    "positive_sources": 13,
+    "above_five": 10,
+    "individual_above_five": 863,
+    "individual_negative": 100
+  },
+  "narrow": {
+    "units": 1113,
+    "sources": 13,
+    "gap": 9.636097170628663,
+    "interval": [
+      7.2268332111388025,
+      12.473629954078946
+    ],
+    "positive_sources": 13,
+    "above_five": 11,
+    "individual_above_five": 721,
+    "individual_negative": 5
+  },
+  "wide": {
+    "units": 399,
+    "sources": 13,
+    "gap": 3.604499847174379,
+    "interval": [
+      1.6739240532622697,
+      5.489096408198131
+    ],
+    "positive_sources": 12,
+    "above_five": 3,
+    "individual_above_five": 142,
+    "individual_negative": 95
+  }
+}

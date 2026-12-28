@@ -1,0 +1,406 @@
+{
+  "valid": true,
+  "errors": [],
+  "outcome_count": 86016,
+  "case_count": 3072,
+  "oracle_cases_reenumerated": 3072,
+  "status_counts": {
+    "completed": 86016
+  },
+  "scope": "Recomputes every recorded allocation/payment/feature/task metric and all exact finite reference values. Original model fits and preprocessing are a separate reconstruction check.",
+  "reconstruction": {
+    "valid": true,
+    "errors": [],
+    "game_count": 64,
+    "source_family_count": 16,
+    "model_fits": 7967,
+    "refit": true,
+    "games": [
+      {
+        "game_id": "breast_cancer--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "breast_cancer--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "breast_cancer--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "breast_cancer--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "wine--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.942890293094024e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "wine--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "wine--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.942890293094024e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "wine--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "iris--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 6.661338147750939e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "iris--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "iris--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 6.661338147750939e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "iris--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "digits--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.7755575615628914e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "digits--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "digits--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.1102230246251565e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "digits--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "diabetes--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 2.220446049250313e-16
+      },
+      {
+        "game_id": "diabetes--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 2.220446049250313e-16
+      },
+      {
+        "game_id": "diabetes--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.7755575615628914e-16,
+        "maximum_model_difference": 3.3306690738754696e-16
+      },
+      {
+        "game_id": "diabetes--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 3.3306690738754696e-16
+      },
+      {
+        "game_id": "openml-44-spambase--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 4.440892098500626e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-44-spambase--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-44-spambase--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 4.440892098500626e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-44-spambase--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 9.992007221626409e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-31-credit-g--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.6653345369377348e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-31-credit-g--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-31-credit-g--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.6653345369377348e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-31-credit-g--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1461-bank-marketing--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.6653345369377348e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1461-bank-marketing--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1461-bank-marketing--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.6653345369377348e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1461-bank-marketing--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-50-tic-tac-toe--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 8.326672684688674e-17,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-50-tic-tac-toe--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-50-tic-tac-toe--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 8.326672684688674e-17,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-50-tic-tac-toe--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-54-vehicle--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-54-vehicle--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-54-vehicle--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-54-vehicle--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-151-electricity--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.7755575615628914e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-151-electricity--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-151-electricity--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-151-electricity--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1590-adult--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.6653345369377348e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1590-adult--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1590-adult--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 1.6653345369377348e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1590-adult--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1479-hill-valley--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 5.88418203051333e-15,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1479-hill-valley--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 9.992007221626409e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1479-hill-valley--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.55351295663786e-15,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1479-hill-valley--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 8.881784197001252e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1480-ilpd--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1480-ilpd--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.220446049250313e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1480-ilpd--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-1480-ilpd--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-38-sick--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 6.106226635438361e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-38-sick--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-38-sick--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-38-sick--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 7.771561172376096e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-46-splice--iid--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 2.636779683484747e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-46-splice--iid--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.3306690738754696e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-46-splice--feature_cluster--w0.25",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 3.7470027081099033e-16,
+        "maximum_model_difference": 0.0
+      },
+      {
+        "game_id": "openml-46-splice--feature_cluster--w1.0",
+        "source_hash_verified": true,
+        "maximum_feature_difference": 4.440892098500626e-16,
+        "maximum_model_difference": 0.0
+      }
+    ],
+    "scope": "Original local public inputs, source checksums, train-only preprocessing, feature-only owner partitions, independently enumerated feature tables, and optional downstream refit. Same-operator reconstruction; no external adoption validation."
+  }
+}

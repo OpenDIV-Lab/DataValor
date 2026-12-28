@@ -1,0 +1,114 @@
+schema_version: "1.0"
+benchmark_id: datamechbench-v0.3
+title: DataMechBench
+research_object: Data-market rules for owner contribution attribution, budgeted data procurement, and two-sided data trading.
+evaluation_subject: A versioned executable mechanism implementation with declared inputs, outputs, source assumptions, and parameter budget.
+central_claim: >-
+  Data-market methods must be evaluated as complete mechanisms, and a result
+  is comparable only when the outcome fields, evaluator-held information, and
+  economic constraints required by the claim are observable.
+comparison_unit: >-
+  A method-setting pair producing a typed score or allocation-payment outcome,
+  evaluated under a declared evidence and constraint contract.
+cross_track_ranking: prohibited
+
+evaluation_dimensions:
+  - {dimension_id: decision_performance, description: "Track-native utility, welfare, or valuation accuracy."}
+  - {dimension_id: economic_constraints, description: "Budget, individual rationality, payment completeness, and balance."}
+  - {dimension_id: strategic_evidence, description: Finite-domain deviations and manipulation responses without theorem overclaiming.}
+  - {dimension_id: privacy_evidence, description: "Formal privacy budgets and retained decision utility for privacy-first mechanisms; finite-domain transcript disclosure remains a separate diagnostic."}
+  - {dimension_id: security_robustness, description: "Attack-model-specific robustness for mechanisms whose core contribution targets noisy utilities, replication, overvaluation, or unilateral manipulation."}
+  - {dimension_id: structural_response, description: "Response to replication, concentration, and market thickness."}
+  - {dimension_id: resource_use, description: "Track-native utility calls, oracle calls, reports, and clearing operations."}
+  - {dimension_id: provenance, description: "Paper or repository source, implementation fidelity, assumptions, and deviations."}
+
+tasks:
+  valuation:
+    task_id: data-contribution-valuation
+    decision_question: Which data owners contribute useful information to a fixed downstream task, and how stable is that attribution under data duplication or corruption?
+    comparison_scope: Owner-level valuation rules that return one finite score per owner.
+    case_types: [analytic, real_owner_data]
+    required_outcome_fields: [scores]
+    evaluator_evidence: [owner_deletion_effects, coalition_utility, noisy_coalition_utility, owner_partition, heldout_task_utility, reference_scores, evaluator_held_clean_reference_scores, corruption_labels, replication_pair]
+    representative_settings:
+      - {setting_id: V-CONTRIBUTION, case_types: [real_owner_data], primary_metric_ids: [utility_recovery, score_spearman], evaluator_evidence: [owner_deletion_effects, coalition_utility, owner_partition, heldout_task_utility, reference_scores], purpose: Relate assigned value to held-out utility lost when an owner is removed.}
+      - {setting_id: V-CORRUPTION, case_types: [real_owner_data], primary_metric_ids: [corruption_auroc, utility_recovery], evaluator_evidence: [owner_deletion_effects, coalition_utility, owner_partition, heldout_task_utility, corruption_labels], purpose: Detect controlled harmful or corrupted owner data.}
+      - {setting_id: V-UTILITY-NOISE, case_types: [analytic], primary_metric_ids: [noise_clean_rank_correlation], evaluator_evidence: [noisy_coalition_utility, evaluator_held_clean_reference_scores], purpose: Test robust data-valuation mechanisms against coalition-utility noise without using the noisy Shapley output as ground truth.}
+      - {setting_id: V-REPLICATION-ROBUSTNESS, case_types: [real_owner_data], primary_metric_ids: [utility_recovery], evaluator_evidence: [owner_deletion_effects, coalition_utility, owner_partition, heldout_task_utility, replication_pair], purpose: Measure reward and rank changes when an owner copies data without adding information.}
+    primary_metrics:
+      - {metric_id: utility_recovery, required_capabilities: [scores], required_evidence: [owner_deletion_effects], interpretation: "Spearman correlation between reported owner values and evaluator-held owner deletion effects; range [-1, 1], undefined for constant vectors. This legacy ID is not a fraction of recovered utility."}
+      - {metric_id: score_spearman, required_capabilities: [scores], required_evidence: [reference_scores], interpretation: Rank agreement with an exact or controlled reference attribution.}
+      - {metric_id: corruption_auroc, required_capabilities: [scores], required_evidence: [corruption_labels], interpretation: Ability to rank corrupted owners below clean owners.}
+      - {metric_id: noise_clean_rank_correlation, required_capabilities: [scores], required_evidence: [evaluator_held_clean_reference_scores], interpretation: Kendall rank agreement with clean values after the method observes noisy coalition utilities.}
+    guardrail_metrics:
+      - {metric_id: replication_reward_share_gain, required_capabilities: [scores], required_evidence: [replication_pair], interpretation: Extra reward share obtained from exact copying; lower is safer.}
+      - {metric_id: utility_calls, required_capabilities: [scores], required_evidence: [], interpretation: Native valuation-query cost rather than cross-track wall-clock rank.}
+    structural_axes:
+      - {axis_id: owner_replication, parameter: replication_factor, question: "Does copying information change rank, reward share, or downstream utility?"}
+      - {axis_id: corruption_severity, parameter: corruption_fraction, question: "Does separation persist as controlled corruption increases?"}
+    reference_method_ids: [shapley_exact, tmc_shapley, banzhaf_exact, knn_shapley, volume_shapley, robust_volume_shapley]
+    extended_method_ids: [shapley_exact, tmc_shapley, banzhaf_exact, knn_shapley, tnn_shapley, dp_tnn_shapley, dp_knn_shapley, volume_shapley, robust_volume_shapley, beta_shapley, data_oob, ame, shapley_stratified, gradient_cosine, least_core_exact, influence_function, tracin_cp]
+    scope_limits:
+      - Values are conditional on the fixed owner partition, model, utility, and data split.
+      - A score is not itself a market payment or a causal ownership claim.
+
+  procurement:
+    task_id: budget-feasible-data-procurement
+    decision_question: Which sellers should a buyer select and pay to maximize data utility under a hard procurement budget?
+    comparison_scope: Budgeted procurement mechanisms returning seller allocation and, when claimed, auditable payments.
+    case_types: [analytic, submodular, real_owner_data]
+    required_outcome_fields: [allocations]
+    evaluator_evidence: [reported_costs, true_costs, buyer_utility, budget, allocation_oracle, finite_report_grid]
+    representative_settings:
+      - {setting_id: P-SUBMODULAR, case_types: [submodular], primary_metric_ids: [oracle_ratio, realized_utility], evaluator_evidence: [reported_costs, true_costs, buyer_utility, budget, allocation_oracle, finite_report_grid], purpose: Compare mechanisms under controlled diminishing-return coverage utility.}
+      - {setting_id: P-ML-ACQUISITION, case_types: [real_owner_data], primary_metric_ids: [oracle_ratio, realized_utility], evaluator_evidence: [reported_costs, true_costs, buyer_utility, budget, allocation_oracle, finite_report_grid], purpose: Procure seller data using measured downstream task utility.}
+      - {setting_id: P-MARKET-CONCENTRATION, case_types: [analytic], primary_metric_ids: [oracle_ratio, realized_utility], evaluator_evidence: [reported_costs, true_costs, buyer_utility, budget, allocation_oracle, finite_report_grid], purpose: Stress the large-market assumption as one seller becomes dominant.}
+    primary_metrics:
+      - {metric_id: oracle_ratio, required_capabilities: [allocations], required_evidence: [buyer_utility, allocation_oracle], interpretation: Realized buyer utility relative to the budget-feasible allocation oracle.}
+      - {metric_id: realized_utility, required_capabilities: [allocations], required_evidence: [buyer_utility], interpretation: Track-native utility obtained from the selected seller set.}
+    guardrail_metrics:
+      - {metric_id: budget_violation, required_capabilities: [payments], required_evidence: [budget], interpretation: Amount by which total procurement payment exceeds the hard budget.}
+      - {metric_id: seller_ir_violation_count, required_capabilities: [payments], required_evidence: [true_costs], interpretation: Selected sellers paid below evaluator-held cost.}
+      - {metric_id: max_deviation_gain, required_capabilities: [strategic_reports], required_evidence: [finite_report_grid], interpretation: Largest profitable deviation found in the declared finite audit domain.}
+      - {metric_id: empirical_report_leakage_ratio_max, required_capabilities: [strategic_reports], required_evidence: [finite_report_grid], interpretation: Worst normalized report disclosure through the public transcript on the declared report grid; lower is more private.}
+      - {metric_id: adversarial_constraint_failure_rate, required_capabilities: [payments, strategic_reports], required_evidence: [true_costs, budget, finite_report_grid], interpretation: Share of unilateral finite-grid reports that induce a budget or seller-IR failure.}
+    structural_axes:
+      - {axis_id: seller_concentration, parameter: largest_singleton_share, question: "Does mechanism choice change as a single seller dominates attainable utility?"}
+      - {axis_id: budget_pressure, parameter: budget_fraction, question: "Which mechanisms preserve utility and constraints under a tighter budget?"}
+    reference_method_ids: [generalized_proportional_share, cgl_deterministic, cgl_randomized, jt_greedy_tm, jt_random_eom, jt_deterministic_eom]
+    extended_method_ids: [generalized_proportional_share, cgl_deterministic, cgl_randomized, jt_greedy_tm, jt_random_tm, jt_random_eom, jt_deterministic_eom, bfm_vm, triple_eagle_randomized, triple_eagle_deterministic, proportional_share, procurement_vcg, uniform_posted_offer, reverse_second_price]
+    scope_limits:
+      - Truthfulness and approximation claims retain their original valuation assumptions.
+      - Measured ML utility is an assumption-transfer stress case, not a new theorem domain.
+
+  trading:
+    task_id: two-sided-data-trading
+    decision_question: How much efficient gain from trade can a two-sided mechanism realize while preserving participant rationality and budget balance?
+    comparison_scope: Homogeneous single-unit double-auction mechanisms returning matched traders and, when claimed, transfers.
+    case_types: [double_auction]
+    required_outcome_fields: [allocations]
+    evaluator_evidence: [buyer_values, seller_costs, bids, asks, efficient_clearing, finite_report_grid]
+    representative_settings:
+      - {setting_id: T-DOUBLE, case_types: [double_auction], primary_metric_ids: [gain_from_trade_ratio, trade_count_loss], evaluator_evidence: [buyer_values, seller_costs, bids, asks, efficient_clearing, finite_report_grid], purpose: Compare clearing rules over market size and bid-ask overlap.}
+      - {setting_id: T-CORRELATED, case_types: [double_auction], primary_metric_ids: [gain_from_trade_ratio, trade_count_loss], evaluator_evidence: [buyer_values, seller_costs, bids, asks, efficient_clearing, finite_report_grid], purpose: Stress transfer beyond independent private-value generators.}
+      - {setting_id: T-MARKET-THICKNESS, case_types: [double_auction], primary_metric_ids: [gain_from_trade_ratio, trade_count_loss], evaluator_evidence: [buyer_values, seller_costs, bids, asks, efficient_clearing, finite_report_grid], purpose: Separate capacity loss from selection and pricing loss as efficient trade count grows.}
+    primary_metrics:
+      - {metric_id: gain_from_trade_ratio, required_capabilities: [allocations], required_evidence: [buyer_values, seller_costs, efficient_clearing], interpretation: Realized gain from trade divided by efficient gain from trade.}
+      - {metric_id: trade_count_loss, required_capabilities: [allocations], required_evidence: [efficient_clearing], interpretation: Efficient trades removed by the mechanism.}
+    guardrail_metrics:
+      - {metric_id: individual_rationality, required_capabilities: [allocations, payments], required_evidence: [buyer_values, seller_costs], interpretation: Whether every participating buyer and seller obtains nonnegative utility.}
+      - {metric_id: weak_budget_balance, required_capabilities: [payments], required_evidence: [], interpretation: Whether the mechanism avoids an external subsidy.}
+      - {metric_id: false_trade_count, required_capabilities: [allocations], required_evidence: [buyer_values, seller_costs], interpretation: Trades with negative evaluator-held surplus.}
+      - {metric_id: trading_max_deviation_gain, required_capabilities: [strategic_reports], required_evidence: [finite_report_grid], interpretation: Largest profitable deviation found in the declared finite audit domain.}
+      - {metric_id: empirical_report_leakage_ratio_max, required_capabilities: [strategic_reports], required_evidence: [finite_report_grid], interpretation: Worst normalized bid or ask disclosure through the public transcript on the declared report grid; lower is more private.}
+      - {metric_id: adversarial_constraint_failure_rate, required_capabilities: [payments, strategic_reports], required_evidence: [buyer_values, seller_costs, finite_report_grid], interpretation: Share of unilateral finite-grid reports that induce IR, weak-budget-balance, or false-trade failure.}
+      - {metric_id: adversarial_false_trade_rate, required_capabilities: [allocations, strategic_reports], required_evidence: [buyer_values, seller_costs, finite_report_grid], interpretation: Share of unilateral finite-grid reports that induce at least one negative-surplus trade under evaluator-held types.}
+    structural_axes:
+      - {axis_id: market_thickness, parameter: efficient_trade_count, question: "Does relative efficiency loss shrink as the market thickens?"}
+      - {axis_id: bid_ask_geometry, parameter: margin_and_asymmetry, question: "Is welfare loss caused by capacity reduction or trader selection and pricing?"}
+    reference_method_ids: [mcafee, trade_reduction, sbba, lottery_muda, vickrey_muda]
+    extended_method_ids: [mcafee, trade_reduction, sbba, lottery_muda, vickrey_muda, efficient_clearing, vcg_double_auction, pay_as_bid_double, seller_price_double, midpoint_double, buyer_price_double, random_sampling_double, bilateral_midpoint]
+    scope_limits:
+      - Current double-auction cases are homogeneous and single-unit rather than combinatorial licenses.
+      - Synthetic or calibrated types are not claimed to be observed private reservation values.
+

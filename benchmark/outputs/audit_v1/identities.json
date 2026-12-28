@@ -1,0 +1,74 @@
+{
+  "banzhaf_exact2": {
+    "total": 432,
+    "capped_gains": 10,
+    "cap_changed": 91,
+    "gains": 55,
+    "both": 45,
+    "sources": 12,
+    "max_raw_delta": 0.0,
+    "mean_net": 0.020833333333333332,
+    "test_mean": -1.5757135817381376,
+    "harm": 35
+  },
+  "banzhaf_exact3": {
+    "total": 432,
+    "capped_gains": 8,
+    "cap_changed": 93,
+    "gains": 112,
+    "both": 108,
+    "sources": 12,
+    "max_raw_delta": 0.0,
+    "mean_net": 0.18518518518518517,
+    "test_mean": 0.10602920599099441,
+    "harm": 46
+  },
+  "banzhaf_exact4": {
+    "total": 432,
+    "capped_gains": 15,
+    "cap_changed": 83,
+    "gains": 201,
+    "both": 188,
+    "sources": 12,
+    "max_raw_delta": 0.0,
+    "mean_net": 0.4305555555555556,
+    "test_mean": -0.43030731115667376,
+    "harm": 120
+  },
+  "shapley_exact2": {
+    "total": 432,
+    "capped_gains": 8,
+    "cap_changed": 83,
+    "gains": 51,
+    "both": 46,
+    "sources": 12,
+    "max_raw_delta": 0.06255835859943415,
+    "mean_net": 0.006944444444444444,
+    "test_mean": -1.4744507222235148,
+    "harm": 31
+  },
+  "shapley_exact3": {
+    "total": 432,
+    "capped_gains": 5,
+    "cap_changed": 61,
+    "gains": 102,
+    "both": 101,
+    "sources": 12,
+    "max_raw_delta": 0.06255835859943415,
+    "mean_net": 0.16898148148148148,
+    "test_mean": 0.007270138309914009,
+    "harm": 45
+  },
+  "shapley_exact4": {
+    "total": 432,
+    "capped_gains": 16,
+    "cap_changed": 55,
+    "gains": 202,
+    "both": 188,
+    "sources": 12,
+    "max_raw_delta": 0.06255835859943415,
+    "mean_net": 0.42592592592592593,
+    "test_mean": -0.5734453605602429,
+    "harm": 118
+  }
+}

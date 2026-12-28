@@ -1,0 +1,60 @@
+name: datamechbench-extended-evidence-v0.3
+output_dir: benchmark/outputs/extended_evidence
+seeds: [1701, 2903, 4703]
+strategic_audit: true
+
+settings:
+  valuation: [V-CONTRIBUTION, V-CORRUPTION, V-UTILITY-NOISE, V-REPLICATION-ROBUSTNESS]
+  procurement: [P-SUBMODULAR, P-ML-ACQUISITION, P-MARKET-CONCENTRATION]
+  trading: [T-DOUBLE, T-CORRELATED, T-MARKET-THICKNESS]
+
+methods:
+  valuation:
+    - shapley_exact
+    - tmc_shapley
+    - banzhaf_exact
+    - knn_shapley
+    - tnn_shapley
+    - id: dp_tnn_shapley
+      params: {epsilon: 3.0, delta: 0.00001, tau: -0.4, q: 1.0, q_test: 1.0}
+    - id: dp_knn_shapley
+      params: {epsilon: 3.0, delta: 0.00001, k: 5, q: 1.0, q_test: 1.0}
+    - volume_shapley
+    - robust_volume_shapley
+    - beta_shapley
+    - data_oob
+    - ame
+    - shapley_stratified
+    - gradient_cosine
+    - least_core_exact
+    - influence_function
+    - tracin_cp
+  procurement:
+    - generalized_proportional_share
+    - cgl_deterministic
+    - cgl_randomized
+    - jt_greedy_tm
+    - jt_random_tm
+    - jt_random_eom
+    - jt_deterministic_eom
+    - bfm_vm
+    - triple_eagle_randomized
+    - triple_eagle_deterministic
+    - proportional_share
+    - procurement_vcg
+    - uniform_posted_offer
+    - reverse_second_price
+  trading:
+    - mcafee
+    - trade_reduction
+    - sbba
+    - lottery_muda
+    - vickrey_muda
+    - efficient_clearing
+    - vcg_double_auction
+    - pay_as_bid_double
+    - seller_price_double
+    - midpoint_double
+    - buyer_price_double
+    - random_sampling_double
+    - bilateral_midpoint

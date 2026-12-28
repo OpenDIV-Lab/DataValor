@@ -1,0 +1,7 @@
+{
+  "frozen_at_utc": "2026-12-23T16:56:17.598369+00:00",
+  "protocol_path": "benchmark/configs/feature_contract_market.yaml",
+  "protocol_sha256": "91c312984ab03d4e667080bdd06a94319d7c5b8118d0321f71ee5c34d7991a4b",
+  "scope": "Local exploratory protocol freeze, not external preregistration; existing dataset families reused intentionally, not a fresh confirmatory cohort.",
+  "source_price_profiles_sha256": "599f0a64ceb01393142c2f31d005e01ea90bdd43cf3acd7175d3e54ecb80c611"
+}

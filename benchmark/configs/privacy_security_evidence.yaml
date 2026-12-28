@@ -1,0 +1,87 @@
+name: datamechbench-privacy-security-evidence-v0.5
+output_dir: benchmark/outputs/privacy_security_evidence
+seeds: [1701, 2903, 4703]
+strategic_audit: true
+
+cases:
+  valuation:
+    - VCONT-breast_cancer
+    - VCONT-wine
+    - VCONT-digits
+    - VNOISE-iid-s060-r0
+    - VNOISE-iid-s060-r1
+    - VNOISE-iid-s060-r2
+    - VNOISE-iid-s060-r3
+    - VNOISE-iid-s060-r4
+    - VNOISE-iid-s100-r0
+    - VNOISE-iid-s100-r1
+    - VNOISE-iid-s100-r2
+    - VNOISE-iid-s100-r3
+    - VNOISE-iid-s100-r4
+    - VNOISE-iid-s200-r0
+    - VNOISE-iid-s200-r1
+    - VNOISE-iid-s200-r2
+    - VNOISE-iid-s200-r3
+    - VNOISE-iid-s200-r4
+    - VREP-breast_cancer-c1
+    - VREP-breast_cancer-c4
+    - VREP-wine-c1
+    - VREP-wine-c4
+    - VREP-digits-c1
+    - VREP-digits-c4
+    - VDEL-balanced-r0
+    - VDEL-balanced-r1
+    - VDEL-high_value_fragile-r0
+    - VDEL-high_value_fragile-r1
+    - VDEL-low_value_fragile-r0
+    - VDEL-low_value_fragile-r1
+  procurement:
+    - PPRIV-negative-fixed_budget-r0
+    - PPRIV-negative-fixed_budget-r1
+    - PPRIV-negative-fixed_accuracy-r0
+    - PPRIV-negative-fixed_accuracy-r1
+    - PPRIV-independent-fixed_budget-r0
+    - PPRIV-independent-fixed_budget-r1
+    - PPRIV-independent-fixed_accuracy-r0
+    - PPRIV-independent-fixed_accuracy-r1
+    - PPRIV-positive-fixed_budget-r0
+    - PPRIV-positive-fixed_budget-r1
+    - PPRIV-positive-fixed_accuracy-r0
+    - PPRIV-positive-fixed_accuracy-r1
+  trading: []
+
+methods:
+  valuation:
+    - shapley_exact
+    - banzhaf_exact
+    - beta_shapley
+    - knn_shapley
+    - tnn_shapley
+    - id: dp_tnn_shapley
+      params: {epsilon: 3.0, delta: 0.00001, tau: -0.4, q: 1.0, q_test: 1.0}
+    - id: dp_knn_shapley
+      params: {epsilon: 3.0, delta: 0.00001, k: 5, q: 1.0, q_test: 1.0}
+    - volume_shapley
+    - robust_volume_shapley
+    - id: layered_dp_shapley
+      params: {epsilon: 2.0, delta: 0.0, sensitivity: 0.1}
+    - id: weighted_banzhaf
+      params: {inclusion_probability: 0.35}
+    - derdava_shapley
+    - derdava_banzhaf
+    - derdava_beta
+    - id: risk_derdava_shapley
+      params: {risk_alpha: 0.25}
+    - id: risk_derdava_banzhaf
+      params: {risk_alpha: 0.25}
+    - id: risk_derdava_beta
+      params: {risk_alpha: 0.25}
+  procurement:
+    - fairquery_fixed_budget
+    - min_cost_privacy_auction
+    - single_minded_query
+    - privacy_take_it_or_leave_it
+    - correlated_cost_privacy_auction
+    - recommender_privacy_auction
+    - accuracy_for_sale
+  trading: []

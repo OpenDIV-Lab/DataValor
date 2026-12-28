@@ -1,0 +1,64 @@
+schema_version: '1.0'
+study_id: larger_v1
+status: exploratory_larger_sample_followup_fixed_before_selection
+dataset_families:
+- openml-44-spambase
+- openml-1590-adult
+- openml-1461-bank-marketing
+split_seeds:
+- 3107
+- 4519
+- 6823
+maximum_rows: 960
+owner_count: 8
+owner_partitions:
+- iid
+- feature_cluster
+representation: onehot
+task_representation: onehot
+pca_dimensions: 16
+design_point_cap: 96
+design_bandwidth_scales:
+- 0.25
+- 1.0
+models:
+- logistic
+- forest
+logistic_max_iter: 2000
+forest_trees: 32
+forest_max_depth: 6
+budget_ratios:
+- 0.15
+- 0.35
+- 0.65
+price_assignments:
+- permuted
+- quantity_rank
+permutation_seed: 92401
+price_profile_source: benchmark/outputs/direct_market_decisions_v1/price_profiles.json
+tie_tolerance: 1.0e-12
+bootstrap_seed: 74519
+bootstrap_repetitions: 10000
+expected_family_split_jobs: 9
+expected_model_banks: 36
+expected_feature_model_games: 72
+expected_cost_cases: 3456
+split_contract: Stratified train/selection-validation/test proportions 60/20/20. Category
+  vocabulary, imputation, scaling, PCA and owner clusters use training features. Unlabeled
+  validation features define design coverage. Subset models use purchased training
+  labels.
+selection_contract: Every affordable subset is evaluated on selection-validation labels.
+  Primary masks are the lowest-index feature optimum and lowest-index validation optimum.
+  A separate feature tie chooses the validation-best feature-optimal subset before
+  test evaluation. No test accuracy enters these selections. All plans and model metadata
+  are sealed globally before the evaluation phase accesses test labels and computes
+  test utilities.
+estimands: Signed independent-test gap = test accuracy of validation-selected subset
+  minus test accuracy of feature-selected subset. Retrospective gap uses the test-best
+  affordable subset. Their difference is hindsight selection uplift, an accounting
+  contrast rather than a pure causal estimate of statistical noise. All signs retained.
+inference: Equal source families, platforms within family and price modes within platform.
+  Split/model/partition/cost settings are nested. Report per-source split ranges,
+  source-level paired bootstrap intervals and leave-one-source-out means separately
+  for each predictor/partition. Descriptive exploratory estimates on the declared
+  panel.

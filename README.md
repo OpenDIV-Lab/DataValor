@@ -65,20 +65,17 @@ DataValor 将数据价值链拆为若干语义不同的研究对象，并在代�
 
 `RunContext`、`TaskContext`、`CostContext` 与 `RightsBundle` 分别记录估值、报价、支付和有限轮仿真的条件，使各类结果能够按其假设解释和复现。
 
-## Benchmark 分支
+## DataMechBench
 
-数据估值与定价机制的系统评测框架 DataMechBench 已从 `main` 分离，完整代码保存在仓库的 [`benchmark` 分支](https://github.com/OpenDIV-Lab/DataValor/tree/benchmark/benchmark)。该分支包含 benchmark 的 setting、机制适配器、指标、runner、来源证据、测试和文档。
+[benchmark/](benchmark/README.md) 提供数据估值、采购和交易机制的评测代码、派生结果及[运行说明](benchmark/docs/replay_r32.md)。在仓库根目录运行以下示例即可核对一笔模拟采购的卖家收款和客户损益。
 
 ```bash
-git clone --branch benchmark https://github.com/OpenDIV-Lab/DataValor.git
-cd DataValor/benchmark
+python -ISB benchmark/scripts/check_opening.py benchmark/outputs
 ```
-
-`main` 分支承载 DataValor Python library；`src/datavalor/toolkit/benchmark` 提供通用数据源、扰动、实验矩阵和结果接口。DataMechBench 的榜单与完整评测流程位于 `benchmark` 分支。
 
 ## 分层架构
 
-DataValor 使用版本化 artifact 连接数据治理、证据构建、估值、报价、机制结果与真实使用反馈。实线表示主库内部的数据、控制或经济信号，虚线表示反馈回路或 optional adapter 接入；DataMechBench 作为独立分支只消费主库公共 API。
+DataValor 使用版本化 artifact 连接数据治理、证据构建、估值、报价、机制结果与真实使用反馈。实线表示主库内部的数据、控制或经济信号，虚线表示反馈回路或 optional adapter 接入。DataMechBench 通过主库的公共 API 调用机制。
 
 <p align="center">
   <img src="docs/assets/datavalor-architecture.svg" width="100%" alt="DataValor 分层架构：从数据与研究上下文，经治理、画像、评估、估值、定价和市场机制，到受治理查询、市场结果及反馈校准，并由 Core 和 Toolkit 提供横切能力。">
@@ -136,6 +133,7 @@ DataValor 的优势在于把这些分散在专项项目中的能力纳入同一�
 
 ```text
 DataValor/
+├── benchmark/                 # DataMechBench 评测框架和实验复现
 ├── src/datavalor/
 │   ├── core/                  # 数据产品、运行上下文、artifact、registry、pipeline
 │   ├── data_gov/              # 来源、权利、血缘、安全与治理判断
@@ -398,7 +396,7 @@ VALUATORS.register(MyValuator().spec, MyValuator)
 - [高级估值方法](docs/research/stage3_advanced_valuation.md)
 - [数据定价与机制设计](docs/research/stage4_pricing_mechanisms.md)
 - [外部项目与实现来源](docs/research/reference_projects.yaml)
-- [DataMechBench 独立分支](https://github.com/OpenDIV-Lab/DataValor/tree/benchmark/benchmark)
+- [DataMechBench 评测框架](benchmark/README.md)
 
 ## 开发约定
 

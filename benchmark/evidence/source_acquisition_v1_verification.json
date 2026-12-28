@@ -1,0 +1,8 @@
+{
+  "errors": [],
+  "model_predictions_replayed": 336,
+  "outcome_count": 336,
+  "scope": "Saved train/design/test features, posted payments, optional policy replay and fresh evaluator fits; runtime is not replayed.",
+  "selection_replayed": true,
+  "valid": true
+}

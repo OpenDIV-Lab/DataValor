@@ -1,0 +1,187 @@
+{
+  "plan": "e3b74505c2e0f496a8e14765b74581cf949431ee1e5427b01f4de9086b381d20",
+  "included": {
+    "52": {
+      "file": "ionosphere.data",
+      "sha256": "4d218ece62756c99659011a13052d06464f13cb2b3d0410ce2aef16de1403860",
+      "url": "https://archive.ics.uci.edu/static/public/52/ionosphere.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "151": {
+      "file": "sonar.all-data",
+      "sha256": "088b0b6813fb5ab84736bc2a1e3d6bb886e317520d2f2c04152e2ed65af7a18d",
+      "url": "https://archive.ics.uci.edu/static/public/151/connectionist+bench+sonar+mines+vs+rocks.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "42": {
+      "file": "glass.data",
+      "sha256": "499c07a17115bf63100bb19cc1fdefad7f464bf5dc2b168930fa2071fd6b6e65",
+      "url": "https://archive.ics.uci.edu/static/public/42/glass+identification.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": true,
+      "label": -1
+    },
+    "236": {
+      "file": "seeds_dataset.txt",
+      "sha256": "5033bd71b24592fa70d9b3cc5be02332dc6d03d0b27e6655e6d553f39afab323",
+      "url": "https://archive.ics.uci.edu/static/public/236/seeds.zip",
+      "sep": "\\s+",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "267": {
+      "file": "data_banknote_authentication.txt",
+      "sha256": "1e2acd9a2085fadf3d8145c12d3d22af853320d52294a6590c2eaf75fdc05227",
+      "url": "https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "148": {
+      "file": "shuttle.trn.Z",
+      "sha256": "a03e1f23755093eff5b8d9656f944ae3240a376065cf4360d090f5fe0aff9bef",
+      "url": "https://archive.ics.uci.edu/static/public/148/statlog+shuttle.zip",
+      "sep": "\\s+",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "110": {
+      "file": "yeast.data",
+      "sha256": "8fe9a4490edfa67532f1dee7ec11f1804437ad43f9f8b7536e32d5be8bce0bb5",
+      "url": "https://archive.ics.uci.edu/static/public/110/yeast.zip",
+      "sep": "\\s+",
+      "skip": 0,
+      "id": true,
+      "label": -1
+    },
+    "146": {
+      "file": "sat.trn",
+      "sha256": "7c54e0e11c872a1b0b647da370d596dcb06746159cce4121d92ccd70b7d7ce3c",
+      "url": "https://archive.ics.uci.edu/static/public/146/statlog+landsat+satellite.zip",
+      "sep": "\\s+",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "147": {
+      "file": "segment.dat",
+      "sha256": "41bc174b5a27df2c8644b634cfe52a41d89745432a5a44c9a35848455ce874d7",
+      "url": "https://archive.ics.uci.edu/static/public/147/statlog+image+segmentation.zip",
+      "sep": "\\s+",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "78": {
+      "file": "page-blocks.data.Z",
+      "sha256": "b766faf029e05afd8c3969376fbdd01e377c7580eb88262772aa9c9e02fe28bf",
+      "url": "https://archive.ics.uci.edu/static/public/78/page+blocks+classification.zip",
+      "sep": "\\s+",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "73": {
+      "file": "agaricus-lepiota.data",
+      "sha256": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+      "url": "https://archive.ics.uci.edu/static/public/73/mushroom.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": 0
+    },
+    "30": {
+      "file": "cmc.data",
+      "sha256": "ca2e59780133ce0040cbe3939243ee71419fd2d1c72ae1edb5c90c0977d55785",
+      "url": "https://archive.ics.uci.edu/static/public/30/contraceptive+method+choice.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "19": {
+      "file": "car.data",
+      "sha256": "1559d51dcf327f4f8c71b711ceed7fd95a382fc8d8e1998667f4f23b82860403",
+      "url": "https://archive.ics.uci.edu/static/public/19/car+evaluation.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "26": {
+      "file": "connect-4.data.Z",
+      "sha256": "81cc51ce1556f1f927bf0d6f3f16f61e277bb8647c5a49426d272b792a30a205",
+      "url": "https://archive.ics.uci.edu/static/public/26/connect+4.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "101": {
+      "file": "tic-tac-toe.data",
+      "sha256": "c615fcd01bc23ab99daa36bbc30d897d53f7d3e151257880cada888c5451a586",
+      "url": "https://archive.ics.uci.edu/static/public/101/tic+tac+toe+endgame.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "43": {
+      "file": "haberman.data",
+      "sha256": "1001bac29022350e279b064003c426c8ed60f4d76ab4916fb05baf886c8e3ac7",
+      "url": "https://archive.ics.uci.edu/static/public/43/haberman+s+survival.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": -1
+    },
+    "59": {
+      "file": "letter-recognition.data",
+      "sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+      "url": "https://archive.ics.uci.edu/static/public/59/letter+recognition.zip",
+      "sep": ",",
+      "skip": 0,
+      "id": false,
+      "label": 0
+    },
+    "186": {
+      "file": "winequality-red.csv",
+      "sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4",
+      "url": "https://archive.ics.uci.edu/static/public/186/wine+quality.zip",
+      "sep": ";",
+      "skip": 1,
+      "id": false,
+      "label": -1
+    }
+  },
+  "excluded": {
+    "80": "related to prior classification family",
+    "109": "related to prior classification family",
+    "149": "related to prior classification family",
+    "53": "related to prior classification family",
+    "15": "related to prior classification family",
+    "94": "related to prior classification family",
+    "115": "unavailable at listed URL",
+    "112": "below size threshold or unavailable",
+    "37": "unavailable at listed URL",
+    "50": "same segmentation family as 147",
+    "54": "download incomplete",
+    "79": "unavailable at listed URL",
+    "58": "unavailable at listed URL",
+    "69": "unavailable at listed URL",
+    "90": "unavailable at listed URL",
+    "56": "fewer than 120 rows",
+    "16": "related to prior classification family"
+  },
+  "notes": "Wine Quality predicts sensory rating for Portuguese wine. Earlier Wine identifies Italian cultivars. Distinct cohorts and labels. No raw archives distributed."
+}

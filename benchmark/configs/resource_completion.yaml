@@ -1,0 +1,28 @@
+schema_version: '1.0'
+study_id: public-resource-completion-v1
+scale:
+  datasets: [openml-44-spambase, openml-31-credit-g, openml-1461-bank-marketing]
+  row_caps: [1000, 4000]
+  bank_extra_row_cap: 16000
+  owner_counts: [8, 32, 128]
+  split_seed: 107
+  budget_ratios: [0.1, 0.4]
+  seeds: [1701, 2903, 4703]
+  query_cap: 1024
+  milp_seconds: 5
+  exact_method_owner_limit: 8
+  exact_only_methods: [cgl_deterministic, jt_random_eom, jt_deterministic_eom, procurement_vcg]
+  objective: Validation examples correctly classified by at least one acquired owner model, normalized by validation size.
+  scope: Monotone submodular diagnostic learned from real data; oracle-assisted coverage is not deployed ensemble accuracy.
+daved:
+  datasets: [diabetes, openml-44-spambase, openml-31-credit-g, openml-1461-bank-marketing]
+  split_seeds: [109, 127, 149]
+  maximum_rows: 400
+  projection_dimension: 10
+  iterations: [25, 100]
+  budget_ratios: [0.1, 0.3]
+  methods: [daved_author, daved_refreshed_loss, apricot_facility, a_optimal_greedy, leverage_per_cost, uniform_random, cheapest_first]
+  selection_information: Seller features, public posted costs, and unlabeled buyer design features; seller and buyer labels are withheld from selection.
+  payment_semantics: Pay posted asks for selected records; no truthfulness claim.
+  scope: Source-backed acquisition-policy comparison; fixed-budget rounding of DAVED weights is a declared benchmark variant.
+evidence_class: exploratory_fresh_resource_extension

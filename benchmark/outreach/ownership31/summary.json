@@ -1,0 +1,1942 @@
+{
+  "480-cyclic-banzhaf": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 29.0,
+      "loss": 60.0,
+      "both": 14.0,
+      "change": -0.061342593,
+      "drop": 9.0,
+      "triple": 2.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": -0.083333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 5.0,
+        "both": 0.0,
+        "change": -0.1875,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.0625,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 5.0,
+        "both": 0.0,
+        "change": -0.1875,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 6.0,
+        "both": 1.0,
+        "change": -0.208333333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.125,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 3.0,
+        "both": 0.0,
+        "change": -0.083333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 8.0,
+        "both": 0.0,
+        "change": -0.270833333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 1.0,
+        "both": 0.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 5.0,
+        "both": 0.0,
+        "change": -0.1875,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 2.0,
+        "change": 0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 3.0,
+        "both": 0.0,
+        "change": -0.083333333,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 0.0,
+        "both": 2.0,
+        "change": 0.083333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 3.0,
+        "both": 0.0,
+        "change": -0.125,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 7.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.208333333,
+        "drop": 2.0,
+        "triple": 1.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 8.0,
+        "both": 1.0,
+        "change": -0.291666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 1.0,
+        "both": 0.0,
+        "change": 0.0,
+        "drop": 0.0,
+        "triple": 0.0
+      }
+    }
+  },
+  "480-cyclic-shapley": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 52.0,
+      "loss": 49.0,
+      "both": 25.0,
+      "change": 0.006944444,
+      "drop": 24.0,
+      "triple": 5.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 0.0,
+        "both": 3.0,
+        "change": 0.166666667,
+        "drop": 3.0,
+        "triple": 1.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.083333333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 6.0,
+        "both": 1.0,
+        "change": -0.166666667,
+        "drop": 2.0,
+        "triple": 2.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.125,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 1.0,
+        "both": 0.0,
+        "change": 0.0,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 7.0,
+        "both": 0.0,
+        "change": -0.291666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 0.0,
+        "both": 0.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 4.0,
+        "both": 2.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.125,
+        "drop": 3.0,
+        "triple": 1.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.166666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.083333333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 0.0,
+        "both": 2.0,
+        "change": 0.208333333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 8.0,
+        "both": 1.0,
+        "change": -0.291666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.208333333,
+        "drop": 3.0,
+        "triple": 0.0
+      }
+    }
+  },
+  "480-random_unequal-banzhaf": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 39.0,
+      "loss": 33.0,
+      "both": 21.0,
+      "change": 0.015046296,
+      "drop": 23.0,
+      "triple": 4.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 0.0,
+        "both": 0.0,
+        "change": 0.0,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 3.0,
+        "both": 0.5,
+        "change": -0.104166667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 4.0,
+        "both": 0.0,
+        "change": -0.125,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.104166667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 3.0,
+        "both": 0.0,
+        "change": -0.125,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.083333333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 0.0,
+        "both": 3.0,
+        "change": 0.166666667,
+        "drop": 4.0,
+        "triple": 0.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 3.0,
+        "both": 0.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 8.0,
+        "loss": 0.0,
+        "both": 2.5,
+        "change": 0.3125,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.166666667,
+        "drop": 5.0,
+        "triple": 3.0
+      }
+    }
+  },
+  "480-random_unequal-shapley": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 45.0,
+      "loss": 40.0,
+      "both": 28.0,
+      "change": 0.011574074,
+      "drop": 21.0,
+      "triple": 5.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.0,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 2.0,
+        "both": 0.0,
+        "change": -0.083333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 0.0,
+        "both": 3.0,
+        "change": 0.125,
+        "drop": 3.0,
+        "triple": 1.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": 0.0,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": 0.083333333,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.083333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 5.0,
+        "both": 0.0,
+        "change": -0.208333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 1.0,
+        "both": 0.0,
+        "change": -0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": -0.083333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 7.0,
+        "loss": 1.0,
+        "both": 3.0,
+        "change": 0.25,
+        "drop": 4.0,
+        "triple": 1.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 2.0,
+        "triple": 1.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 1.0,
+        "both": 3.0,
+        "change": 0.083333333,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.125,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 4.0,
+        "both": 2.0,
+        "change": -0.083333333,
+        "drop": 2.0,
+        "triple": 1.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.0,
+        "drop": 0.0,
+        "triple": 0.0
+      }
+    }
+  },
+  "480-sorted_equal-banzhaf": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 38.0,
+      "loss": 72.0,
+      "both": 24.0,
+      "change": -0.077546296,
+      "drop": 29.0,
+      "triple": 6.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 3.0,
+        "both": 4.0,
+        "change": 0.041666667,
+        "drop": 4.0,
+        "triple": 2.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 3.0,
+        "both": 2.0,
+        "change": 0.083333333,
+        "drop": 4.0,
+        "triple": 2.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 7.0,
+        "both": 0.0,
+        "change": -0.291666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 5.0,
+        "both": 2.0,
+        "change": -0.125,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 4.0,
+        "both": 2.0,
+        "change": 0.0625,
+        "drop": 3.0,
+        "triple": 1.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 6.0,
+        "both": 2.0,
+        "change": -0.166666667,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 8.0,
+        "both": 1.0,
+        "change": -0.291666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 4.0,
+        "both": 3.0,
+        "change": 0.0,
+        "drop": 2.0,
+        "triple": 1.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 6.0,
+        "both": 1.0,
+        "change": -0.208333333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 0.0,
+        "both": 0.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 5.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 0.0,
+        "both": 0.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.125,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 0.0,
+        "both": 2.0,
+        "change": 0.125,
+        "drop": 3.0,
+        "triple": 0.0
+      }
+    }
+  },
+  "480-sorted_equal-shapley": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 51.0,
+      "loss": 62.0,
+      "both": 28.0,
+      "change": -0.025462963,
+      "drop": 31.0,
+      "triple": 8.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.041666667,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 8.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.208333333,
+        "drop": 7.0,
+        "triple": 2.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 5.0,
+        "both": 2.0,
+        "change": -0.125,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.041666667,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 5.0,
+        "both": 0.0,
+        "change": -0.166666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 5.0,
+        "both": 1.0,
+        "change": -0.166666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 3.0,
+        "both": 5.0,
+        "change": 0.125,
+        "drop": 3.0,
+        "triple": 2.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 8.0,
+        "both": 1.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": 0.125,
+        "drop": 5.0,
+        "triple": 1.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.125,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.208333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 7.0,
+        "loss": 0.0,
+        "both": 3.0,
+        "change": 0.291666667,
+        "drop": 4.0,
+        "triple": 3.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": 0.041666667,
+        "drop": 3.0,
+        "triple": 0.0
+      }
+    }
+  },
+  "480-sorted_unequal-banzhaf": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 50.0,
+      "loss": 52.0,
+      "both": 37.0,
+      "change": -0.001157407,
+      "drop": 34.0,
+      "triple": 11.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 5.0,
+        "both": 1.0,
+        "change": -0.166666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.020833333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 1.0,
+        "both": 6.0,
+        "change": 0.208333333,
+        "drop": 6.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 7.0,
+        "both": 1.0,
+        "change": -0.166666667,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 1.0,
+        "both": 3.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 1.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.041666667,
+        "drop": 2.0,
+        "triple": 2.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 6.0,
+        "both": 1.0,
+        "change": -0.166666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 4.0,
+        "both": 4.0,
+        "change": 0.0,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 0.0,
+        "both": 4.0,
+        "change": 0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 2.0,
+        "both": 6.0,
+        "change": 0.166666667,
+        "drop": 6.0,
+        "triple": 2.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 0.0,
+        "both": 3.0,
+        "change": 0.125,
+        "drop": 3.0,
+        "triple": 1.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 2.0,
+        "both": 0.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 5.0,
+        "both": 0.0,
+        "change": -0.166666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": 0.166666667,
+        "drop": 3.0,
+        "triple": 2.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.125,
+        "drop": 2.0,
+        "triple": 2.0
+      }
+    }
+  },
+  "480-sorted_unequal-shapley": {
+    "summary": {
+      "n": 432.0,
+      "larger": 0.0,
+      "gain": 50.0,
+      "loss": 34.0,
+      "both": 34.0,
+      "change": 0.037037037,
+      "drop": 28.0,
+      "triple": 7.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.041666667,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": 0.0,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 3.0,
+        "both": 4.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 2.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 0.0,
+        "both": 2.0,
+        "change": 0.166666667,
+        "drop": 4.0,
+        "triple": 3.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 4.0,
+        "loss": 3.0,
+        "both": 4.0,
+        "change": 0.041666667,
+        "drop": 4.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 5.0,
+        "loss": 0.0,
+        "both": 3.0,
+        "change": 0.208333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 3.0,
+        "change": 0.0,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 1.0,
+        "both": 2.0,
+        "change": 0.083333333,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 0.0,
+        "both": 0.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 4.0,
+        "both": 0.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 1.0,
+        "both": 3.0,
+        "change": 0.208333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 0.0,
+        "loss": 7.0,
+        "both": 0.0,
+        "change": -0.291666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.125,
+        "drop": 1.0,
+        "triple": 1.0
+      }
+    }
+  },
+  "960-sorted_unequal-banzhaf": {
+    "summary": {
+      "n": 432.0,
+      "larger": 312.0,
+      "gain": 45.0,
+      "loss": 45.0,
+      "both": 33.333333333,
+      "change": 0.001929012,
+      "drop": 33.0,
+      "triple": 10.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 5.0,
+        "both": 1.0,
+        "change": -0.166666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.020833333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 1.0,
+        "both": 6.0,
+        "change": 0.208333333,
+        "drop": 6.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 2.0,
+        "loss": 5.0,
+        "both": 1.333333333,
+        "change": -0.131944444,
+        "drop": 2.0,
+        "triple": 1.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 3.0,
+        "loss": 1.0,
+        "both": 3.0,
+        "change": 0.083333333,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.0,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.041666667,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 4.0,
+        "loss": 5.0,
+        "both": 4.0,
+        "change": 0.0,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 2.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.0625,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 5.0,
+        "loss": 3.0,
+        "both": 5.0,
+        "change": 0.083333333,
+        "drop": 5.0,
+        "triple": 4.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 2.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.083333333,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 4.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.125,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 1.0,
+        "both": 1.0,
+        "change": 0.0,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": 0.166666667,
+        "drop": 3.0,
+        "triple": 2.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 0.0,
+        "loss": 7.0,
+        "both": 0.0,
+        "change": -0.291666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 3.0,
+        "both": 0.0,
+        "change": -0.083333333,
+        "drop": 1.0,
+        "triple": 1.0
+      }
+    }
+  },
+  "960-sorted_unequal-shapley": {
+    "summary": {
+      "n": 432.0,
+      "larger": 312.0,
+      "gain": 50.0,
+      "loss": 42.0,
+      "both": 36.0,
+      "change": 0.018518519,
+      "drop": 27.0,
+      "triple": 5.0
+    },
+    "tasks": {
+      "52": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.041666667,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "151": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 1.0,
+        "loss": 0.0,
+        "both": 1.0,
+        "change": 0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "42": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 2.0,
+        "loss": 2.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "236": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 3.0,
+        "loss": 2.0,
+        "both": 3.0,
+        "change": 0.041666667,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "267": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 3.0,
+        "both": 1.0,
+        "change": -0.083333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "148": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "110": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 4.0,
+        "both": 1.0,
+        "change": -0.125,
+        "drop": 1.0,
+        "triple": 0.0
+      },
+      "146": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 2.0,
+        "change": 0.0,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "147": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 3.0,
+        "loss": 3.0,
+        "both": 3.0,
+        "change": 0.0,
+        "drop": 3.0,
+        "triple": 0.0
+      },
+      "78": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 3.0,
+        "loss": 0.0,
+        "both": 2.0,
+        "change": 0.125,
+        "drop": 2.0,
+        "triple": 0.0
+      },
+      "73": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 2.0,
+        "loss": 4.0,
+        "both": 2.0,
+        "change": -0.083333333,
+        "drop": 2.0,
+        "triple": 2.0
+      },
+      "30": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 5.0,
+        "loss": 0.0,
+        "both": 2.0,
+        "change": 0.208333333,
+        "drop": 4.0,
+        "triple": 2.0
+      },
+      "19": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "26": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 5.0,
+        "loss": 4.0,
+        "both": 3.0,
+        "change": 0.041666667,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "101": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 1.0,
+        "loss": 2.0,
+        "both": 1.0,
+        "change": -0.041666667,
+        "drop": 1.0,
+        "triple": 1.0
+      },
+      "43": {
+        "n": 24.0,
+        "larger": 0.0,
+        "gain": 6.0,
+        "loss": 1.0,
+        "both": 3.0,
+        "change": 0.208333333,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "59": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 0.0,
+        "loss": 6.0,
+        "both": 0.0,
+        "change": -0.25,
+        "drop": 0.0,
+        "triple": 0.0
+      },
+      "186": {
+        "n": 24.0,
+        "larger": 24.0,
+        "gain": 7.0,
+        "loss": 1.0,
+        "both": 4.0,
+        "change": 0.25,
+        "drop": 3.0,
+        "triple": 0.0
+      }
+    }
+  }
+}

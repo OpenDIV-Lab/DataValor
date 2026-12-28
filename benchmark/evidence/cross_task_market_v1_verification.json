@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "errors": [],
+  "base_run_count": 15456,
+  "task_game_count": 56,
+  "cost_summary_values_replayed": 252,
+  "query_cap_failed_runs": {
+    "16": 437,
+    "64": 432,
+    "256": 212
+  },
+  "license_outcomes_replayed": 5376,
+  "scope": "Frozen-outcome replay; model refits and execution-dependent timings are not rerun."
+}

@@ -1,0 +1,757 @@
+{
+  "cohort": "heldout",
+  "evidence_scope": "real_trained_game",
+  "manifest_kind": "confirmatory_evidence",
+  "protocol": {
+    "path": "benchmark/evidence/heldout_protocol_v6.json",
+    "protocol_hash": "063d66467f9e26450bbc38ec55e9ce0e680286ad8b40e06074c7b49d79d1b58f",
+    "sha256": "15a9196bd594f63d9367021938a08d2976c2d1dce1fd3d3f5c29098706bb4272"
+  },
+  "release_id": "datamechbench-heldout-v1",
+  "replication_wave": "v1",
+  "results": {
+    "path": "benchmark/outputs/heldout_confirmatory/raw_results.jsonl",
+    "sha256": "370d54f46dd5c736be7ad332e9c965ca3f1578970e35d144289393a97f036f76"
+  },
+  "schema_version": "1.0",
+  "tracks": {
+    "procurement": {
+      "blocks": [
+        {
+          "block_id": "PHO-chile-may",
+          "case_ids": [
+            "PHO-chile-may-b30",
+            "PHO-chile-may-b50"
+          ],
+          "economic_observable": {
+            "benchmark_role": "seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "positive public-procurement award amount",
+            "semantic": "proxy"
+          },
+          "license_id": "CC0-1.0",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/chilecompra-2024-05-17-costs.json",
+            "sha256": "2e3d96076a0e4b8bc64f63fdcbd199eaa8370c997e94a7bcf274e96f868ece7a"
+          },
+          "realism": {
+            "data": {
+              "evidence": "ChileCompra amounts and OpenML prediction rows are observed open data.",
+              "limitation": "The two sources come from different institutions and are joined only for calibration."
+            },
+            "institutional": {
+              "evidence": "A hard-budget buyer selects single-parameter sellers.",
+              "limitation": "Public procurement is not a data market; cross-domain conclusions are mechanism stress tests."
+            },
+            "participant_type": {
+              "evidence": "Seller costs follow the shape of observed positive CLP award values.",
+              "limitation": "Award values are normalized procurement-spend proxies, not latent data-owner reservation costs."
+            },
+            "utility": {
+              "evidence": "Coalition utility is measured by the frozen OpenML validation task.",
+              "limitation": "Measured ML utility need not satisfy the monotone-submodular assumptions of every paper mechanism."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/chilecompra/chilecompra-2024-source-receipt.json",
+            "sha256": "6582f218206a0295c61bb6df9a97171b04e154f95a2186d181bf96ccb97d0528"
+          },
+          "source_kind": "market_calibrated_open_data",
+          "source_uri": "https://data.open-contracting.org/es/publication/144"
+        },
+        {
+          "block_id": "PHO-chile-jun",
+          "case_ids": [
+            "PHO-chile-jun-b30",
+            "PHO-chile-jun-b50"
+          ],
+          "economic_observable": {
+            "benchmark_role": "seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "positive public-procurement award amount",
+            "semantic": "proxy"
+          },
+          "license_id": "CC0-1.0",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/chilecompra-2024-06-14-costs.json",
+            "sha256": "763b3eaad22983d32989e130ef036cbfff917d5176fca04456d8651b6ab5ce0d"
+          },
+          "realism": {
+            "data": {
+              "evidence": "ChileCompra amounts and OpenML prediction rows are observed open data.",
+              "limitation": "The two sources come from different institutions and are joined only for calibration."
+            },
+            "institutional": {
+              "evidence": "A hard-budget buyer selects single-parameter sellers.",
+              "limitation": "Public procurement is not a data market; cross-domain conclusions are mechanism stress tests."
+            },
+            "participant_type": {
+              "evidence": "Seller costs follow the shape of observed positive CLP award values.",
+              "limitation": "Award values are normalized procurement-spend proxies, not latent data-owner reservation costs."
+            },
+            "utility": {
+              "evidence": "Coalition utility is measured by the frozen OpenML validation task.",
+              "limitation": "Measured ML utility need not satisfy the monotone-submodular assumptions of every paper mechanism."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/chilecompra/chilecompra-2024-source-receipt.json",
+            "sha256": "6582f218206a0295c61bb6df9a97171b04e154f95a2186d181bf96ccb97d0528"
+          },
+          "source_kind": "market_calibrated_open_data",
+          "source_uri": "https://data.open-contracting.org/es/publication/144"
+        },
+        {
+          "block_id": "PHO-chile-sep",
+          "case_ids": [
+            "PHO-chile-sep-b30",
+            "PHO-chile-sep-b50"
+          ],
+          "economic_observable": {
+            "benchmark_role": "seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "positive public-procurement award amount",
+            "semantic": "proxy"
+          },
+          "license_id": "CC0-1.0",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/chilecompra-2024-09-13-costs.json",
+            "sha256": "de775fb473b4eada60126aed38eac0fd786727881d1e086920128bc13d6891e9"
+          },
+          "realism": {
+            "data": {
+              "evidence": "ChileCompra amounts and OpenML prediction rows are observed open data.",
+              "limitation": "The two sources come from different institutions and are joined only for calibration."
+            },
+            "institutional": {
+              "evidence": "A hard-budget buyer selects single-parameter sellers.",
+              "limitation": "Public procurement is not a data market; cross-domain conclusions are mechanism stress tests."
+            },
+            "participant_type": {
+              "evidence": "Seller costs follow the shape of observed positive CLP award values.",
+              "limitation": "Award values are normalized procurement-spend proxies, not latent data-owner reservation costs."
+            },
+            "utility": {
+              "evidence": "Coalition utility is measured by the frozen OpenML validation task.",
+              "limitation": "Measured ML utility need not satisfy the monotone-submodular assumptions of every paper mechanism."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/chilecompra/chilecompra-2024-source-receipt.json",
+            "sha256": "6582f218206a0295c61bb6df9a97171b04e154f95a2186d181bf96ccb97d0528"
+          },
+          "source_kind": "market_calibrated_open_data",
+          "source_uri": "https://data.open-contracting.org/es/publication/144"
+        }
+      ],
+      "contrasts": [
+        {
+          "block_effects": {
+            "PHO-chile-jun": -0.009933774834437137,
+            "PHO-chile-may": 0.0054107171182990466,
+            "PHO-chile-sep": 0.0
+          },
+          "case_count": 6,
+          "ci_high": 0.0054107171182990466,
+          "ci_low": -0.009933774834437137,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "P-CGLR-vs-GPS",
+          "decision": "boundary",
+          "direction": "higher",
+          "effect": -0.0015076859053793634,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 3,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "cgl_randomized",
+          "method_b": "generalized_proportional_share",
+          "metric": "oracle_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "procurement_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 24,
+          "sign_consistency": 0.3333333333333333,
+          "track": "procurement",
+          "worst_block": "PHO-chile-jun",
+          "worst_block_effect": -0.009933774834437137
+        },
+        {
+          "block_effects": {
+            "PHO-chile-jun": -0.009933774834437137,
+            "PHO-chile-may": 0.01623215135489736,
+            "PHO-chile-sep": 0.0
+          },
+          "case_count": 6,
+          "ci_high": 0.01623215135489736,
+          "ci_low": -0.009933774834437137,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "P-JTDEOM-vs-GPS",
+          "decision": "boundary",
+          "direction": "higher",
+          "effect": 0.0020994588401534084,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 3,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "jt_deterministic_eom",
+          "method_b": "generalized_proportional_share",
+          "metric": "oracle_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "procurement_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 12,
+          "sign_consistency": 0.3333333333333333,
+          "track": "procurement",
+          "worst_block": "PHO-chile-jun",
+          "worst_block_effect": -0.009933774834437137
+        }
+      ],
+      "representativeness": {
+        "coverage": 0.957581764122894,
+        "limitations": "Distances compare normalized synthetic development costs with ChileCompra award-value proxies; they do not validate latent seller costs.",
+        "metrics": [
+          {
+            "name": "heldout_outside_development_fraction",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "jensen_shannon_divergence",
+            "reference": "development_distribution",
+            "value": 0.4969291266475443
+          },
+          {
+            "name": "source_coverage",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "wasserstein_distance",
+            "reference": "development_distribution",
+            "value": 0.08712788816666665
+          }
+        ]
+      },
+      "setting_id": "P-MARKET-CONCENTRATION"
+    },
+    "trading": {
+      "blocks": [
+        {
+          "block_id": "THO-elexon-20240315",
+          "case_ids": [
+            "THO-elexon-20240315-n8",
+            "THO-elexon-20240315-n16"
+          ],
+          "economic_observable": {
+            "benchmark_role": "buyer-value and seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "submitted balancing bid or offer price",
+            "semantic": "proxy"
+          },
+          "license_id": "Elexon-BMRS-Open-Data-Licence",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/elexon-2024-03-15-type-profiles.json",
+            "sha256": "8fdad8d3ea800b763903073d702300c55e93ebf1839047b9dd28226800084e2f"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Elexon Bid Offer Data are observed market submissions.",
+              "limitation": "Quantities, network constraints, and unit commitment are omitted."
+            },
+            "institutional": {
+              "evidence": "Mechanisms clear a balanced, single-unit, two-sided market.",
+              "limitation": "The original electricity institution is multi-unit and operationally constrained."
+            },
+            "participant_type": {
+              "evidence": "Buyer and seller profiles preserve normalized empirical bid/offer ordering and spread.",
+              "limitation": "Submitted prices are not directly observed private values or marginal costs."
+            },
+            "utility": {
+              "evidence": "Efficient gain from trade is computed from complete frozen proxy types.",
+              "limitation": "This welfare objective does not reproduce GB balancing settlement."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/elexon/elexon-2024-03-15-source-receipt.json",
+            "sha256": "7c033a362915615e2272a488a0c0cf6cf1659d5b1d1e304532b9fa677164668c"
+          },
+          "source_kind": "observed_market_submissions",
+          "source_uri": "https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/bid-offer/all"
+        },
+        {
+          "block_id": "THO-elexon-20240614",
+          "case_ids": [
+            "THO-elexon-20240614-n8",
+            "THO-elexon-20240614-n16"
+          ],
+          "economic_observable": {
+            "benchmark_role": "buyer-value and seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "submitted balancing bid or offer price",
+            "semantic": "proxy"
+          },
+          "license_id": "Elexon-BMRS-Open-Data-Licence",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/elexon-2024-06-14-type-profiles.json",
+            "sha256": "3b891caa95e2762d676a8dffee0634b55aedb398df014109a49f19118d095eb7"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Elexon Bid Offer Data are observed market submissions.",
+              "limitation": "Quantities, network constraints, and unit commitment are omitted."
+            },
+            "institutional": {
+              "evidence": "Mechanisms clear a balanced, single-unit, two-sided market.",
+              "limitation": "The original electricity institution is multi-unit and operationally constrained."
+            },
+            "participant_type": {
+              "evidence": "Buyer and seller profiles preserve normalized empirical bid/offer ordering and spread.",
+              "limitation": "Submitted prices are not directly observed private values or marginal costs."
+            },
+            "utility": {
+              "evidence": "Efficient gain from trade is computed from complete frozen proxy types.",
+              "limitation": "This welfare objective does not reproduce GB balancing settlement."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/elexon/elexon-2024-06-14-source-receipt.json",
+            "sha256": "215e45f292b79cfbabd215c22f74432f83df8141702344b925cfd5317bdfb49b"
+          },
+          "source_kind": "observed_market_submissions",
+          "source_uri": "https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/bid-offer/all"
+        },
+        {
+          "block_id": "THO-elexon-20240913",
+          "case_ids": [
+            "THO-elexon-20240913-n8",
+            "THO-elexon-20240913-n16"
+          ],
+          "economic_observable": {
+            "benchmark_role": "buyer-value and seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "submitted balancing bid or offer price",
+            "semantic": "proxy"
+          },
+          "license_id": "Elexon-BMRS-Open-Data-Licence",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/elexon-2024-09-13-type-profiles.json",
+            "sha256": "5334bbc2bab3bf290af482dd209795f8a79dc379597cc3551435ba5b545464e2"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Elexon Bid Offer Data are observed market submissions.",
+              "limitation": "Quantities, network constraints, and unit commitment are omitted."
+            },
+            "institutional": {
+              "evidence": "Mechanisms clear a balanced, single-unit, two-sided market.",
+              "limitation": "The original electricity institution is multi-unit and operationally constrained."
+            },
+            "participant_type": {
+              "evidence": "Buyer and seller profiles preserve normalized empirical bid/offer ordering and spread.",
+              "limitation": "Submitted prices are not directly observed private values or marginal costs."
+            },
+            "utility": {
+              "evidence": "Efficient gain from trade is computed from complete frozen proxy types.",
+              "limitation": "This welfare objective does not reproduce GB balancing settlement."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/elexon/elexon-2024-09-13-source-receipt.json",
+            "sha256": "c3d808509e9c9663b929b9d7529b071b205c27d84b983043239ebf57defce0b0"
+          },
+          "source_kind": "observed_market_submissions",
+          "source_uri": "https://bmrs.elexon.co.uk/api-documentation/endpoint/balancing/bid-offer/all"
+        }
+      ],
+      "contrasts": [
+        {
+          "block_effects": {
+            "THO-elexon-20240315": 0.0,
+            "THO-elexon-20240614": 0.0,
+            "THO-elexon-20240913": 0.0
+          },
+          "case_count": 6,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "T-MCAFEE-vs-TR",
+          "decision": "boundary",
+          "direction": "two_sided",
+          "effect": 0.0,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 3,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "mcafee",
+          "method_b": "trade_reduction",
+          "metric": "gain_from_trade_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "trading_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 12,
+          "sign_consistency": 0.0,
+          "track": "trading",
+          "worst_block": "THO-elexon-20240315",
+          "worst_block_effect": 0.0
+        },
+        {
+          "block_effects": {
+            "THO-elexon-20240315": 0.0,
+            "THO-elexon-20240614": 0.0,
+            "THO-elexon-20240913": 0.0
+          },
+          "case_count": 6,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "T-SBBA-vs-TR",
+          "decision": "boundary",
+          "direction": "two_sided",
+          "effect": 0.0,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 3,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "sbba",
+          "method_b": "trade_reduction",
+          "metric": "gain_from_trade_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "trading_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 24,
+          "sign_consistency": 0.0,
+          "track": "trading",
+          "worst_block": "THO-elexon-20240315",
+          "worst_block_effect": 0.0
+        }
+      ],
+      "representativeness": {
+        "coverage": 0.3100079218378664,
+        "limitations": "Distances compare normalized single-unit benchmark types; quantity and institutional constraints are deliberately out of scope.",
+        "metrics": [
+          {
+            "name": "heldout_outside_development_fraction",
+            "reference": "development_distribution",
+            "value": 0.5
+          },
+          {
+            "name": "jensen_shannon_divergence",
+            "reference": "development_distribution",
+            "value": 0.2721561997817894
+          },
+          {
+            "name": "source_coverage",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "wasserstein_distance",
+            "reference": "development_distribution",
+            "value": 0.22853733333333331
+          }
+        ]
+      },
+      "setting_id": "T-MARKET-THICKNESS"
+    },
+    "valuation": {
+      "blocks": [
+        {
+          "block_id": "VHO-spambase",
+          "case_ids": [
+            "VHO-spambase-c1",
+            "VHO-spambase-c2",
+            "VHO-spambase-c4"
+          ],
+          "economic_observable": {
+            "benchmark_role": "coalition utility",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "task_utility"
+            ],
+            "observed_measure": "held-out predictive utility from a trained model",
+            "semantic": "task_utility"
+          },
+          "license_id": "UCI-CC-BY-4.0",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/openml-44-spambase-owner-game.json",
+            "sha256": "bd5ab6dec43c92839e7d93c186b746b8f38bf6359240cc7de82a88c7f65fa53e"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Observed OpenML/UCI feature-label rows.",
+              "limitation": "Historical datasets may not represent modern deployment populations."
+            },
+            "institutional": {
+              "evidence": "The game exposes coalition-dependent predictive utility.",
+              "limitation": "The source datasets were not collected in a data market."
+            },
+            "participant_type": {
+              "evidence": "Data rows are deterministically partitioned into eight owner bundles.",
+              "limitation": "Owner identities and bundles are benchmark constructs, not observed data sellers."
+            },
+            "utility": {
+              "evidence": "Logistic models are trained on frozen train splits and scored on validation/test splits.",
+              "limitation": "A single model class and owner partition do not exhaust task uncertainty."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/openml/spambase-44.arff",
+            "sha256": "f0f6ccd8e8c6b1feeb09c0565ac691d7906cca5373959981512b9934ab4112a6"
+          },
+          "source_kind": "open_dataset",
+          "source_uri": "https://www.openml.org/api/v1/json/data/44"
+        },
+        {
+          "block_id": "VHO-credit-g",
+          "case_ids": [
+            "VHO-credit-g-c1",
+            "VHO-credit-g-c2",
+            "VHO-credit-g-c4"
+          ],
+          "economic_observable": {
+            "benchmark_role": "coalition utility",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "task_utility"
+            ],
+            "observed_measure": "held-out predictive utility from a trained model",
+            "semantic": "task_utility"
+          },
+          "license_id": "UCI-CC-BY-4.0",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/openml-31-credit-g-owner-game.json",
+            "sha256": "84ec46237cd48ee1bb54ff5bc5010ece111acea3c9616071e6a7863801d11f26"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Observed OpenML/UCI feature-label rows.",
+              "limitation": "Historical datasets may not represent modern deployment populations."
+            },
+            "institutional": {
+              "evidence": "The game exposes coalition-dependent predictive utility.",
+              "limitation": "The source datasets were not collected in a data market."
+            },
+            "participant_type": {
+              "evidence": "Data rows are deterministically partitioned into eight owner bundles.",
+              "limitation": "Owner identities and bundles are benchmark constructs, not observed data sellers."
+            },
+            "utility": {
+              "evidence": "Logistic models are trained on frozen train splits and scored on validation/test splits.",
+              "limitation": "A single model class and owner partition do not exhaust task uncertainty."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/openml/credit-g-31.arff",
+            "sha256": "768be84ef749110d5fcac109a6541f2df190e8c6987e1dc432c0a4f29d0642f5"
+          },
+          "source_kind": "open_dataset",
+          "source_uri": "https://www.openml.org/api/v1/json/data/31"
+        },
+        {
+          "block_id": "VHO-bank-marketing",
+          "case_ids": [
+            "VHO-bank-marketing-c1",
+            "VHO-bank-marketing-c2",
+            "VHO-bank-marketing-c4"
+          ],
+          "economic_observable": {
+            "benchmark_role": "coalition utility",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "task_utility"
+            ],
+            "observed_measure": "held-out predictive utility from a trained model",
+            "semantic": "task_utility"
+          },
+          "license_id": "UCI-CC-BY-4.0",
+          "processed_artifact": {
+            "path": "benchmark/data/heldout/processed/openml-1461-bank-marketing-owner-game.json",
+            "sha256": "5b9173e4b4fa2be6afbc3a8a7edc36273a1787ddd53e5bba06fb7b47ec6b25f8"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Observed OpenML/UCI feature-label rows.",
+              "limitation": "Historical datasets may not represent modern deployment populations."
+            },
+            "institutional": {
+              "evidence": "The game exposes coalition-dependent predictive utility.",
+              "limitation": "The source datasets were not collected in a data market."
+            },
+            "participant_type": {
+              "evidence": "Data rows are deterministically partitioned into eight owner bundles.",
+              "limitation": "Owner identities and bundles are benchmark constructs, not observed data sellers."
+            },
+            "utility": {
+              "evidence": "Logistic models are trained on frozen train splits and scored on validation/test splits.",
+              "limitation": "A single model class and owner partition do not exhaust task uncertainty."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/heldout/raw/openml/bank-marketing-1461.arff",
+            "sha256": "7381f5eec0cfcd20b70e70988ead1cff758fa1e9402e1f800ee8a4b59529e4b2"
+          },
+          "source_kind": "open_dataset",
+          "source_uri": "https://www.openml.org/api/v1/json/data/1461"
+        }
+      ],
+      "contrasts": [
+        {
+          "block_effects": {
+            "VHO-bank-marketing": 0.38095238095238093,
+            "VHO-credit-g": 0.0,
+            "VHO-spambase": 0.047619047619047596
+          },
+          "case_count": 9,
+          "ci_high": 0.38095238095238093,
+          "ci_low": 0.0,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "V-BANZHAF-vs-SHAPLEY",
+          "decision": "boundary",
+          "direction": "lower",
+          "effect": 0.14285714285714285,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 0.5,
+          "independent_blocks": 3,
+          "inference_unit": "independent_block",
+          "median_effect": 0.047619047619047596,
+          "method_a": "banzhaf_exact",
+          "method_b": "shapley_exact",
+          "metric": "replication_owner_rank_change",
+          "missing_blocks": [],
+          "multiplicity_family": "valuation_replication",
+          "raw_p_value": 0.5,
+          "run_count": 18,
+          "sign_consistency": 0.6666666666666666,
+          "track": "valuation",
+          "worst_block": "VHO-credit-g",
+          "worst_block_effect": 0.0
+        },
+        {
+          "block_effects": {
+            "VHO-bank-marketing": 0.09523809523809523,
+            "VHO-credit-g": 0.28571428571428575,
+            "VHO-spambase": 0.14285714285714285
+          },
+          "case_count": 9,
+          "ci_high": 0.28571428571428575,
+          "ci_low": 0.09523809523809523,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "V-RVSV-vs-VSV",
+          "decision": "confirmed",
+          "direction": "lower",
+          "effect": 0.17460317460317462,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 0.5,
+          "independent_blocks": 3,
+          "inference_unit": "independent_block",
+          "median_effect": 0.14285714285714285,
+          "method_a": "robust_volume_shapley",
+          "method_b": "volume_shapley",
+          "metric": "replication_owner_rank_change",
+          "missing_blocks": [],
+          "multiplicity_family": "valuation_replication",
+          "raw_p_value": 0.25,
+          "run_count": 18,
+          "sign_consistency": 1.0,
+          "track": "valuation",
+          "worst_block": "VHO-bank-marketing",
+          "worst_block_effect": 0.09523809523809523
+        }
+      ],
+      "representativeness": {
+        "coverage": 1.0,
+        "limitations": "Sample-size distance is not semantic population similarity; class and feature shifts remain separate source-card limitations.",
+        "metrics": [
+          {
+            "name": "heldout_outside_development_fraction",
+            "reference": "development_distribution",
+            "value": 0.6666666666666666
+          },
+          {
+            "name": "jensen_shannon_divergence",
+            "reference": "development_distribution",
+            "value": 0.6931471805348153
+          },
+          {
+            "name": "source_coverage",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "wasserstein_distance",
+            "reference": "development_distribution",
+            "value": 3019.0000000000005
+          }
+        ]
+      },
+      "setting_id": "V-REPLICATION-ROBUSTNESS"
+    }
+  }
+}

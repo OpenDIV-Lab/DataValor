@@ -1,0 +1,90 @@
+{
+  "aggregation": {
+    "cross_lane_overall_winner": false,
+    "independent_units": "Dataset/source families or explicitly declared cost cases; seeds nested",
+    "qualification": "All expected seeds complete before scale case mean",
+    "unsupported": "Retain unsupported, exhausted and missing rows; no favorable zero"
+  },
+  "base_headline_families": 17,
+  "lanes": [
+    {
+      "contract": "Scores do not imply selection, settlement, or IR",
+      "id": "valuation",
+      "information": "Declared finite utility oracle",
+      "metrics": [
+        "rank displacement",
+        "reward share",
+        "score inflation",
+        "task utility"
+      ],
+      "registry": "benchmark/catalog/benchmark_definition.yaml",
+      "subject": "Owner contribution scoring"
+    },
+    {
+      "contract": "Same case, utility access, budget, and reference scope; oracle gaps retained",
+      "id": "procurement",
+      "information": "Declared utility oracle and reported asks; evaluator-controlled types",
+      "metrics": [
+        "utility/oracle utility",
+        "gain above empty baseline",
+        "IR",
+        "hard budget",
+        "query count",
+        "completion"
+      ],
+      "subject": "Owner allocation and seller payments"
+    },
+    {
+      "contract": "Same type evidence and finite audit scope; no universal strategyproofness inference",
+      "id": "trading",
+      "information": "Declared values, costs and market structure",
+      "metrics": [
+        "gain from trade ratio",
+        "trade count",
+        "IR",
+        "WBB",
+        "SBB",
+        "finite report-audit witness"
+      ],
+      "subject": "Buyer-seller matching and transfers"
+    },
+    {
+      "contract": "7 policies, including 2 same-paper DAVED variants, not 7 independent papers; centralized specialization, no truthfulness or federated transport claim",
+      "id": "public_feature_acquisition",
+      "information": "Seller features, posted costs, unlabeled buyer design features; labels evaluator-only",
+      "metrics": [
+        "per-family held-out task utility",
+        "payment/budget",
+        "selection seconds"
+      ],
+      "subject": "Posted-price sample selection"
+    },
+    {
+      "contract": "2 independent papers plus native control; distinguish expected from ex-post budgets; DP for bits conditional on independent costs, not for cost reports",
+      "id": "private_count",
+      "information": "Synthetic per-epsilon costs and epsilon ceiling; bits accessed by private count stage",
+      "metrics": [
+        "raw count error",
+        "clipped normalized RMSE",
+        "native budget",
+        "hard budget",
+        "IR",
+        "purchased privacy"
+      ],
+      "subject": "Acquisition and release of private bits"
+    },
+    {
+      "contract": "No post-purchase utility or measured transaction/reservation inference",
+      "id": "public_offer_bridge",
+      "information": "Public DAM preview, advertised row count and benchmark quote",
+      "metrics": [
+        "author-price agreement",
+        "paired preview coverage"
+      ],
+      "subject": "Offer quantity-price function"
+    }
+  ],
+  "procurement_comparator_count": 14,
+  "schema_version": "1.0",
+  "source_fidelity": "Author-code agreement is scoped per source/core/fixtures; native variants are never relabeled original code"
+}

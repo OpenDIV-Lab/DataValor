@@ -1,0 +1,776 @@
+{
+  "equal": {
+    "0.05": {
+      "max_error": 0.017384958791208716,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.08299867088929588,
+          "radius": 0.043879731379731376
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.05330433455433456,
+          "radius": 0.02724358974358974
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.08884055759055758,
+          "radius": 0.04540598290598292
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.009953226750101744,
+          "radius": 0.01945970695970696
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.34466787070953736,
+          "radius": 0.0496031746031746
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.0416046626984127,
+          "radius": 0.029761904761904757
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.06934110449735449,
+          "radius": 0.049603174603174614
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.015638911146723642,
+          "radius": 0.021367521367521368
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.3216654583842086,
+          "radius": 0.048076923076923066
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.1461926383801383,
+          "radius": 0.02701465201465201
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.2436543973002306,
+          "radius": 0.04502442002442003
+        },
+        "65-jt_deterministic_eom": {
+          "center": -0.014022435897435903,
+          "radius": 0.03205128205128205
+        },
+        "65-jt_random_eom": {
+          "center": -0.027976375958146785,
+          "radius": 0.03434065934065934
+        }
+      }
+    },
+    "0.1": {
+      "max_error": 0.012264331925790295,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.0752243271774522,
+          "radius": 0.09996947496947498
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.05625906211843712,
+          "radius": 0.056089743589743585
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.09376510353072852,
+          "radius": 0.09348290598290597
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.010197665471102967,
+          "radius": 0.020032051282051284
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.33188524920295753,
+          "radius": 0.09996947496947495
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.041327552655677655,
+          "radius": 0.058608058608058594
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.06887925442612942,
+          "radius": 0.09768009768009767
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.015638911146723642,
+          "radius": 0.021367521367521368
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.3313555657305658,
+          "radius": 0.09844322344322344
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.14059988044363034,
+          "radius": 0.05975274725274725
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.23433313407271736,
+          "radius": 0.09958791208791207
+        },
+        "65-jt_deterministic_eom": {
+          "center": -0.0006677350427350542,
+          "radius": 0
+        },
+        "65-jt_random_eom": {
+          "center": -0.021299025530796357,
+          "radius": 0.018315018315018312
+        }
+      }
+    },
+    "0.25": {
+      "max_error": 0.016985112688237686,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.0642424704924705,
+          "radius": 0.24763431013431014
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.050213675213675216,
+          "radius": 0.14766483516483514
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.08368945868945867,
+          "radius": 0.2461080586080586
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.008667439331501828,
+          "radius": 0.03872863247863247
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.3161733376577126,
+          "radius": 0.24496336996337004
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.03114936278998778,
+          "radius": 0.14789377289377292
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.05191560464997966,
+          "radius": 0.24648962148962156
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.01577802261396011,
+          "radius": 0.036057692307692304
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.30938151836589356,
+          "radius": 0.24954212454212463
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.15750915750915748,
+          "radius": 0.1497252747252747
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.2625152625152624,
+          "radius": 0.24954212454212463
+        },
+        "65-jt_deterministic_eom": {
+          "center": -0.014022435897435903,
+          "radius": 0.03205128205128205
+        },
+        "65-jt_random_eom": {
+          "center": -0.027345737306674812,
+          "radius": 0.05437271062271062
+        }
+      }
+    },
+    "0.5": {
+      "max_error": 0.0488755553859721,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.05049984737484739,
+          "radius": 0.49030830280830245
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.03850351037851037,
+          "radius": 0.2944139194139195
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.0641725172975173,
+          "radius": 0.4906898656898654
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.014135712377899876,
+          "radius": 0.07822039072039072
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.27840735653235654,
+          "radius": 0.49870268620268576
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.03114840888278388,
+          "radius": 0.29945054945054944
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.05191401480463982,
+          "radius": 0.4990842490842486
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.010920250178062675,
+          "radius": 0.10683760683760683
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.32306690705128227,
+          "radius": 0.49984737484737407
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.13444701999389494,
+          "radius": 0.2957875457875457
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.22407836665649164,
+          "radius": 0.49297924297924245
+        },
+        "65-jt_deterministic_eom": {
+          "center": -0.014022435897435903,
+          "radius": 0.03205128205128205
+        },
+        "65-jt_random_eom": {
+          "center": -0.021619909315221807,
+          "radius": 0.1282051282051282
+        }
+      }
+    },
+    "1": {
+      "max_error": 0.10423317519671693,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.0020731583231583285,
+          "radius": 0.7844932844932835
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": 0.0007993742368742427,
+          "radius": 0.4482600732600731
+        },
+        "15-jt_greedy_tm": {
+          "center": 0.0013322903947903773,
+          "radius": 0.7471001221001212
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.004256810897435896,
+          "radius": 0.10168650793650794
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.2230497367216117,
+          "radius": 0.9977869352869333
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": 0.017574786324786325,
+          "radius": 0.5824175824175821
+        },
+        "35-jt_greedy_tm": {
+          "center": 0.029291310541310525,
+          "radius": 0.970695970695969
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.0028796073717948702,
+          "radius": 0.12553418803418803
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.3172512527981278,
+          "radius": 0.9974053724053701
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.0955638545482295,
+          "radius": 0.599130036630036
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.15927309091371583,
+          "radius": 0.9985500610500592
+        },
+        "65-jt_deterministic_eom": {
+          "center": -0.011240206552706557,
+          "radius": 0.03739316239316239
+        },
+        "65-jt_random_eom": {
+          "center": -0.009405922491859989,
+          "radius": 0.1549145299145299
+        }
+      }
+    }
+  },
+  "ranked": {
+    "0.05": {
+      "max_error": 0.014634526353276358,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.005375267094017096,
+          "radius": 0.04540598290598291
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.030096249236874248,
+          "radius": 0.028846153846153844
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.050160415394790395,
+          "radius": 0.04807692307692307
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.004785434472934471,
+          "radius": 0.03205128205128205
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.25417201914597737,
+          "radius": 0.04807692307692309
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.02695932539682539,
+          "radius": 0.026556776556776553
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.044932208994708955,
+          "radius": 0.044261294261294264
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.008457977207977202,
+          "radius": 0.02403846153846154
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.16840781228802065,
+          "radius": 0.04998473748473748
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.13591937576312574,
+          "radius": 0.02884615384615384
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.22653229293854296,
+          "radius": 0.04807692307692308
+        },
+        "65-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-jt_random_eom": {
+          "center": -0.012219551282051273,
+          "radius": 0.021367521367521368
+        }
+      }
+    },
+    "0.1": {
+      "max_error": 0.01647079772079772,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.0035389957264957347,
+          "radius": 0.09882478632478632
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.02843358898046399,
+          "radius": 0.05769230769230768
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.04738931496743995,
+          "radius": 0.09615384615384615
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.005453169515669512,
+          "radius": 0.02403846153846154
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.24684283212929034,
+          "radius": 0.09577228327228327
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.025762171855921848,
+          "radius": 0.05952380952380952
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.04293695309320307,
+          "radius": 0.0992063492063492
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.009125712250712244,
+          "radius": 0.016025641025641028
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.16401665945936783,
+          "radius": 0.09500915750915749
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.13541857448107442,
+          "radius": 0.057692307692307696
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.22569762413512415,
+          "radius": 0.09615384615384615
+        },
+        "65-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-jt_random_eom": {
+          "center": -0.012887286324786314,
+          "radius": 0.013354700854700854
+        }
+      }
+    },
+    "0.25": {
+      "max_error": 0.031724568833943825,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.00498575498575499,
+          "radius": 0.24572649572649574
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.04412059294871795,
+          "radius": 0.1499542124542125
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.07353432158119656,
+          "radius": 0.24992368742368742
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.012520032051282048,
+          "radius": 0.05074786324786324
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.2507260293718626,
+          "radius": 0.24954212454212463
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.0056991185897435764,
+          "radius": 0.1492673992673993
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.00949853098290597,
+          "radius": 0.24877899877899878
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.012686965811965805,
+          "radius": 0.05074786324786324
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.15710189212793377,
+          "radius": 0.24763431013431023
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.13158195970695963,
+          "radius": 0.14995421245421242
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.2193032661782662,
+          "radius": 0.2499236874236875
+        },
+        "65-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-jt_random_eom": {
+          "center": -0.015280003561253553,
+          "radius": 0.05074786324786325
+        }
+      }
+    },
+    "0.5": {
+      "max_error": 0.04211447310405646,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": -0.005597845441595445,
+          "radius": 0.47542735042735007
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": -0.01211939102564102,
+          "radius": 0.2877747252747253
+        },
+        "15-jt_greedy_tm": {
+          "center": -0.020198985042735047,
+          "radius": 0.47962454212454175
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.008179754273504272,
+          "radius": 0.05876068376068375
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.22145141220662048,
+          "radius": 0.49526862026861995
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": -0.0049646100427350355,
+          "radius": 0.26625457875457864
+        },
+        "35-jt_greedy_tm": {
+          "center": -0.008274350071225064,
+          "radius": 0.443757631257631
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": -0.005341880341880337,
+          "radius": 0.06677350427350427
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.12478219118844118,
+          "radius": 0.49793956043955995
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.12213684752747249,
+          "radius": 0.2989926739926739
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.20356141254578755,
+          "radius": 0.49832112332112277
+        },
+        "65-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-jt_random_eom": {
+          "center": -0.006065259971509964,
+          "radius": 0.07211538461538462
+        }
+      }
+    },
+    "1": {
+      "max_error": 0.12573000398521234,
+      "estimates": {
+        "15-generalized_proportional_share": {
+          "center": 0.02116720085470085,
+          "radius": 0.5822649572649565
+        },
+        "15-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-cgl_randomized": {
+          "center": 0.007194845085470091,
+          "radius": 0.34226190476190477
+        },
+        "15-jt_greedy_tm": {
+          "center": 0.01199140847578347,
+          "radius": 0.5704365079365072
+        },
+        "15-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "15-jt_random_eom": {
+          "center": -0.002670940170940171,
+          "radius": 0.06677350427350427
+        },
+        "35-generalized_proportional_share": {
+          "center": -0.16139632936507933,
+          "radius": 0.9977869352869333
+        },
+        "35-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-cgl_randomized": {
+          "center": 0.010059428418803432,
+          "radius": 0.34638278388278393
+        },
+        "35-jt_greedy_tm": {
+          "center": 0.016765714031339016,
+          "radius": 0.5773046398046393
+        },
+        "35-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "35-jt_random_eom": {
+          "center": 0.00016693376068376356,
+          "radius": 0.07478632478632478
+        },
+        "65-generalized_proportional_share": {
+          "center": -0.12361921932234433,
+          "radius": 0.9974053724053704
+        },
+        "65-cgl_deterministic": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-cgl_randomized": {
+          "center": -0.06878243284493284,
+          "radius": 0.5979853479853475
+        },
+        "65-jt_greedy_tm": {
+          "center": -0.11463738807488803,
+          "radius": 0.996642246642245
+        },
+        "65-jt_deterministic_eom": {
+          "center": 0,
+          "radius": 0
+        },
+        "65-jt_random_eom": {
+          "center": 0.0006399127492877563,
+          "radius": 0.09882478632478632
+        }
+      }
+    }
+  }
+}

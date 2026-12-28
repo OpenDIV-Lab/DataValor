@@ -1,0 +1,338 @@
+{
+  "size-low-original-generalized_proportional_share": {
+    "selection": 9.850427350427351,
+    "refusal": 3.9045553145336225,
+    "unpaid": 3.814806606348554,
+    "received": 0.067128535553153
+  },
+  "size-low-original-all": {
+    "selection": 4.619658119658119,
+    "refusal": 3.6077705827937097,
+    "unpaid": 1.4510837431082353,
+    "received": 0.08112477496513874
+  },
+  "size-low-proportional-generalized_proportional_share": {
+    "selection": 9.850427350427351,
+    "refusal": 2.4945770065075923,
+    "unpaid": 2.790663920250106,
+    "received": 0.07144951126299817
+  },
+  "size-low-proportional-all": {
+    "selection": 4.619658119658119,
+    "refusal": 2.736663583102066,
+    "unpaid": 1.2241994219741874,
+    "received": 0.08193918100877803
+  },
+  "size-high-original-generalized_proportional_share": {
+    "selection": 23.653846153846153,
+    "refusal": 4.561878952122854,
+    "unpaid": 4.003897144703869,
+    "received": 0.22527316585548937
+  },
+  "size-high-original-all": {
+    "selection": 21.098646723646723,
+    "refusal": 2.5673052578276647,
+    "unpaid": 0.5294961359994713,
+    "received": 0.8237224576076411
+  },
+  "size-high-proportional-generalized_proportional_share": {
+    "selection": 23.653846153846153,
+    "refusal": 3.6811201445347788,
+    "unpaid": 3.536958212682948,
+    "received": 0.22279039566610712
+  },
+  "size-high-proportional-all": {
+    "selection": 21.098646723646723,
+    "refusal": 2.3014600388218414,
+    "unpaid": 0.4918117523104218,
+    "received": 0.8234022345540211
+  },
+  "ask-low-original-generalized_proportional_share": {
+    "selection": 32.94871794871795,
+    "refusal": 4.069390402075227,
+    "unpaid": 3.5956176698169635,
+    "received": 0.2870950909974706
+  },
+  "ask-low-original-all": {
+    "selection": 18.936609686609685,
+    "refusal": 3.459397449881521,
+    "unpaid": 0.9727842205478381,
+    "received": 0.5083906812912323
+  },
+  "ask-low-proportional-generalized_proportional_share": {
+    "selection": 32.94871794871795,
+    "refusal": 3.0155642023346303,
+    "unpaid": 2.983368317832538,
+    "received": 0.28843356233805667
+  },
+  "ask-low-proportional-all": {
+    "selection": 18.936609686609685,
+    "refusal": 2.9506901869334636,
+    "unpaid": 0.8766666854263638,
+    "received": 0.5088015752512721
+  },
+  "ask-high-original-generalized_proportional_share": {
+    "selection": 0.5555555555555556,
+    "refusal": 22.115384615384617,
+    "unpaid": 20.285882587844238,
+    "received": 0.005306610411171759
+  },
+  "ask-high-original-all": {
+    "selection": 6.781695156695156,
+    "refusal": 0.7850653783542509,
+    "unpaid": 0.14738788927640079,
+    "received": 0.3964565512815474
+  },
+  "ask-high-proportional-generalized_proportional_share": {
+    "selection": 0.5555555555555556,
+    "refusal": 22.115384615384617,
+    "unpaid": 18.869388039533874,
+    "received": 0.00580634459104861
+  },
+  "ask-high-proportional-all": {
+    "selection": 6.781695156695156,
+    "refusal": 0.7850653783542509,
+    "unpaid": 0.14735697761547054,
+    "received": 0.3965398403115269
+  },
+  "size-low-original-cgl_deterministic": {
+    "selection": 1.517094017094017,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.11502789258625
+  },
+  "size-low-proportional-cgl_deterministic": {
+    "selection": 1.517094017094017,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.11502789258625
+  },
+  "size-high-original-cgl_deterministic": {
+    "selection": 23.482905982905983,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 1.5292703910866667
+  },
+  "size-high-proportional-cgl_deterministic": {
+    "selection": 23.482905982905983,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 1.5292703910866667
+  },
+  "ask-low-original-cgl_deterministic": {
+    "selection": 11.431623931623932,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8281084296501603
+  },
+  "ask-low-proportional-cgl_deterministic": {
+    "selection": 11.431623931623932,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8281084296501603
+  },
+  "ask-high-original-cgl_deterministic": {
+    "selection": 13.568376068376068,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8161898540227565
+  },
+  "ask-high-proportional-cgl_deterministic": {
+    "selection": 13.568376068376068,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8161898540227565
+  },
+  "size-low-original-cgl_randomized": {
+    "selection": 5.581196581196581,
+    "refusal": 4.134762633996937,
+    "unpaid": 2.115439850814788,
+    "received": 0.07816544079868046
+  },
+  "size-low-proportional-cgl_randomized": {
+    "selection": 5.581196581196581,
+    "refusal": 3.445635528330781,
+    "unpaid": 1.8972331969006684,
+    "received": 0.07837748850567693
+  },
+  "size-high-original-cgl_randomized": {
+    "selection": 22.457264957264957,
+    "refusal": 3.6251189343482397,
+    "unpaid": 0.8761726881332379,
+    "received": 0.7175246985493005
+  },
+  "size-high-proportional-cgl_randomized": {
+    "selection": 22.457264957264957,
+    "refusal": 3.411037107516651,
+    "unpaid": 0.841809608018145,
+    "received": 0.7177352354996738
+  },
+  "ask-low-original-cgl_randomized": {
+    "selection": 22.316239316239315,
+    "refusal": 4.351780926847951,
+    "unpaid": 1.5234739260436905,
+    "received": 0.46678340250933364
+  },
+  "ask-low-proportional-cgl_randomized": {
+    "selection": 22.316239316239315,
+    "refusal": 3.963998468019916,
+    "unpaid": 1.4343219364780377,
+    "received": 0.4672059871667035
+  },
+  "ask-high-original-cgl_randomized": {
+    "selection": 5.722222222222222,
+    "refusal": 1.2882748319641524,
+    "unpaid": 0.24574561572756717,
+    "received": 0.32890673683864724
+  },
+  "ask-high-proportional-cgl_randomized": {
+    "selection": 5.722222222222222,
+    "refusal": 1.2882748319641524,
+    "unpaid": 0.24574561572756717,
+    "received": 0.32890673683864724
+  },
+  "size-low-original-jt_greedy_tm": {
+    "selection": 8.290598290598291,
+    "refusal": 4.639175257731959,
+    "unpaid": 4.991432462115136,
+    "received": 0.05359047294030077
+  },
+  "size-low-proportional-jt_greedy_tm": {
+    "selection": 8.290598290598291,
+    "refusal": 3.865979381443299,
+    "unpaid": 4.47363528797252,
+    "received": 0.05394388578529487
+  },
+  "size-high-original-jt_greedy_tm": {
+    "selection": 21.773504273504273,
+    "refusal": 6.231599607458293,
+    "unpaid": 5.654769269920496,
+    "received": 0.17636090352438963
+  },
+  "size-high-proportional-jt_greedy_tm": {
+    "selection": 21.773504273504273,
+    "refusal": 5.863591756624142,
+    "unpaid": 5.434569652966187,
+    "received": 0.17671179844167853
+  },
+  "ask-low-original-jt_greedy_tm": {
+    "selection": 29.572649572649574,
+    "refusal": 5.473265895953757,
+    "unpaid": 5.058328226736455,
+    "received": 0.22590005108211594
+  },
+  "ask-low-proportional-jt_greedy_tm": {
+    "selection": 29.572649572649574,
+    "refusal": 4.985549132947977,
+    "unpaid": 4.762320518576491,
+    "received": 0.22660435884439895
+  },
+  "ask-high-original-jt_greedy_tm": {
+    "selection": 0.49145299145299143,
+    "refusal": 25.0,
+    "unpaid": 25.0,
+    "received": 0.0040513253825744475
+  },
+  "ask-high-proportional-jt_greedy_tm": {
+    "selection": 0.49145299145299143,
+    "refusal": 25.0,
+    "unpaid": 25.0,
+    "received": 0.0040513253825744475
+  },
+  "size-low-original-jt_deterministic_eom": {
+    "selection": 1.517094017094017,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.11502789258625
+  },
+  "size-low-proportional-jt_deterministic_eom": {
+    "selection": 1.517094017094017,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.11502789258625
+  },
+  "size-high-original-jt_deterministic_eom": {
+    "selection": 23.482905982905983,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 1.5292703910866667
+  },
+  "size-high-proportional-jt_deterministic_eom": {
+    "selection": 23.482905982905983,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 1.5292703910866667
+  },
+  "ask-low-original-jt_deterministic_eom": {
+    "selection": 11.431623931623932,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8281084296501603
+  },
+  "ask-low-proportional-jt_deterministic_eom": {
+    "selection": 11.431623931623932,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8281084296501603
+  },
+  "ask-high-original-jt_deterministic_eom": {
+    "selection": 13.568376068376068,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8161898540227565
+  },
+  "ask-high-proportional-jt_deterministic_eom": {
+    "selection": 13.568376068376068,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.8161898540227565
+  },
+  "size-low-original-jt_random_eom": {
+    "selection": 0.9615384615384616,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.05780841532619826
+  },
+  "size-low-proportional-jt_random_eom": {
+    "selection": 0.9615384615384616,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.05780841532619826
+  },
+  "size-high-original-jt_random_eom": {
+    "selection": 11.741452991452991,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.7646351955433334
+  },
+  "size-high-proportional-jt_random_eom": {
+    "selection": 11.741452991452991,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.7646351955433334
+  },
+  "ask-low-original-jt_random_eom": {
+    "selection": 5.918803418803419,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.4143486838581534
+  },
+  "ask-low-proportional-jt_random_eom": {
+    "selection": 5.918803418803419,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.4143486838581534
+  },
+  "ask-high-original-jt_random_eom": {
+    "selection": 6.784188034188034,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.40809492701137823
+  },
+  "ask-high-proportional-jt_random_eom": {
+    "selection": 6.784188034188034,
+    "refusal": 0.0,
+    "unpaid": 0.0,
+    "received": 0.40809492701137823
+  }
+}

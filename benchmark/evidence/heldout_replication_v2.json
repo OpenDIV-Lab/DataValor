@@ -1,0 +1,600 @@
+{
+  "cohort": "heldout",
+  "evidence_scope": "real_trained_game",
+  "manifest_kind": "confirmatory_evidence",
+  "protocol": {
+    "path": "benchmark/evidence/heldout_replication_protocol_v1.json",
+    "protocol_hash": "2e9e19fd3c0bf3851a83d38150fc61729a1b2499373915ac3f306ac36e04715a",
+    "sha256": "dff0aa6ba76254072099a345297537df012e0f42c171299eef3a22f7f5f292af"
+  },
+  "release_id": "datamechbench-heldout-replication-v2",
+  "replication_wave": "v2",
+  "results": {
+    "path": "benchmark/outputs/heldout_replication/raw_results.jsonl",
+    "sha256": "c63e65de59e8f9e7c9aab69f1c2e5b3f17105f5f9030e311208dfd31bf72fd2c"
+  },
+  "schema_version": "1.0",
+  "tracks": {
+    "procurement": {
+      "blocks": [
+        {
+          "block_id": "PR2-chile-20240119",
+          "case_ids": [
+            "PR2-chile-20240119-b30",
+            "PR2-chile-20240119-b50"
+          ],
+          "economic_observable": {
+            "benchmark_role": "seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "positive public-procurement award amount",
+            "semantic": "proxy"
+          },
+          "license_id": "CC0-1.0",
+          "processed_artifact": {
+            "path": "benchmark/data/replication_v2/processed/chilecompra-2024-01-19-replication-costs.json",
+            "sha256": "71ec338e9505a03f059f2801a3872a42fa7621f3da5f705e6c7e968bf778666c"
+          },
+          "realism": {
+            "data": {
+              "evidence": "ChileCompra amounts and OpenML prediction rows are observed open data.",
+              "limitation": "The two sources come from different institutions and are joined only for calibration."
+            },
+            "institutional": {
+              "evidence": "A hard-budget buyer selects single-parameter sellers.",
+              "limitation": "Public procurement is not a data market; cross-domain conclusions are mechanism stress tests."
+            },
+            "participant_type": {
+              "evidence": "Seller costs follow the shape of observed positive CLP award values.",
+              "limitation": "Award values are normalized procurement-spend proxies, not latent data-owner reservation costs."
+            },
+            "utility": {
+              "evidence": "Coalition utility is measured by the frozen OpenML validation task.",
+              "limitation": "Measured ML utility need not satisfy the monotone-submodular assumptions of every paper mechanism."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/replication_v2/raw/chilecompra/chilecompra-2024-source-receipt.json",
+            "sha256": "98322c50a3be64bc7845506e07b4f19b5af08f60cb6d052a13cd72594813af75"
+          },
+          "source_kind": "market_calibrated_open_data",
+          "source_uri": "https://data.open-contracting.org/en/publication/144"
+        },
+        {
+          "block_id": "PR2-chile-20241115",
+          "case_ids": [
+            "PR2-chile-20241115-b30",
+            "PR2-chile-20241115-b50"
+          ],
+          "economic_observable": {
+            "benchmark_role": "seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "positive public-procurement award amount",
+            "semantic": "proxy"
+          },
+          "license_id": "CC0-1.0",
+          "processed_artifact": {
+            "path": "benchmark/data/replication_v2/processed/chilecompra-2024-11-15-replication-costs.json",
+            "sha256": "7c977472f97092e255fd8ec589e521c6378466e324134c8e77d7833fc429b279"
+          },
+          "realism": {
+            "data": {
+              "evidence": "ChileCompra amounts and OpenML prediction rows are observed open data.",
+              "limitation": "The two sources come from different institutions and are joined only for calibration."
+            },
+            "institutional": {
+              "evidence": "A hard-budget buyer selects single-parameter sellers.",
+              "limitation": "Public procurement is not a data market; cross-domain conclusions are mechanism stress tests."
+            },
+            "participant_type": {
+              "evidence": "Seller costs follow the shape of observed positive CLP award values.",
+              "limitation": "Award values are normalized procurement-spend proxies, not latent data-owner reservation costs."
+            },
+            "utility": {
+              "evidence": "Coalition utility is measured by the frozen OpenML validation task.",
+              "limitation": "Measured ML utility need not satisfy the monotone-submodular assumptions of every paper mechanism."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/replication_v2/raw/chilecompra/chilecompra-2024-source-receipt.json",
+            "sha256": "98322c50a3be64bc7845506e07b4f19b5af08f60cb6d052a13cd72594813af75"
+          },
+          "source_kind": "market_calibrated_open_data",
+          "source_uri": "https://data.open-contracting.org/en/publication/144"
+        }
+      ],
+      "contrasts": [
+        {
+          "block_effects": {
+            "PR2-chile-20240119": 0.0,
+            "PR2-chile-20241115": 0.0
+          },
+          "case_count": 4,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "P-CGLR-vs-GPS",
+          "decision": "boundary",
+          "direction": "higher",
+          "effect": 0.0,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 2,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "cgl_randomized",
+          "method_b": "generalized_proportional_share",
+          "metric": "oracle_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "procurement_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 16,
+          "sign_consistency": 0.0,
+          "track": "procurement",
+          "worst_block": "PR2-chile-20240119",
+          "worst_block_effect": 0.0
+        },
+        {
+          "block_effects": {
+            "PR2-chile-20240119": 0.0,
+            "PR2-chile-20241115": 0.0
+          },
+          "case_count": 4,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "P-JTDEOM-vs-GPS",
+          "decision": "boundary",
+          "direction": "higher",
+          "effect": 0.0,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 2,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "jt_deterministic_eom",
+          "method_b": "generalized_proportional_share",
+          "metric": "oracle_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "procurement_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 8,
+          "sign_consistency": 0.0,
+          "track": "procurement",
+          "worst_block": "PR2-chile-20240119",
+          "worst_block_effect": 0.0
+        }
+      ],
+      "representativeness": {
+        "coverage": 0.9524051921608552,
+        "limitations": "Distances compare normalized synthetic development costs with ChileCompra award-value proxies; they do not validate latent seller costs.",
+        "metrics": [
+          {
+            "name": "heldout_outside_development_fraction",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "jensen_shannon_divergence",
+            "reference": "development_distribution",
+            "value": 0.4969291266475498
+          },
+          {
+            "name": "source_coverage",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "wasserstein_distance",
+            "reference": "development_distribution",
+            "value": 0.08396682262500002
+          }
+        ]
+      },
+      "setting_id": "P-MARKET-CONCENTRATION"
+    },
+    "trading": {
+      "blocks": [
+        {
+          "block_id": "TR2-elexon-20240119",
+          "case_ids": [
+            "TR2-elexon-20240119-n8",
+            "TR2-elexon-20240119-n16"
+          ],
+          "economic_observable": {
+            "benchmark_role": "buyer-value and seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "submitted balancing bid or offer price",
+            "semantic": "proxy"
+          },
+          "license_id": "Elexon-BMRS-Open-Data-Licence",
+          "processed_artifact": {
+            "path": "benchmark/data/replication_v2/processed/elexon-2024-01-19-type-profiles.json",
+            "sha256": "ba8be773990fa9a7b55ae4f5ab5d600ab22a77ef2bb6bb3eface21a8315b6dbd"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Elexon Bid Offer Data are observed market submissions.",
+              "limitation": "Quantities, network constraints, and unit commitment are omitted."
+            },
+            "institutional": {
+              "evidence": "Mechanisms clear a balanced, single-unit, two-sided market.",
+              "limitation": "The original electricity institution is multi-unit and operationally constrained."
+            },
+            "participant_type": {
+              "evidence": "Buyer and seller profiles preserve normalized empirical bid/offer ordering and spread.",
+              "limitation": "Submitted prices are not directly observed private values or marginal costs."
+            },
+            "utility": {
+              "evidence": "Efficient gain from trade is computed from complete frozen proxy types.",
+              "limitation": "This welfare objective does not reproduce GB balancing settlement."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/replication_v2/raw/elexon/elexon-2024-01-19-source-receipt.json",
+            "sha256": "334fdb4b8270b7c5a828507908fe690289c6f3648dbd50bcd2e32b2dcb6337a7"
+          },
+          "source_kind": "observed_market_submissions",
+          "source_uri": "https://developer.data.elexon.co.uk/api-details#api=prod-insol-insights-api&operation=get-balancing-bid-offer-all"
+        },
+        {
+          "block_id": "TR2-elexon-20241115",
+          "case_ids": [
+            "TR2-elexon-20241115-n8",
+            "TR2-elexon-20241115-n16"
+          ],
+          "economic_observable": {
+            "benchmark_role": "buyer-value and seller-cost distribution shape calibration",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "proxy_calibration"
+            ],
+            "observed_measure": "submitted balancing bid or offer price",
+            "semantic": "proxy"
+          },
+          "license_id": "Elexon-BMRS-Open-Data-Licence",
+          "processed_artifact": {
+            "path": "benchmark/data/replication_v2/processed/elexon-2024-11-15-type-profiles.json",
+            "sha256": "42a35859d2b9cfcc5994a09ed72816038b483623a04e35a2cbcb19df9b13d0a2"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Elexon Bid Offer Data are observed market submissions.",
+              "limitation": "Quantities, network constraints, and unit commitment are omitted."
+            },
+            "institutional": {
+              "evidence": "Mechanisms clear a balanced, single-unit, two-sided market.",
+              "limitation": "The original electricity institution is multi-unit and operationally constrained."
+            },
+            "participant_type": {
+              "evidence": "Buyer and seller profiles preserve normalized empirical bid/offer ordering and spread.",
+              "limitation": "Submitted prices are not directly observed private values or marginal costs."
+            },
+            "utility": {
+              "evidence": "Efficient gain from trade is computed from complete frozen proxy types.",
+              "limitation": "This welfare objective does not reproduce GB balancing settlement."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/replication_v2/raw/elexon/elexon-2024-11-15-source-receipt.json",
+            "sha256": "3b5799c129fb043fa3a88f7d97fabf0da4a9a2bacd1cca82f1d21d82f2a8d043"
+          },
+          "source_kind": "observed_market_submissions",
+          "source_uri": "https://developer.data.elexon.co.uk/api-details#api=prod-insol-insights-api&operation=get-balancing-bid-offer-all"
+        }
+      ],
+      "contrasts": [
+        {
+          "block_effects": {
+            "TR2-elexon-20240119": 0.0,
+            "TR2-elexon-20241115": 0.0
+          },
+          "case_count": 4,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "T-MCAFEE-vs-TR",
+          "decision": "boundary",
+          "direction": "two_sided",
+          "effect": 0.0,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 2,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "mcafee",
+          "method_b": "trade_reduction",
+          "metric": "gain_from_trade_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "trading_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 8,
+          "sign_consistency": 0.0,
+          "track": "trading",
+          "worst_block": "TR2-elexon-20240119",
+          "worst_block_effect": 0.0
+        },
+        {
+          "block_effects": {
+            "TR2-elexon-20240119": 0.0,
+            "TR2-elexon-20241115": 0.0
+          },
+          "case_count": 4,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "T-SBBA-vs-TR",
+          "decision": "boundary",
+          "direction": "two_sided",
+          "effect": 0.0,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 2,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "sbba",
+          "method_b": "trade_reduction",
+          "metric": "gain_from_trade_ratio",
+          "missing_blocks": [],
+          "multiplicity_family": "trading_efficiency",
+          "raw_p_value": 1.0,
+          "run_count": 16,
+          "sign_consistency": 0.0,
+          "track": "trading",
+          "worst_block": "TR2-elexon-20240119",
+          "worst_block_effect": 0.0
+        }
+      ],
+      "representativeness": {
+        "coverage": 0.3014870931537598,
+        "limitations": "Distances compare normalized single-unit benchmark types; quantity and institutional constraints are deliberately out of scope.",
+        "metrics": [
+          {
+            "name": "heldout_outside_development_fraction",
+            "reference": "development_distribution",
+            "value": 0.5
+          },
+          {
+            "name": "jensen_shannon_divergence",
+            "reference": "development_distribution",
+            "value": 0.2721561997812717
+          },
+          {
+            "name": "source_coverage",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "wasserstein_distance",
+            "reference": "development_distribution",
+            "value": 0.22853733333333331
+          }
+        ]
+      },
+      "setting_id": "T-MARKET-THICKNESS"
+    },
+    "valuation": {
+      "blocks": [
+        {
+          "block_id": "VR2-openml-46913",
+          "case_ids": [
+            "VR2-openml-46913-c1",
+            "VR2-openml-46913-c2",
+            "VR2-openml-46913-c4"
+          ],
+          "economic_observable": {
+            "benchmark_role": "coalition utility",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "task_utility"
+            ],
+            "observed_measure": "held-out predictive utility from a trained model",
+            "semantic": "task_utility"
+          },
+          "license_id": "CC-BY-4.0",
+          "processed_artifact": {
+            "path": "benchmark/data/replication_v2/processed/openml-46913-blood-transfusion-owner-game.json",
+            "sha256": "e806265c0f062a077c864a0969d082da63c17834b46d9dd5bb4e1921f91600b8"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Observed OpenML/UCI feature-label rows.",
+              "limitation": "Historical datasets may not represent modern deployment populations."
+            },
+            "institutional": {
+              "evidence": "The game exposes coalition-dependent predictive utility.",
+              "limitation": "The source datasets were not collected in a data market."
+            },
+            "participant_type": {
+              "evidence": "Data rows are deterministically partitioned into eight owner bundles.",
+              "limitation": "Owner identities and bundles are benchmark constructs, not observed data sellers."
+            },
+            "utility": {
+              "evidence": "Logistic models are trained on frozen train splits and scored on validation/test splits.",
+              "limitation": "A single model class and owner partition do not exhaust task uncertainty."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/replication_v2/raw/openml/blood-transfusion-46913.arff",
+            "sha256": "80945cb11b502743c86236bb60dce8ca5b6ec53732a2d3be59838eb3d3561488"
+          },
+          "source_kind": "open_dataset",
+          "source_uri": "https://www.openml.org/api/v1/json/data/46913"
+        },
+        {
+          "block_id": "VR2-openml-46924",
+          "case_ids": [
+            "VR2-openml-46924-c1",
+            "VR2-openml-46924-c2",
+            "VR2-openml-46924-c4"
+          ],
+          "economic_observable": {
+            "benchmark_role": "coalition utility",
+            "claims_forbidden": [
+              "listing_ask",
+              "transaction_price",
+              "reservation_value",
+              "buyer_value"
+            ],
+            "claims_supported": [
+              "task_utility"
+            ],
+            "observed_measure": "held-out predictive utility from a trained model",
+            "semantic": "task_utility"
+          },
+          "license_id": "CC0-1.0",
+          "processed_artifact": {
+            "path": "benchmark/data/replication_v2/processed/openml-46924-ecommerce-shipping-owner-game.json",
+            "sha256": "050c4a61ea1637f444d41464d0006be96bb156928850e1640d99dbb9debf8423"
+          },
+          "realism": {
+            "data": {
+              "evidence": "Observed OpenML/UCI feature-label rows.",
+              "limitation": "Historical datasets may not represent modern deployment populations."
+            },
+            "institutional": {
+              "evidence": "The game exposes coalition-dependent predictive utility.",
+              "limitation": "The source datasets were not collected in a data market."
+            },
+            "participant_type": {
+              "evidence": "Data rows are deterministically partitioned into eight owner bundles.",
+              "limitation": "Owner identities and bundles are benchmark constructs, not observed data sellers."
+            },
+            "utility": {
+              "evidence": "Logistic models are trained on frozen train splits and scored on validation/test splits.",
+              "limitation": "A single model class and owner partition do not exhaust task uncertainty."
+            }
+          },
+          "source_artifact": {
+            "path": "benchmark/data/replication_v2/raw/openml/ecommerce-shipping-46924.arff",
+            "sha256": "2cfe74fbc7ff64647d1cd1b20f0e527d745a08038f4b7f4b7f96ac73b6f2d48c"
+          },
+          "source_kind": "open_dataset",
+          "source_uri": "https://www.openml.org/api/v1/json/data/46924"
+        }
+      ],
+      "contrasts": [
+        {
+          "block_effects": {
+            "VR2-openml-46913": -0.09523809523809523,
+            "VR2-openml-46924": 0.04761904761904764
+          },
+          "case_count": 6,
+          "ci_high": 0.04761904761904764,
+          "ci_low": -0.09523809523809523,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "V-BANZHAF-vs-SHAPLEY",
+          "decision": "boundary",
+          "direction": "lower",
+          "effect": -0.023809523809523798,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 2,
+          "inference_unit": "independent_block",
+          "median_effect": -0.023809523809523798,
+          "method_a": "banzhaf_exact",
+          "method_b": "shapley_exact",
+          "metric": "replication_owner_rank_change",
+          "missing_blocks": [],
+          "multiplicity_family": "valuation_replication",
+          "raw_p_value": 1.0,
+          "run_count": 12,
+          "sign_consistency": 0.5,
+          "track": "valuation",
+          "worst_block": "VR2-openml-46913",
+          "worst_block_effect": -0.09523809523809523
+        },
+        {
+          "block_effects": {
+            "VR2-openml-46913": -0.2857142857142857,
+            "VR2-openml-46924": 0.2857142857142857
+          },
+          "case_count": 6,
+          "ci_high": 0.2857142857142857,
+          "ci_low": -0.2857142857142857,
+          "ci_method": "percentile_block_bootstrap",
+          "contrast_id": "V-RVSV-vs-VSV",
+          "decision": "boundary",
+          "direction": "lower",
+          "effect": 0.0,
+          "estimand": "mean_oriented_difference",
+          "holm_adjusted_p_value": 1.0,
+          "independent_blocks": 2,
+          "inference_unit": "independent_block",
+          "median_effect": 0.0,
+          "method_a": "robust_volume_shapley",
+          "method_b": "volume_shapley",
+          "metric": "replication_owner_rank_change",
+          "missing_blocks": [],
+          "multiplicity_family": "valuation_replication",
+          "raw_p_value": 1.0,
+          "run_count": 12,
+          "sign_consistency": 0.5,
+          "track": "valuation",
+          "worst_block": "VR2-openml-46913",
+          "worst_block_effect": -0.2857142857142857
+        }
+      ],
+      "representativeness": {
+        "coverage": 1.0,
+        "limitations": "Sample-size distance is not semantic population similarity; class and feature shifts remain separate source-card limitations.",
+        "metrics": [
+          {
+            "name": "heldout_outside_development_fraction",
+            "reference": "development_distribution",
+            "value": 0.5
+          },
+          {
+            "name": "jensen_shannon_divergence",
+            "reference": "development_distribution",
+            "value": 0.29478411947218724
+          },
+          {
+            "name": "source_coverage",
+            "reference": "development_distribution",
+            "value": 1.0
+          },
+          {
+            "name": "wasserstein_distance",
+            "reference": "development_distribution",
+            "value": 2526.0
+          }
+        ]
+      },
+      "setting_id": "V-REPLICATION-ROBUSTNESS"
+    }
+  }
+}

@@ -1,0 +1,3979 @@
+{
+  "contrasts": {
+    "cgl_randomized": {
+      "effect": -0.004382738044006918,
+      "positive": 8,
+      "negative": 2,
+      "ties": 0,
+      "p": 0.109375,
+      "holm": 0.21875
+    },
+    "jt_deterministic_eom": {
+      "effect": 0.005879683376779676,
+      "positive": 8,
+      "negative": 2,
+      "ties": 0,
+      "p": 0.109375,
+      "holm": 0.21875
+    }
+  },
+  "runs": 300,
+  "blocks": {
+    "breast_cancer": {
+      "generalized_proportional_share": 0.9823806828900208,
+      "cgl_randomized": 0.9835502735332956,
+      "jt_deterministic_eom": 0.9858894548198452
+    },
+    "digits": {
+      "generalized_proportional_share": 0.9042768218881503,
+      "cgl_randomized": 0.9067462625598381,
+      "jt_deterministic_eom": 0.9116851439032139
+    },
+    "iris": {
+      "generalized_proportional_share": 0.9494252873563218,
+      "cgl_randomized": 0.9531289910600256,
+      "jt_deterministic_eom": 0.960536398467433
+    },
+    "openml-1480-ilpd": {
+      "generalized_proportional_share": 0.9659018264840183,
+      "cgl_randomized": 0.9689459665144597,
+      "jt_deterministic_eom": 0.9750342465753425
+    },
+    "openml-151-electricity": {
+      "generalized_proportional_share": 0.9278777508116283,
+      "cgl_randomized": 0.9197637157239089,
+      "jt_deterministic_eom": 0.9254654701098738
+    },
+    "openml-1590-adult": {
+      "generalized_proportional_share": 0.9389117445391322,
+      "cgl_randomized": 0.9497041009566722,
+      "jt_deterministic_eom": 0.9712888137917524
+    },
+    "openml-38-sick": {
+      "generalized_proportional_share": 0.9610638972702333,
+      "cgl_randomized": 0.9693141982128003,
+      "jt_deterministic_eom": 0.9858148000979341
+    },
+    "openml-46-splice": {
+      "generalized_proportional_share": 0.8608400436420158,
+      "cgl_randomized": 0.7819075112469146,
+      "jt_deterministic_eom": 0.7923915969833132
+    },
+    "openml-54-vehicle": {
+      "generalized_proportional_share": 0.8580481122253274,
+      "cgl_randomized": 0.8594920878465182,
+      "jt_deterministic_eom": 0.8623800390888998
+    },
+    "wine": {
+      "generalized_proportional_share": 0.9444444444444444,
+      "cgl_randomized": 0.9567901234567902,
+      "jt_deterministic_eom": 0.9814814814814815
+    }
+  },
+  "rows": [
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "2.4060730677",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.968044840292682950927255977"
+      },
+      "ratio": 0.968421052631579,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.968044840292682950927255977"
+      },
+      "ratio": 0.968421052631579,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.968044840292682950927255977"
+      },
+      "ratio": 0.968421052631579,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4060730677"
+      },
+      "ratio": 0.9789473684210526,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "2.4060730677",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4060730677"
+      },
+      "ratio": 0.9789473684210526,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "4.0101217795",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.968044840292682950893517075"
+      },
+      "ratio": 0.968421052631579,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.968044840292682950893517075"
+      },
+      "ratio": 0.968421052631579,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.968044840292682950893517075"
+      },
+      "ratio": 0.968421052631579,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0101217795"
+      },
+      "ratio": 0.9789473684210526,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 3107,
+      "budget": "4.0101217795",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0101217795"
+      },
+      "ratio": 0.9789473684210526,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "2.4060730677",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.922087155955555626194547576"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.922087155955555626194547576"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.922087155955555626194547576"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "2.4060730677"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "2.4060730677",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "2.4060730677"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "4.0101217795",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9220871559555556262232087485"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9220871559555556262232087485"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.9220871559555556262232087485"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "4.0101217795"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 4519,
+      "budget": "4.0101217795",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "4.0101217795"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "2.4060730677",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o1": "0.964911982790697841932612872"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o1": "0.964911982790697841932612872"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o1": "0.964911982790697841932612872"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "2.4060730677",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o1": "2.4060730677"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "2.4060730677",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o1": "2.4060730677"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "4.0101217795",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o1": "0.964911982790697841898574600"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o1": "0.964911982790697841898574600"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o1": "0.964911982790697841898574600"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "4.0101217795",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o1": "4.0101217795"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "breast_cancer",
+      "date": "2024-07-02",
+      "split": 6823,
+      "budget": "4.0101217795",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o1": "4.0101217795"
+      },
+      "ratio": 0.989247311827957,
+      "opt": 0.96875
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "2.4058181184",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.036459355286195482794342562"
+      },
+      "ratio": 0.9540229885057472,
+      "opt": 0.90625
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.036459355286195482794342562"
+      },
+      "ratio": 0.9540229885057472,
+      "opt": 0.90625
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o1": "1.036459355286195482794342562"
+      },
+      "ratio": 0.9540229885057472,
+      "opt": 0.90625
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o1": "2.4058181184"
+      },
+      "ratio": 0.9540229885057472,
+      "opt": 0.90625
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "2.4058181184",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o1": "2.4058181184"
+      },
+      "ratio": 0.9540229885057472,
+      "opt": 0.90625
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "4.0096968640",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.036459355286195482730180274"
+      },
+      "ratio": 0.9120879120879122,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.036459355286195482730180274"
+      },
+      "ratio": 0.9120879120879122,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o1": "1.036459355286195482730180274"
+      },
+      "ratio": 0.9120879120879122,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o1": "4.0096968640"
+      },
+      "ratio": 0.9120879120879122,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 3107,
+      "budget": "4.0096968640",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o1": "4.0096968640"
+      },
+      "ratio": 0.9120879120879122,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "2.4058181184",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.903891158000000027870160702"
+      },
+      "ratio": 0.8876404494382022,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.903891158000000027870160702"
+      },
+      "ratio": 0.8876404494382022,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.903891158000000027870160702"
+      },
+      "ratio": 0.8876404494382022,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "2.4058181184"
+      },
+      "ratio": 0.8876404494382022,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "2.4058181184",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "2.4058181184"
+      },
+      "ratio": 0.8876404494382022,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "4.0096968640",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9038911580000000278212386165"
+      },
+      "ratio": 0.8494623655913978,
+      "opt": 0.96875
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9038911580000000278212386165"
+      },
+      "ratio": 0.8494623655913978,
+      "opt": 0.96875
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.9038911580000000278212386165"
+      },
+      "ratio": 0.8494623655913978,
+      "opt": 0.96875
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "4.0096968640"
+      },
+      "ratio": 0.8494623655913978,
+      "opt": 0.96875
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 4519,
+      "budget": "4.0096968640",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "4.0096968640"
+      },
+      "ratio": 0.8494623655913978,
+      "opt": 0.96875
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "2.4058181184",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.989788386381720230986593333"
+      },
+      "ratio": 0.9213483146067415,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.989788386381720230986593333"
+      },
+      "ratio": 0.9213483146067415,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.989788386381720230986593333"
+      },
+      "ratio": 0.9213483146067415,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "2.4058181184",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4058181184"
+      },
+      "ratio": 0.9438202247191011,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "2.4058181184",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4058181184"
+      },
+      "ratio": 0.9438202247191011,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "4.0096968640",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.989788386381720230937794968"
+      },
+      "ratio": 0.9010989010989011,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.989788386381720230937794968"
+      },
+      "ratio": 0.9010989010989011,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.989788386381720230937794968"
+      },
+      "ratio": 0.9010989010989011,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "4.0096968640",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0096968640"
+      },
+      "ratio": 0.9230769230769231,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "digits",
+      "date": "2024-07-09",
+      "split": 6823,
+      "budget": "4.0096968640",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0096968640"
+      },
+      "ratio": 0.9230769230769231,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "2.4342505110",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o3": "1.261281974400000227504224963"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o3": "1.217125255499999999937305628"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o3": "1.217125255499999999937305628"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o3": "2.4342505110"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "2.4342505110",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o3": "2.4342505110"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "4.0570841850",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o3": "1.261281974400000227524223895"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o3": "1.261281974400000227524223895"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o3": "1.261281974400000227524223895"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o3": "4.0570841850"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 3107,
+      "budget": "4.0570841850",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o3": "4.0570841850"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "2.4342505110",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.004761804800000324344221450"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.004761804800000324344221450"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "1.004761804800000324344221450"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "2.4342505110"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "2.4342505110",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "2.4342505110"
+      },
+      "ratio": 0.9655172413793104,
+      "opt": 0.9666666666666667
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "4.0570841850",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.004761804800000324346313292"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.004761804800000324346313292"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "1.004761804800000324346313292"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "4.0570841850"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 4519,
+      "budget": "4.0570841850",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "4.0570841850"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "2.4342505110",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.961352834210526474517180807"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.961352834210526474517180807"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "0.961352834210526474517180807"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "2.4342505110",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4342505110"
+      },
+      "ratio": 0.9666666666666667,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "2.4342505110",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4342505110"
+      },
+      "ratio": 0.9666666666666667,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "4.0570841850",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.961352834210526474457862353"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.961352834210526474457862353"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "0.961352834210526474457862353"
+      },
+      "ratio": 0.9333333333333333,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "4.0570841850",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0570841850"
+      },
+      "ratio": 0.9666666666666667,
+      "opt": 1.0
+    },
+    {
+      "source": "iris",
+      "date": "2024-07-16",
+      "split": 6823,
+      "budget": "4.0570841850",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0570841850"
+      },
+      "ratio": 0.9666666666666667,
+      "opt": 1.0
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "2.4028318020",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.896614362913043250140319720"
+      },
+      "ratio": 0.9452054794520548,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.896614362913043250140319720"
+      },
+      "ratio": 0.9452054794520548,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.896614362913043250140319720"
+      },
+      "ratio": 0.9452054794520548,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o3": "2.4028318020"
+      },
+      "ratio": 0.9726027397260275,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "2.4028318020",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o3": "2.4028318020"
+      },
+      "ratio": 0.9726027397260275,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "4.0047196700",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.896614362913043250084948245"
+      },
+      "ratio": 0.9452054794520548,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.896614362913043250084948245"
+      },
+      "ratio": 0.9452054794520548,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.896614362913043250084948245"
+      },
+      "ratio": 0.9452054794520548,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o3": "4.0047196700"
+      },
+      "ratio": 0.9726027397260275,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 3107,
+      "budget": "4.0047196700",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o3": "4.0047196700"
+      },
+      "ratio": 0.9726027397260275,
+      "opt": 0.7604166666666666
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "2.4028318020",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.942169746000000085632472241"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.942169746000000085632472241"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.942169746000000085632472241"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "2.4028318020"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "2.4028318020",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "2.4028318020"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "4.0047196700",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.942169746000000085594572426"
+      },
+      "ratio": 0.9466666666666668,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.942169746000000085594572426"
+      },
+      "ratio": 0.9466666666666668,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.942169746000000085594572426"
+      },
+      "ratio": 0.9466666666666668,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "4.0047196700"
+      },
+      "ratio": 0.9466666666666668,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 4519,
+      "budget": "4.0047196700",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "4.0047196700"
+      },
+      "ratio": 0.9466666666666668,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "2.4028318020",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.075530607666666971220185604"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.075530607666666971220185604"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "1.075530607666666971220185604"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "2.4028318020",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "2.4028318020"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "2.4028318020",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "2.4028318020"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "4.0047196700",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.075530607666666971099610986"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.075530607666666971099610986"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "1.075530607666666971099610986"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "4.0047196700",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "4.0047196700"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-1480-ilpd",
+      "date": "2024-07-23",
+      "split": 6823,
+      "budget": "4.0047196700",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "4.0047196700"
+      },
+      "ratio": 0.9861111111111112,
+      "opt": 0.75
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "2.4027473928",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9055339190416667460614144405"
+      },
+      "ratio": 0.9342105263157896,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9055339190416667460614144405"
+      },
+      "ratio": 0.9342105263157896,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.9055339190416667460614144405"
+      },
+      "ratio": 0.9342105263157896,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "2.4027473928"
+      },
+      "ratio": 0.9605263157894737,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "2.4027473928",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "2.4027473928"
+      },
+      "ratio": 0.9605263157894737,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "4.0045789880",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9055339190416667460499886835"
+      },
+      "ratio": 0.8875,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9055339190416667460499886835"
+      },
+      "ratio": 0.8875,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.9055339190416667460499886835"
+      },
+      "ratio": 0.8875,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "4.0045789880"
+      },
+      "ratio": 0.9124999999999999,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 3107,
+      "budget": "4.0045789880",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "4.0045789880"
+      },
+      "ratio": 0.9124999999999999,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "2.4027473928",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o5": "1.113257175384615549331711590"
+      },
+      "ratio": 0.9142857142857143,
+      "opt": 0.7291666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o5": "1.113257175384615549331711590"
+      },
+      "ratio": 0.9142857142857143,
+      "opt": 0.7291666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o5": "1.113257175384615549331711590"
+      },
+      "ratio": 0.9142857142857143,
+      "opt": 0.7291666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "2.4027473928"
+      },
+      "ratio": 0.9142857142857143,
+      "opt": 0.7291666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "2.4027473928",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "2.4027473928"
+      },
+      "ratio": 0.9142857142857143,
+      "opt": 0.7291666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "4.0045789880",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o5": "1.113257175384615549246169464",
+        "o1": "0.9534711876190482902910515535"
+      },
+      "ratio": 0.9078947368421053,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o5": "1.113257175384615549246169464"
+      },
+      "ratio": 0.8421052631578947,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o5": "1.113257175384615549246169464"
+      },
+      "ratio": 0.8421052631578947,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "4.0045789880"
+      },
+      "ratio": 0.8421052631578947,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 4519,
+      "budget": "4.0045789880",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "4.0045789880"
+      },
+      "ratio": 0.8421052631578947,
+      "opt": 0.7916666666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "2.4027473928",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.150888605578947898581919778"
+      },
+      "ratio": 0.9866666666666667,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.150888605578947898581919778"
+      },
+      "ratio": 0.9866666666666667,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o4": "1.150888605578947898581919778"
+      },
+      "ratio": 0.9866666666666667,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "2.4027473928",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4027473928"
+      },
+      "ratio": 0.9866666666666667,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "2.4027473928",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4027473928"
+      },
+      "ratio": 0.9866666666666667,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "4.0045789880",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.150888605578947898532069844"
+      },
+      "ratio": 0.9367088607594938,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.150888605578947898532069844"
+      },
+      "ratio": 0.9367088607594938,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o4": "1.150888605578947898532069844"
+      },
+      "ratio": 0.9367088607594938,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "4.0045789880",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0045789880"
+      },
+      "ratio": 0.9367088607594938,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-151-electricity",
+      "date": "2024-07-30",
+      "split": 6823,
+      "budget": "4.0045789880",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0045789880"
+      },
+      "ratio": 0.9367088607594938,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "2.4034753242",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.006580409923076957440394496"
+      },
+      "ratio": 0.927710843373494,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.006580409923076957440394496"
+      },
+      "ratio": 0.927710843373494,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "1.006580409923076957440394496"
+      },
+      "ratio": 0.927710843373494,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o7": "2.4034753242"
+      },
+      "ratio": 0.9879518072289156,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "2.4034753242",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o7": "2.4034753242"
+      },
+      "ratio": 0.9879518072289156,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "4.0057922070",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.006580409923076957439518711"
+      },
+      "ratio": 0.927710843373494,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.006580409923076957439518711"
+      },
+      "ratio": 0.927710843373494,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "1.006580409923076957439518711"
+      },
+      "ratio": 0.927710843373494,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o7": "4.0057922070"
+      },
+      "ratio": 0.9879518072289156,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 3107,
+      "budget": "4.0057922070",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o7": "4.0057922070"
+      },
+      "ratio": 0.9879518072289156,
+      "opt": 0.8645833333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "2.4034753242",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.010435692806451846150827517"
+      },
+      "ratio": 0.9390243902439025,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.010435692806451846150827517"
+      },
+      "ratio": 0.9390243902439025,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "1.010435692806451846150827517"
+      },
+      "ratio": 0.9390243902439025,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o6": "2.4034753242"
+      },
+      "ratio": 0.9634146341463414,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "2.4034753242",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o6": "2.4034753242"
+      },
+      "ratio": 0.9634146341463414,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "4.0057922070",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.010435692806451846152025534"
+      },
+      "ratio": 0.9390243902439025,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "1.010435692806451846152025534"
+      },
+      "ratio": 0.9390243902439025,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "1.010435692806451846152025534"
+      },
+      "ratio": 0.9390243902439025,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o6": "4.0057922070"
+      },
+      "ratio": 0.9634146341463414,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 4519,
+      "budget": "4.0057922070",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o6": "4.0057922070"
+      },
+      "ratio": 0.9634146341463414,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "2.4034753242",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9123918903448273165060775985"
+      },
+      "ratio": 0.95,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9123918903448273165060775985"
+      },
+      "ratio": 0.95,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.9123918903448273165060775985"
+      },
+      "ratio": 0.95,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "2.4034753242",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "2.4034753242"
+      },
+      "ratio": 0.9625,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "2.4034753242",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "2.4034753242"
+      },
+      "ratio": 0.9625,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "4.0057922070",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.912391890344827316382685728"
+      },
+      "ratio": 0.95,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.912391890344827316382685728"
+      },
+      "ratio": 0.95,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.912391890344827316382685728"
+      },
+      "ratio": 0.95,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "4.0057922070",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "4.0057922070"
+      },
+      "ratio": 0.9625,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-1590-adult",
+      "date": "2024-08-06",
+      "split": 6823,
+      "budget": "4.0057922070",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "4.0057922070"
+      },
+      "ratio": 0.9625,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "2.4138874206",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.929315588634146372258682920"
+      },
+      "ratio": 0.989010989010989,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.929315588634146372258682920"
+      },
+      "ratio": 0.989010989010989,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.929315588634146372258682920"
+      },
+      "ratio": 0.989010989010989,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4138874206"
+      },
+      "ratio": 1.0,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "2.4138874206",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4138874206"
+      },
+      "ratio": 1.0,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "4.0231457010",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.929315588634146372280590760"
+      },
+      "ratio": 0.967741935483871,
+      "opt": 0.96875
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.929315588634146372280590760"
+      },
+      "ratio": 0.967741935483871,
+      "opt": 0.96875
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.929315588634146372280590760"
+      },
+      "ratio": 0.967741935483871,
+      "opt": 0.96875
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0231457010"
+      },
+      "ratio": 0.9784946236559139,
+      "opt": 0.96875
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 3107,
+      "budget": "4.0231457010",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0231457010"
+      },
+      "ratio": 0.9784946236559139,
+      "opt": 0.96875
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "2.4138874206",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.886091607767441835548884969"
+      },
+      "ratio": 0.9574468085106383,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.886091607767441835548884969"
+      },
+      "ratio": 0.9574468085106383,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.886091607767441835548884969"
+      },
+      "ratio": 0.9574468085106383,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o6": "2.4138874206"
+      },
+      "ratio": 0.9787234042553192,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "2.4138874206",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o6": "2.4138874206"
+      },
+      "ratio": 0.9787234042553192,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "4.0231457010",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8860916077674418355089274815"
+      },
+      "ratio": 0.9574468085106383,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8860916077674418355089274815"
+      },
+      "ratio": 0.9574468085106383,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.8860916077674418355089274815"
+      },
+      "ratio": 0.9574468085106383,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o6": "4.0231457010"
+      },
+      "ratio": 0.9787234042553192,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 4519,
+      "budget": "4.0231457010",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o6": "4.0231457010"
+      },
+      "ratio": 0.9787234042553192,
+      "opt": 0.9791666666666666
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "2.4138874206",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.886091607767441835548884969"
+      },
+      "ratio": 0.9473684210526315,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.886091607767441835548884969"
+      },
+      "ratio": 0.9473684210526315,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.886091607767441835548884969"
+      },
+      "ratio": 0.9473684210526315,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "2.4138874206",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "2.4138874206"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "2.4138874206",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "2.4138874206"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "4.0231457010",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8860916077674418355089274815"
+      },
+      "ratio": 0.9473684210526315,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8860916077674418355089274815"
+      },
+      "ratio": 0.9473684210526315,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.8860916077674418355089274815"
+      },
+      "ratio": 0.9473684210526315,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "4.0231457010",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "4.0231457010"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-38-sick",
+      "date": "2024-08-13",
+      "split": 6823,
+      "budget": "4.0231457010",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "4.0231457010"
+      },
+      "ratio": 0.9894736842105263,
+      "opt": 0.9895833333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "2.4063761673",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.096433165714285950996945863"
+      },
+      "ratio": 0.8048780487804879,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.096433165714285950996945863"
+      },
+      "ratio": 0.8048780487804879,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "1.096433165714285950996945863"
+      },
+      "ratio": 0.8048780487804879,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o7": "2.4063761673"
+      },
+      "ratio": 0.8292682926829269,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "2.4063761673",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o7": "2.4063761673"
+      },
+      "ratio": 0.8292682926829269,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "4.0106269455",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.096433165714285950924920205",
+        "o6": "1.123117190625000039159780206"
+      },
+      "ratio": 0.9310344827586207,
+      "opt": 0.90625
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "1.096433165714285950924920205"
+      },
+      "ratio": 0.7586206896551724,
+      "opt": 0.90625
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "1.096433165714285950924920205"
+      },
+      "ratio": 0.7586206896551724,
+      "opt": 0.90625
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o7": "4.0106269455"
+      },
+      "ratio": 0.7816091954022989,
+      "opt": 0.90625
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 3107,
+      "budget": "4.0106269455",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o7": "4.0106269455"
+      },
+      "ratio": 0.7816091954022989,
+      "opt": 0.90625
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "2.4063761673",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.156662661677419268129325788"
+      },
+      "ratio": 0.8536585365853658,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.156662661677419268129325788"
+      },
+      "ratio": 0.8536585365853658,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o4": "1.156662661677419268129325788"
+      },
+      "ratio": 0.8536585365853658,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4063761673"
+      },
+      "ratio": 0.8536585365853658,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "2.4063761673",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4063761673"
+      },
+      "ratio": 0.8536585365853658,
+      "opt": 0.8541666666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "4.0106269455",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.230822641000000161603121776",
+        "o2": "0.962550466920000061590250101"
+      },
+      "ratio": 0.9213483146067415,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.156662661677419268070830434"
+      },
+      "ratio": 0.7865168539325842,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o4": "1.156662661677419268070830434"
+      },
+      "ratio": 0.7865168539325842,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0106269455"
+      },
+      "ratio": 0.7865168539325842,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 4519,
+      "budget": "4.0106269455",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0106269455"
+      },
+      "ratio": 0.7865168539325842,
+      "opt": 0.9270833333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "2.4063761673",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.934080993103448664535360536"
+      },
+      "ratio": 0.775,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.934080993103448664535360536"
+      },
+      "ratio": 0.775,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.934080993103448664535360536"
+      },
+      "ratio": 0.775,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "2.4063761673",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "2.4063761673"
+      },
+      "ratio": 0.7999999999999999,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "2.4063761673",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "2.4063761673"
+      },
+      "ratio": 0.7999999999999999,
+      "opt": 0.8333333333333334
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "4.0106269455",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9340809931034486645447006125",
+        "o6": "1.461179554615384845627316322"
+      },
+      "ratio": 0.8791208791208792,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.9340809931034486645447006125"
+      },
+      "ratio": 0.6813186813186813,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.9340809931034486645447006125"
+      },
+      "ratio": 0.6813186813186813,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "4.0106269455",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "4.0106269455"
+      },
+      "ratio": 0.7032967032967032,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-46-splice",
+      "date": "2024-08-20",
+      "split": 6823,
+      "budget": "4.0106269455",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "4.0106269455"
+      },
+      "ratio": 0.7032967032967032,
+      "opt": 0.9479166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "2.4107918028",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.995353377069767397681690108"
+      },
+      "ratio": 0.88,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.995353377069767397681690108"
+      },
+      "ratio": 0.88,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.995353377069767397681690108"
+      },
+      "ratio": 0.88,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4107918028"
+      },
+      "ratio": 0.8933333333333333,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "2.4107918028",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4107918028"
+      },
+      "ratio": 0.8933333333333333,
+      "opt": 0.78125
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "4.0179863380",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.995353377069767397565685142"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.995353377069767397565685142"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.995353377069767397565685142"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0179863380"
+      },
+      "ratio": 0.8481012658227848,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 3107,
+      "budget": "4.0179863380",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0179863380"
+      },
+      "ratio": 0.8481012658227848,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "2.4107918028",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.184725236800000192023164134"
+      },
+      "ratio": 0.8571428571428571,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.184725236800000192023164134"
+      },
+      "ratio": 0.8571428571428571,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o4": "1.184725236800000192023164134"
+      },
+      "ratio": 0.8571428571428571,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "2.4107918028"
+      },
+      "ratio": 0.8571428571428571,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "2.4107918028",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "2.4107918028"
+      },
+      "ratio": 0.8571428571428571,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "4.0179863380",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.468292756714285052139023680"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o4": "1.184725236800000192043229458"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o4": "1.184725236800000192043229458"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o4": "4.0179863380"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 4519,
+      "budget": "4.0179863380",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o4": "4.0179863380"
+      },
+      "ratio": 0.8354430379746836,
+      "opt": 0.8229166666666666
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "2.4107918028",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.073218583552631444321346054"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.073218583552631444321346054"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o1": "1.073218583552631444321346054"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "2.4107918028",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o1": "2.4107918028"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "2.4107918028",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o1": "2.4107918028"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "4.0179863380",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.137165944716980994720834612"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o1": "1.073218583552631444271362296"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o1": "1.073218583552631444271362296"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "4.0179863380",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o1": "4.0179863380"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "openml-54-vehicle",
+      "date": "2024-08-27",
+      "split": 6823,
+      "budget": "4.0179863380",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o1": "4.0179863380"
+      },
+      "ratio": 0.8701298701298701,
+      "opt": 0.8020833333333334
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "2.4008796723",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.991740864000000110682955956"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.991740864000000110682955956"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.991740864000000110682955956"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "2.4008796723"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "2.4008796723",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "2.4008796723"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "4.0014661205",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.991740864000000110756824077"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.991740864000000110756824077"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.991740864000000110756824077"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o0": "4.0014661205"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 3107,
+      "budget": "4.0014661205",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o0": "4.0014661205"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "2.4008796723",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.9523860678095241171934845745"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.9523860678095241171934845745"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "0.9523860678095241171934845745"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "2.4008796723"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "2.4008796723",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "2.4008796723"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "4.0014661205",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.952386067809524117108460550"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o2": "0.952386067809524117108460550"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o2": "0.952386067809524117108460550"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o2": "4.0014661205"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 4519,
+      "budget": "4.0014661205",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o2": "4.0014661205"
+      },
+      "ratio": 0.9444444444444444,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "2.4008796723",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8658055161904763541349128125"
+      },
+      "ratio": 0.8888888888888888,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8658055161904763541349128125"
+      },
+      "ratio": 0.8888888888888888,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.8658055161904763541349128125"
+      },
+      "ratio": 0.8888888888888888,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "2.4008796723",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "2.4008796723"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "2.4008796723",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "2.4008796723"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "4.0014661205",
+      "method": "generalized_proportional_share",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8658055161904763541069748115"
+      },
+      "ratio": 0.8888888888888888,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 1701,
+      "receipts": {
+        "o0": "0.8658055161904763541069748115"
+      },
+      "ratio": 0.8888888888888888,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 2903,
+      "receipts": {
+        "o0": "0.8658055161904763541069748115"
+      },
+      "ratio": 0.8888888888888888,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "4.0014661205",
+      "method": "cgl_randomized",
+      "seed": 4703,
+      "receipts": {
+        "o5": "4.0014661205"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    },
+    {
+      "source": "wine",
+      "date": "2024-09-03",
+      "split": 6823,
+      "budget": "4.0014661205",
+      "method": "jt_deterministic_eom",
+      "seed": 1701,
+      "receipts": {
+        "o5": "4.0014661205"
+      },
+      "ratio": 1.0,
+      "opt": 1.0
+    }
+  ]
+}

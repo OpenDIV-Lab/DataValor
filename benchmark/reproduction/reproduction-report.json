@@ -1,0 +1,23 @@
+{
+  "errors": [],
+  "evidence_class": "internal_artifact_verification",
+  "independent_reproduction": false,
+  "manifest": "benchmark/reproduction/reference_core_manifest.json",
+  "mode": "verify_only",
+  "non_scientific_differences": [],
+  "passed": true,
+  "release_id": "datamechbench-reference-v0.3-code",
+  "report_kind": "reference_core_reproduction_verification",
+  "row_count": 17,
+  "schema_version": "1.0",
+  "scientific_digest": "f5a61251aabd420f481d5ab029ccda5e277c9c9a006d2f3f05184ea46db58d0b",
+  "status_counts": {
+    "completed": 17
+  },
+  "track_counts": {
+    "procurement": 6,
+    "trading": 5,
+    "valuation": 6
+  },
+  "verified_artifacts": 46
+}
