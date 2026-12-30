@@ -569,6 +569,39 @@ def evaluate_valuation_market_metrics(
     }
 
 
+def new_usable_record_share(delivery: object, selected_ids: Iterable[str]) -> MetricValue:
+    """Count each new usable ID once across sellers, retaining all rows in the denominator."""
+    if not isinstance(delivery, Mapping):
+        return MetricValue.na("missing_delivery_records")
+    existing = delivery.get("existing_ids")
+    by_seller = delivery.get("by_seller")
+    if not isinstance(existing, (list, tuple)) or not isinstance(by_seller, Mapping):
+        return MetricValue.na("missing_delivery_records")
+    if any(not isinstance(key, str) or not key.strip() for key in existing):
+        return MetricValue.na("invalid_delivery_record")
+
+    usable = set()
+    delivered = 0
+    for seller in selected_ids:
+        rows = by_seller.get(seller)
+        if not isinstance(rows, (list, tuple)):
+            return MetricValue.na("missing_delivery_records")
+        delivered += len(rows)
+        for row in rows:
+            if not isinstance(row, Mapping) or not isinstance(row.get("usable"), bool):
+                return MetricValue.na("invalid_delivery_record")
+            key = row.get("id")
+            if not isinstance(key, str) or not key.strip():
+                return MetricValue.na("invalid_delivery_record")
+            if row["usable"]:
+                usable.add(key)
+
+    if not delivered:
+        return MetricValue.na("no_delivery")
+    usable.difference_update(existing)
+    return MetricValue(len(usable) / delivered)
+
+
 def evaluate_procurement_metrics(
     case: ProcurementCase,
     output: MarketOutcome,
@@ -905,7 +938,7 @@ def evaluate_procurement_metrics(
     else:
         variance_menu_ir_violation_count = MetricValue.na("missing_selected_variance_menu")
 
-    return {
+    metrics = {
         "realized_utility": MetricValue(realized),
         "oracle_ratio": oracle_ratio,
         "normalized_oracle_gain_ratio": normalized_oracle_gain_ratio,
@@ -953,6 +986,11 @@ def evaluate_procurement_metrics(
         "privacy_allocation_monotonicity_violation": privacy_allocation_monotonicity_violation,
         "variance_menu_ir_violation_count": variance_menu_ir_violation_count,
     }
+    if "delivery_records" in case.metadata:
+        metrics["new_usable_record_share"] = new_usable_record_share(
+            case.metadata["delivery_records"], output.selected_ids
+        )
+    return metrics
 
 
 def _allocation_pairs(output: MarketOutcome) -> tuple[tuple[str, str], ...]:

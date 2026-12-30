@@ -1,5 +1,7 @@
 # DataMechBench 文档导航
 
+[采购示例：交付 100 条，真正新增了多少可用记录？](usable_records.md)
+
 默认阅读路径只保留 benchmark 的立意、范畴和可执行协议。论文稿件、venue checklist、
 作者信息和投稿管理不存放在本代码库。
 
