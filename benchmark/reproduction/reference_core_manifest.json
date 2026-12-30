@@ -8,7 +8,7 @@
     {
       "path": "benchmark/README.md",
       "role": "benchmark_documentation",
-      "sha256": "37aef776b9902240bc9a0ac16433d9137d33c276685fdfbc8d277aeb3944eba7"
+      "sha256": "c74b8bad30ea6d846caa53e6a4efc589034c1bb594d982a2ac279b79a71f6c58"
     },
     {
       "path": "benchmark/case_submission_template/case_submission.yaml",
@@ -68,7 +68,7 @@
     {
       "path": "benchmark/catalog/metrics.yaml",
       "role": "metric_catalog",
-      "sha256": "f1753493bd6b7413364a4b48f0ab6db47c76fcef73045c9ed61aadacf11bad26"
+      "sha256": "648060b6b906d1e1d7083ea7c5af0860ad9fc50eab3a2cc549fe2f3b6840d0fd"
     },
     {
       "path": "benchmark/catalog/privacy_security_mechanisms.yaml",
@@ -305,14 +305,14 @@
   },
   "source_trees": [
     {
-      "file_count": 164,
+      "file_count": 166,
       "path": "src/datavalor",
-      "sha256": "df38229befd569730394d0b00a24182488294ce4b331bb279a79bfdf8935a63f"
+      "sha256": "cfe716e02cd369a18e37b7923f31775bba25c3a5f7b032a90b93359f800c58bc"
     },
     {
       "file_count": 171,
       "path": "benchmark/src/datamechbench",
-      "sha256": "a4c42ae3de8562294f2bda49ddd9d9a193307ae1afe9f22fbe809fa33321a498"
+      "sha256": "8c02a20c0d0506f955e4a94e2dd049bb81cf0186331b7db098f950a4c6773ea9"
     }
   ]
 }

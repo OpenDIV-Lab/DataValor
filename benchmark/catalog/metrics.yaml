@@ -138,6 +138,19 @@ metrics:
     paper_protocol: Average seeds within case, then macro-average cases; compare only mechanisms with documented counting semantics.
     version: "1.0"
   - {metric_id: total_payment, track: procurement, description: Sum of transfers from buyer to selected sellers, direction: descriptive, unit: currency, aggregation: macro_case_mean, version: "1.0"}
+  - metric_id: new_usable_record_share
+    track: procurement
+    description: Distinct new usable record IDs per delivered row from selected sellers
+    direction: maximize
+    unit: ratio
+    aggregation: macro_case_mean
+    formula: "count(distinct usable delivered IDs minus existing IDs) / delivered rows"
+    applicability: Requires existing IDs and explicit delivery rows for every selected seller.
+    failure_modes: [Missing delivery evidence, Invalid row ID or usability flag, No delivery]
+    ranking_role: diagnostic
+    companion_metrics: [realized_utility, total_payment, budget_violation]
+    paper_protocol: Average eligible seeds within case, then cases equally. Report missing and empty deliveries separately.
+    version: "1.0"
   - {metric_id: budget_used_ratio, track: procurement, description: Total seller payment divided by buyer budget, direction: descriptive, unit: ratio, aggregation: macro_case_mean, formula: "sum_i p_i/B", version: "1.0"}
   - {metric_id: budget_violation, track: procurement, description: Whether total seller payments exceed the budget, direction: minimize, unit: boolean, aggregation: violation_rate, reference_keys: [singer_budget_feasible], version: "1.0"}
   - {metric_id: seller_ir_violation_count, track: procurement, description: Selected sellers paid below true cost, direction: minimize, unit: count, aggregation: macro_case_mean, version: "1.0"}
