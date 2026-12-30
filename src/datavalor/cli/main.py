@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 from typing import Any
 
+from datavalor import discover_plugins
 from datavalor.core import RunContext
 from datavalor.data_eval import EvaluationRequest, LexicalDiversityMetric
 from datavalor.data_gov import adapter_from_uri
@@ -60,7 +61,12 @@ def cmd_evaluate(args: argparse.Namespace) -> int:
     from datavalor.core import DataProduct, DataReference
 
     data_product = DataProduct(product.get("product_id", "product"), product.get("title", "DataValor product"), DataReference(uri, "jsonl"), product.get("owner_id", "owner"))
-    metric = LexicalDiversityMetric(config.get("text_field", "text"))
+    if args.metric:
+        from datavalor.data_eval import QUALITY_METRICS
+
+        metric = QUALITY_METRICS.create(args.metric)
+    else:
+        metric = LexicalDiversityMetric(config.get("text_field", "text"))
     result = metric.compute(data_product, EvaluationRequest(options={"records": rows}), RunContext(args.run_id))
     Path(args.output).write_text(json.dumps({"name": result.name, "value": result.value, "statistics": dict(result.statistics)}, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"DataValor evaluation written to {args.output}")
@@ -76,6 +82,10 @@ def build_parser() -> argparse.ArgumentParser:
         command.add_argument("--output", required=True)
         command.add_argument("--run-id", default="cli-run")
         command.add_argument("--plugin-file", action="append", default=[])
+        if name == "evaluate":
+            command.add_argument("--metric", help="Registered quality metric name")
+            command.add_argument("--discover-plugins", action="store_true",
+                                 help="Load installed DataValor plugins from trusted packages")
         command.set_defaults(func=handler)
     return parser
 
@@ -84,6 +94,8 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     for path in args.plugin_file:
         load_plugin(path)
+    if getattr(args, "discover_plugins", False):
+        discover_plugins()
     return int(args.func(args))
 
 

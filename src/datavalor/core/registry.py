@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Callable
+from contextlib import ExitStack
 from threading import RLock
 from typing import Generic, TypeVar
 
@@ -105,3 +106,34 @@ class Registry(Generic[ComponentT]):
         with self._lock:
             return len(self._entries)
 
+
+def _register_plugins(
+    entries: list[tuple[Registry, ComponentSpec, type[BaseComponent]]],
+) -> tuple[ComponentSpec, ...]:
+    """Validate a discovery batch before changing any of the registries."""
+    with ExitStack() as locks:
+        for registry in sorted({r for r, _, _ in entries}, key=id):
+            locks.enter_context(registry._lock)
+        pending = []
+        seen = set()
+        for registry, spec, factory in entries:
+            key = registry, spec.name
+            if key in seen:
+                raise DuplicateComponentError(
+                    f"Multiple providers for {registry.namespace}:{spec.name}"
+                )
+            seen.add(key)
+            current = registry._entries.get(spec.name)
+            if current is not None:
+                if current[0] == spec and current[1] is factory:
+                    continue
+                raise DuplicateComponentError(
+                    f"Component {spec.name!r} already in {registry.namespace}"
+                )
+            if registry.frozen:
+                raise RegistryFrozenError(f"Registry {registry.namespace!r} is frozen")
+            pending.append((registry, spec, factory))
+
+        for registry, spec, factory in pending:
+            registry.register(spec, factory)
+        return tuple(spec for _, spec, _ in pending)

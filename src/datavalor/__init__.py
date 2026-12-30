@@ -13,6 +13,7 @@ from .core import (
     WorkflowStage,
     load_workflow_config,
 )
+from .plugins import discover_plugins
 
 __all__ = [
     "MODULES",
@@ -26,6 +27,7 @@ __all__ = [
     "WorkflowRunResult",
     "WorkflowSpec",
     "WorkflowStage",
+    "discover_plugins",
     "load_workflow_config",
     "ValueStage",
     "__version__",
