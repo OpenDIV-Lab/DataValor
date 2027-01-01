@@ -144,6 +144,11 @@ class CombinatorialProcurementMechanism(PricingMechanism):
             "data_price",
             "pricing_mechanism",
             capabilities=("budget", "bundle", "winner_determination"),
+            modalities=("offers",),
+            task_types=("procurement",),
+            complexity="exponential",
+            privacy_requirements=("asks", "buyer_values"),
+            scale_limit=("exact_asks", self.max_exact_asks),
         )
 
     def price(self, request: PricingRequest, context: RunContext) -> PricingOutcome:

@@ -3,7 +3,7 @@
 from .artifact import ArtifactEnvelope, ArtifactRef, ArtifactStatus, Evidence
 from .artifact_store import LocalArtifactStore
 from .capabilities import CapabilityStatus, probe_capabilities, probe_capability, require_capability
-from .component import BaseComponent, Component, ComponentSpec
+from .component import BaseComponent, Component, ComponentQuery, ComponentSpec
 from .context import RunContext
 from .exceptions import (
     CapabilityUnavailableError,
@@ -62,6 +62,7 @@ __all__ = [
     "CapabilityStatus",
     "Component",
     "ComponentNotFoundError",
+    "ComponentQuery",
     "ComponentSpec",
     "ConfigurationError",
     "ContractError",

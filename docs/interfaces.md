@@ -74,6 +74,44 @@ ComponentSpec(
 
 这些元数据用于组件发现、能力检查、artifact provenance 和 benchmark 记录。组件名称必须是稳定标识，不使用 Python 类名充当实验协议。
 
+#### 如何按任务和资源挑选方法
+
+假设你想检查文本长度，允许读取原文，希望处理时间随输入量线性增长。可以先筛选，再创建选中的指标：
+
+```python
+from datavalor.core import ComponentQuery
+from datavalor.data_eval import QUALITY_METRICS
+
+query = ComponentQuery(
+    modality="text", task_type="length",
+    max_complexity="linear", allowed_access=("raw_text",),
+)
+candidates = QUALITY_METRICS.select(query)
+print([item.name for item in candidates])  # ['text.length_quality']
+metric = QUALITY_METRICS.create("text.length_quality")
+```
+
+换成组合采购时，假设你有 20 份报价并且要求精确求解：
+
+```python
+from datavalor.core import ComponentQuery
+from datavalor.data_price import PRICING_MECHANISMS
+
+query = ComponentQuery(task_type="procurement", scale=("exact_asks", 20))
+print([s.name for s in PRICING_MECHANISMS.select(query)])  # ['combinatorial_procurement']
+```
+
+默认配置下，超过 20 份有效报价会切换到启发式算法。因此要求 21 份报价都参与精确求解时，这个方法就会被筛掉。若调整了求解上限，可用 `query.matches(instance.spec)` 检查当前实例。
+
+`select` 按名称排序，仅检查注册时的声明。所有指定条件须同时满足。旧组件可以继续注册和使用，缺少某项声明时无法通过该项筛选。空查询返回全部组件。
+
+| 组件作者在 ComponentSpec 中填写 | 使用者在 ComponentQuery 中指定 | 筛选规则 |
+|---|---|---|
+| `modalities`、`task_types` | `modality`、`task_type` | 在对应标签元组中精确匹配，区分大小写 |
+| `complexity` | `max_complexity` | 时间复杂度不超过指定等级。依次为 constant、logarithmic、linear、linearithmic、quadratic、cubic、exponential、factorial。请在相同任务和输入单位下比较 |
+| `privacy_requirements` | `allowed_access` | 允许范围需覆盖全部所需权限。空元组代表无权限，查询时省略则跳过此项。实际访问仍需由数据源授权 |
+| `scale_limit` | `scale` | 都写成（单位，非负整数）二元组。单位相同且请求数量不超过上限时匹配 |
+
 ### 2. `RunContext`
 
 `RunContext` 显式传递：

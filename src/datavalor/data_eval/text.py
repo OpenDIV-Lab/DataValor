@@ -26,7 +26,14 @@ class TextLexicalDiversityMetric(QualityMetric):
 
     @property
     def spec(self):
-        return ComponentSpec("text.lexical_diversity", "1.1.0", "data_eval", "quality_metric", capabilities=("text", "lexical"))
+        return ComponentSpec(
+            "text.lexical_diversity", "1.1.0", "data_eval", "quality_metric",
+            capabilities=("text", "lexical"),
+            modalities=("text",),
+            task_types=("quality", "lexical"),
+            complexity="linear",
+            privacy_requirements=("raw_text",),
+        )
 
     def compute(self, product, request, context):
         data = rows(product, request)
@@ -47,7 +54,14 @@ class TextLengthQualityMetric(QualityMetric):
 
     @property
     def spec(self):
-        return ComponentSpec("text.length_quality", "1.0.0", "data_eval", "quality_metric", capabilities=("text", "length"))
+        return ComponentSpec(
+            "text.length_quality", "1.0.0", "data_eval", "quality_metric",
+            capabilities=("text", "length"),
+            modalities=("text",),
+            task_types=("quality", "length"),
+            complexity="linear",
+            privacy_requirements=("raw_text",),
+        )
 
     def compute(self, product, request, context):
         data = rows(product, request)
@@ -65,7 +79,14 @@ class TextRepetitionRateMetric(QualityMetric):
 
     @property
     def spec(self):
-        return ComponentSpec("text.repetition_rate", "1.0.0", "data_eval", "quality_metric", capabilities=("text", "deduplication"))
+        return ComponentSpec(
+            "text.repetition_rate", "1.0.0", "data_eval", "quality_metric",
+            capabilities=("text", "deduplication"),
+            modalities=("text",),
+            task_types=("quality", "deduplication"),
+            complexity="linear",
+            privacy_requirements=("raw_text",),
+        )
 
     def compute(self, product, request, context):
         data = rows(product, request)

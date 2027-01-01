@@ -6,7 +6,7 @@ from collections.abc import Callable
 from threading import RLock
 from typing import Generic, TypeVar
 
-from .component import BaseComponent, ComponentSpec
+from .component import BaseComponent, ComponentQuery, ComponentSpec
 from .exceptions import (
     ComponentNotFoundError,
     DuplicateComponentError,
@@ -78,6 +78,11 @@ class Registry(Generic[ComponentT]):
 
         with self._lock:
             return tuple(self._entries[name][0] for name in sorted(self._entries))
+
+    def select(self, query: ComponentQuery) -> tuple[ComponentSpec, ...]:
+        """Return matching specs in name order without calling factories."""
+
+        return tuple(spec for spec in self.specs() if query.matches(spec))
 
     def names(self) -> tuple[str, ...]:
         """Return registered names in deterministic order."""
